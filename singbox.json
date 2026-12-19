@@ -68,7 +68,30 @@
       ]
     },
     {
-      "tag": "🇩🇪 德国-法兰克福-01 [原生ISP|1252ms]",
+      "tag": "🇩🇪 德国-法兰克福-01 [纯净机房|599ms]",
+      "server": "188.114.99.137",
+      "server_port": 2083,
+      "type": "vless",
+      "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
+      "tls": {
+        "enabled": true,
+        "server_name": "site.check-looks.space",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "site.check-looks.space"
+        }
+      }
+    },
+    {
+      "tag": "🇩🇪 德国-法兰克福-02 [原生ISP|1293ms]",
       "server": "144.48.80.235",
       "server_port": 20003,
       "type": "trojan",
@@ -82,16 +105,18 @@
       "type": "selector",
       "tag": "🔒 🇩🇪 德国-法兰克福 (固定纯净IP)",
       "outbounds": [
-        "🇩🇪 德国-法兰克福-01 [原生ISP|1252ms]",
+        "🇩🇪 德国-法兰克福-01 [纯净机房|599ms]",
+        "🇩🇪 德国-法兰克福-02 [原生ISP|1293ms]",
         "direct"
       ],
-      "default": "🇩🇪 德国-法兰克福-01 [原生ISP|1252ms]"
+      "default": "🇩🇪 德国-法兰克福-01 [纯净机房|599ms]"
     },
     {
       "type": "urltest",
       "tag": "⚡ 🇩🇪 德国-法兰克福 (防抖优选)",
       "outbounds": [
-        "🇩🇪 德国-法兰克福-01 [原生ISP|1252ms]"
+        "🇩🇪 德国-法兰克福-01 [纯净机房|599ms]",
+        "🇩🇪 德国-法兰克福-02 [原生ISP|1293ms]"
       ],
       "url": "http://www.google.com/generate_204",
       "interval": "600s",
@@ -99,7 +124,7 @@
       "interrupt_connect_latency": "3s"
     },
     {
-      "tag": "🇭🇰 香港-01 [原生ISP|652ms]",
+      "tag": "🇭🇰 香港-01 [原生ISP|647ms]",
       "server": "151.247.44.18",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -107,7 +132,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇭🇰 香港-02 [原生ISP|669ms]",
+      "tag": "🇭🇰 香港-02 [原生ISP|665ms]",
       "server": "151.247.44.9",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -115,7 +140,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇭🇰 香港-03 [纯净机房|649ms]",
+      "tag": "🇭🇰 香港-03 [纯净机房|644ms]",
       "server": "47.242.116.137",
       "server_port": 10612,
       "type": "shadowsocks",
@@ -123,7 +148,21 @@
       "password": "DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8="
     },
     {
-      "tag": "🇭🇰 香港-04 [原生ISP|862ms]",
+      "tag": "🇭🇰 香港-04 [原生ISP|849ms]",
+      "server": "151.247.44.6",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇭🇰 香港-05 [原生ISP|849ms]",
       "server": "151.247.44.15",
       "server_port": 11371,
       "type": "vmess",
@@ -137,8 +176,8 @@
       }
     },
     {
-      "tag": "🇭🇰 香港-05 [原生ISP|876ms]",
-      "server": "87.83.171.8",
+      "tag": "🇭🇰 香港-06 [原生ISP|858ms]",
+      "server": "151.247.44.8",
       "server_port": 1270,
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -151,7 +190,7 @@
       }
     },
     {
-      "tag": "🇭🇰 香港-06 [原生ISP|878ms]",
+      "tag": "🇭🇰 香港-07 [原生ISP|868ms]",
       "server": "151.247.44.7",
       "server_port": 52014,
       "type": "vless",
@@ -172,22 +211,8 @@
       }
     },
     {
-      "tag": "🇭🇰 香港-07 [原生ISP|890ms]",
-      "server": "151.247.44.6",
-      "server_port": 11371,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "none",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇭🇰 香港-08 [原生ISP|891ms]",
-      "server": "151.247.44.17",
+      "tag": "🇭🇰 香港-08 [原生ISP|871ms]",
+      "server": "87.83.171.8",
       "server_port": 1270,
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -200,21 +225,34 @@
       }
     },
     {
-      "tag": "🇭🇰 香港-09 [原生ISP|893ms]",
-      "server": "151.247.44.8",
-      "server_port": 1270,
+      "tag": "🇭🇰 香港-09 [原生ISP|860ms]",
+      "server": "156.245.232.239",
+      "server_port": 35043,
       "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "uuid": "b15e481d-17e4-41a8-84c2-23d4f0514d9a",
       "security": "auto",
       "alter_id": 0,
+      "transport": {
+        "type": "ws",
+        "path": "",
+        "headers": {
+          "Host": ""
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰 香港-10 [纯净机房|911ms]",
+      "server": "156.226.168.118",
+      "server_port": 56045,
+      "type": "vless",
+      "uuid": "d482e657-ef11-45d1-8fc9-1533a26ae35a",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
     {
-      "tag": "🇭🇰 香港-10 [原生ISP|894ms]",
+      "tag": "🇭🇰 香港-11 [原生ISP|1083ms]",
       "server": "151.247.44.16",
       "server_port": 52014,
       "type": "vless",
@@ -235,78 +273,21 @@
       }
     },
     {
-      "tag": "🇭🇰 香港-11 [原生ISP|893ms]",
-      "server": "156.245.232.239",
-      "server_port": 35043,
+      "tag": "🇭🇰 香港-12 [原生ISP|1091ms]",
+      "server": "151.247.44.17",
+      "server_port": 1270,
       "type": "vmess",
-      "uuid": "b15e481d-17e4-41a8-84c2-23d4f0514d9a",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
-      "transport": {
-        "type": "ws",
-        "path": "",
-        "headers": {
-          "Host": ""
-        }
-      }
-    },
-    {
-      "tag": "🇭🇰 香港-12 [原生ISP|1071ms]",
-      "server": "56481.df6h451rh.xin",
-      "server_port": 443,
-      "type": "anytls"
-    },
-    {
-      "tag": "🇭🇰 香港-13 [纯净机房|895ms]",
-      "server": "8.210.92.38",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "4fc9dc3d-0d57-49e7-9bc0-e323165241bf",
-      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.ebay.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA",
-          "short_id": "d78318845237d9a9"
-        }
-      }
-    },
-    {
-      "tag": "🇭🇰 香港-14 [纯净机房|1026ms]",
-      "server": "peaceful-lamprey.otter826.click",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "UX82473651",
-      "tls": {
-        "enabled": true,
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
     {
-      "tag": "🇭🇰 香港-15 [纯净机房|1236ms]",
-      "server": "2.26.204.46",
-      "server_port": 31003,
-      "type": "socks5"
-    },
-    {
-      "tag": "🇭🇰 香港-16 [纯净机房|1605ms]",
-      "server": "156.226.168.118",
-      "server_port": 56045,
-      "type": "vless",
-      "uuid": "d482e657-ef11-45d1-8fc9-1533a26ae35a",
-      "tls": {
-        "enabled": true,
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇭🇰 香港-17 [纯净机房|1805ms]",
+      "tag": "🇭🇰 香港-13 [纯净机房|843ms]",
       "server": "8.217.1.203",
       "server_port": 8443,
       "type": "vless",
@@ -327,61 +308,119 @@
       }
     },
     {
-      "tag": "🇭🇰 香港-18 [原生ISP|4765ms]",
-      "server": "38.207.142.92",
-      "server_port": 3443,
-      "type": "shadowsocks",
-      "method": "chacha20-ietf-poly1305",
-      "password": "woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM"
+      "tag": "🇭🇰 香港-14 [纯净机房|1218ms]",
+      "server": "47.242.19.215",
+      "server_port": 8899,
+      "type": "socks5"
+    },
+    {
+      "tag": "🇭🇰 香港-15 [纯净机房|1212ms]",
+      "server": "2.26.204.46",
+      "server_port": 31003,
+      "type": "socks5"
+    },
+    {
+      "tag": "🇭🇰 香港-16 [纯净机房|3976ms]",
+      "server": "156.226.168.221",
+      "server_port": 35193,
+      "type": "vless",
+      "uuid": "35cbae61-ee10-4cb9-abb8-4950b35e9851",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE",
+          "short_id": "e8daed2d"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰 香港-17 [纯净机房|4134ms]",
+      "server": "peaceful-lamprey.otter826.click",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "peaceful-lamprey.otter826.click",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇭🇰 香港-18 [纯净机房|4064ms]",
+      "server": "hk3n.wxgqlfx.vip",
+      "server_port": 35193,
+      "type": "vless",
+      "uuid": "35cbae61-ee10-4cb9-abb8-4950b35e9851",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE",
+          "short_id": "e8daed2d"
+        }
+      }
     },
     {
       "type": "selector",
       "tag": "🔒 🇭🇰 香港 (固定纯净IP)",
       "outbounds": [
-        "🇭🇰 香港-01 [原生ISP|652ms]",
-        "🇭🇰 香港-02 [原生ISP|669ms]",
-        "🇭🇰 香港-03 [纯净机房|649ms]",
-        "🇭🇰 香港-04 [原生ISP|862ms]",
-        "🇭🇰 香港-05 [原生ISP|876ms]",
-        "🇭🇰 香港-06 [原生ISP|878ms]",
-        "🇭🇰 香港-07 [原生ISP|890ms]",
-        "🇭🇰 香港-08 [原生ISP|891ms]",
-        "🇭🇰 香港-09 [原生ISP|893ms]",
-        "🇭🇰 香港-10 [原生ISP|894ms]",
-        "🇭🇰 香港-11 [原生ISP|893ms]",
-        "🇭🇰 香港-12 [原生ISP|1071ms]",
-        "🇭🇰 香港-13 [纯净机房|895ms]",
-        "🇭🇰 香港-14 [纯净机房|1026ms]",
-        "🇭🇰 香港-15 [纯净机房|1236ms]",
-        "🇭🇰 香港-16 [纯净机房|1605ms]",
-        "🇭🇰 香港-17 [纯净机房|1805ms]",
-        "🇭🇰 香港-18 [原生ISP|4765ms]",
+        "🇭🇰 香港-01 [原生ISP|647ms]",
+        "🇭🇰 香港-02 [原生ISP|665ms]",
+        "🇭🇰 香港-03 [纯净机房|644ms]",
+        "🇭🇰 香港-04 [原生ISP|849ms]",
+        "🇭🇰 香港-05 [原生ISP|849ms]",
+        "🇭🇰 香港-06 [原生ISP|858ms]",
+        "🇭🇰 香港-07 [原生ISP|868ms]",
+        "🇭🇰 香港-08 [原生ISP|871ms]",
+        "🇭🇰 香港-09 [原生ISP|860ms]",
+        "🇭🇰 香港-10 [纯净机房|911ms]",
+        "🇭🇰 香港-11 [原生ISP|1083ms]",
+        "🇭🇰 香港-12 [原生ISP|1091ms]",
+        "🇭🇰 香港-13 [纯净机房|843ms]",
+        "🇭🇰 香港-14 [纯净机房|1218ms]",
+        "🇭🇰 香港-15 [纯净机房|1212ms]",
+        "🇭🇰 香港-16 [纯净机房|3976ms]",
+        "🇭🇰 香港-17 [纯净机房|4134ms]",
+        "🇭🇰 香港-18 [纯净机房|4064ms]",
         "direct"
       ],
-      "default": "🇭🇰 香港-01 [原生ISP|652ms]"
+      "default": "🇭🇰 香港-01 [原生ISP|647ms]"
     },
     {
       "type": "urltest",
       "tag": "⚡ 🇭🇰 香港 (防抖优选)",
       "outbounds": [
-        "🇭🇰 香港-01 [原生ISP|652ms]",
-        "🇭🇰 香港-02 [原生ISP|669ms]",
-        "🇭🇰 香港-03 [纯净机房|649ms]",
-        "🇭🇰 香港-04 [原生ISP|862ms]",
-        "🇭🇰 香港-05 [原生ISP|876ms]",
-        "🇭🇰 香港-06 [原生ISP|878ms]",
-        "🇭🇰 香港-07 [原生ISP|890ms]",
-        "🇭🇰 香港-08 [原生ISP|891ms]",
-        "🇭🇰 香港-09 [原生ISP|893ms]",
-        "🇭🇰 香港-10 [原生ISP|894ms]",
-        "🇭🇰 香港-11 [原生ISP|893ms]",
-        "🇭🇰 香港-12 [原生ISP|1071ms]",
-        "🇭🇰 香港-13 [纯净机房|895ms]",
-        "🇭🇰 香港-14 [纯净机房|1026ms]",
-        "🇭🇰 香港-15 [纯净机房|1236ms]",
-        "🇭🇰 香港-16 [纯净机房|1605ms]",
-        "🇭🇰 香港-17 [纯净机房|1805ms]",
-        "🇭🇰 香港-18 [原生ISP|4765ms]"
+        "🇭🇰 香港-01 [原生ISP|647ms]",
+        "🇭🇰 香港-02 [原生ISP|665ms]",
+        "🇭🇰 香港-03 [纯净机房|644ms]",
+        "🇭🇰 香港-04 [原生ISP|849ms]",
+        "🇭🇰 香港-05 [原生ISP|849ms]",
+        "🇭🇰 香港-06 [原生ISP|858ms]",
+        "🇭🇰 香港-07 [原生ISP|868ms]",
+        "🇭🇰 香港-08 [原生ISP|871ms]",
+        "🇭🇰 香港-09 [原生ISP|860ms]",
+        "🇭🇰 香港-10 [纯净机房|911ms]",
+        "🇭🇰 香港-11 [原生ISP|1083ms]",
+        "🇭🇰 香港-12 [原生ISP|1091ms]",
+        "🇭🇰 香港-13 [纯净机房|843ms]",
+        "🇭🇰 香港-14 [纯净机房|1218ms]",
+        "🇭🇰 香港-15 [纯净机房|1212ms]",
+        "🇭🇰 香港-16 [纯净机房|3976ms]",
+        "🇭🇰 香港-17 [纯净机房|4134ms]",
+        "🇭🇰 香港-18 [纯净机房|4064ms]"
       ],
       "url": "http://www.google.com/generate_204",
       "interval": "600s",
@@ -389,7 +428,7 @@
       "interrupt_connect_latency": "3s"
     },
     {
-      "tag": "🇭🇰 香港-其他-01 [原生ISP|855ms]",
+      "tag": "🇭🇰 香港-其他-01 [原生ISP|840ms]",
       "server": "210.0.244.253",
       "server_port": 443,
       "type": "vless",
@@ -409,7 +448,13 @@
       }
     },
     {
-      "tag": "🇭🇰 香港-其他-02 [原生ISP|1160ms]",
+      "tag": "🇭🇰 香港-其他-02 [原生ISP|1097ms]",
+      "server": "202.85.53.25",
+      "server_port": 443,
+      "type": "http"
+    },
+    {
+      "tag": "🇭🇰 香港-其他-03 [原生ISP|1153ms]",
       "server": "fan.240104.xyz",
       "server_port": 443,
       "type": "http"
@@ -418,18 +463,20 @@
       "type": "selector",
       "tag": "🔒 🇭🇰 香港-其他 (固定纯净IP)",
       "outbounds": [
-        "🇭🇰 香港-其他-01 [原生ISP|855ms]",
-        "🇭🇰 香港-其他-02 [原生ISP|1160ms]",
+        "🇭🇰 香港-其他-01 [原生ISP|840ms]",
+        "🇭🇰 香港-其他-02 [原生ISP|1097ms]",
+        "🇭🇰 香港-其他-03 [原生ISP|1153ms]",
         "direct"
       ],
-      "default": "🇭🇰 香港-其他-01 [原生ISP|855ms]"
+      "default": "🇭🇰 香港-其他-01 [原生ISP|840ms]"
     },
     {
       "type": "urltest",
       "tag": "⚡ 🇭🇰 香港-其他 (防抖优选)",
       "outbounds": [
-        "🇭🇰 香港-其他-01 [原生ISP|855ms]",
-        "🇭🇰 香港-其他-02 [原生ISP|1160ms]"
+        "🇭🇰 香港-其他-01 [原生ISP|840ms]",
+        "🇭🇰 香港-其他-02 [原生ISP|1097ms]",
+        "🇭🇰 香港-其他-03 [原生ISP|1153ms]"
       ],
       "url": "http://www.google.com/generate_204",
       "interval": "600s",
@@ -437,7 +484,7 @@
       "interrupt_connect_latency": "3s"
     },
     {
-      "tag": "🇯🇵 日本-东京-01 [原生ISP|514ms]",
+      "tag": "🇯🇵 日本-东京-01 [原生ISP|502ms]",
       "server": "163.8.44.18",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -445,7 +492,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇯🇵 日本-东京-02 [原生ISP|517ms]",
+      "tag": "🇯🇵 日本-东京-02 [原生ISP|508ms]",
       "server": "163.8.44.9",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -453,15 +500,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇯🇵 日本-东京-03 [纯净机房|487ms]",
-      "server": "8.216.16.102",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-04 [原生ISP|517ms]",
+      "tag": "🇯🇵 日本-东京-03 [原生ISP|517ms]",
       "server": "141.11.139.102",
       "server_port": 32515,
       "type": "vmess",
@@ -470,87 +509,7 @@
       "alter_id": 0
     },
     {
-      "tag": "🇯🇵 日本-东京-05 [纯净机房|491ms]",
-      "server": "47.245.54.15",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-06 [纯净机房|499ms]",
-      "server": "8.216.18.139",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-07 [纯净机房|499ms]",
-      "server": "47.74.18.249",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-08 [纯净机房|499ms]",
-      "server": "8.216.8.135",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-09 [纯净机房|500ms]",
-      "server": "8.216.15.30",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-10 [纯净机房|508ms]",
-      "server": "47.74.27.11",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-11 [纯净机房|508ms]",
-      "server": "8.216.9.15",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-12 [纯净机房|510ms]",
-      "server": "8.209.221.183",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-13 [纯净机房|511ms]",
-      "server": "8.216.14.94",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-14 [纯净机房|512ms]",
-      "server": "8.216.3.83",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-15 [纯净机房|516ms]",
+      "tag": "🇯🇵 日本-东京-04 [纯净机房|494ms]",
       "server": "47.245.42.226",
       "server_port": 5555,
       "type": "shadowsocks",
@@ -558,15 +517,31 @@
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本-东京-16 [纯净机房|518ms]",
-      "server": "8.209.199.75",
+      "tag": "🇯🇵 日本-东京-05 [纯净机房|498ms]",
+      "server": "8.216.3.83",
       "server_port": 5555,
       "type": "shadowsocks",
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本-东京-17 [纯净机房|518ms]",
+      "tag": "🇯🇵 日本-东京-06 [纯净机房|503ms]",
+      "server": "8.216.9.15",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-07 [纯净机房|504ms]",
+      "server": "8.216.8.135",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-08 [纯净机房|511ms]",
       "server": "47.245.32.129",
       "server_port": 5555,
       "type": "shadowsocks",
@@ -574,44 +549,15 @@
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本-东京-18 [纯净机房|520ms]",
-      "server": "8.209.221.90",
+      "tag": "🇯🇵 日本-东京-09 [纯净机房|511ms]",
+      "server": "8.216.18.139",
       "server_port": 5555,
       "type": "shadowsocks",
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本-东京-19 [原生ISP|670ms]",
-      "server": "38.207.136.179",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co",
-          "short_id": "e60808a5876b245d"
-        }
-      }
-    },
-    {
-      "tag": "🇯🇵 日本-东京-20 [纯净机房|522ms]",
-      "server": "8.216.17.86",
-      "server_port": 6666,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-21 [纯净机房|522ms]",
+      "tag": "🇯🇵 日本-东京-10 [纯净机房|513ms]",
       "server": "47.74.41.139",
       "server_port": 5555,
       "type": "shadowsocks",
@@ -619,7 +565,55 @@
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本-东京-22 [原生ISP|685ms]",
+      "tag": "🇯🇵 日本-东京-11 [纯净机房|518ms]",
+      "server": "8.211.174.191",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-12 [纯净机房|518ms]",
+      "server": "8.209.221.183",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-13 [纯净机房|519ms]",
+      "server": "47.245.54.15",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-14 [纯净机房|519ms]",
+      "server": "8.216.17.86",
+      "server_port": 6666,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-15 [纯净机房|519ms]",
+      "server": "47.74.27.11",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-16 [纯净机房|520ms]",
+      "server": "8.209.222.150",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-17 [原生ISP|687ms]",
       "server": "163.8.44.8",
       "server_port": 1270,
       "type": "vmess",
@@ -633,16 +627,88 @@
       }
     },
     {
-      "tag": "🇯🇵 日本-东京-23 [纯净机房|538ms]",
-      "server": "8.209.222.150",
+      "tag": "🇯🇵 日本-东京-18 [纯净机房|494ms]",
+      "server": "8.209.253.213",
       "server_port": 5555,
       "type": "shadowsocks",
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本-东京-24 [原生ISP|701ms]",
-      "server": "163.8.44.17",
+      "tag": "🇯🇵 日本-东京-19 [纯净机房|496ms]",
+      "server": "47.245.40.193",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-20 [纯净机房|502ms]",
+      "server": "8.216.4.158",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-21 [纯净机房|505ms]",
+      "server": "47.74.40.243",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-22 [纯净机房|507ms]",
+      "server": "8.216.7.10",
+      "server_port": 6666,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-23 [纯净机房|508ms]",
+      "server": "8.216.17.19",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-24 [纯净机房|508ms]",
+      "server": "8.211.128.146",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-25 [纯净机房|509ms]",
+      "server": "8.216.8.176",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-26 [纯净机房|509ms]",
+      "server": "8.216.11.25",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-27 [纯净机房|512ms]",
+      "server": "8.216.18.173",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-28 [原生ISP|663ms]",
+      "server": "82.47.148.8",
       "server_port": 1270,
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -655,111 +721,15 @@
       }
     },
     {
-      "tag": "🇯🇵 日本-东京-25 [纯净机房|487ms]",
-      "server": "8.216.18.189",
+      "tag": "🇯🇵 日本-东京-29 [纯净机房|514ms]",
+      "server": "8.209.236.164",
       "server_port": 5555,
       "type": "shadowsocks",
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本-东京-26 [纯净机房|487ms]",
-      "server": "8.216.7.10",
-      "server_port": 6666,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-27 [纯净机房|489ms]",
-      "server": "8.216.8.0",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-28 [纯净机房|496ms]",
-      "server": "8.209.197.190",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-29 [纯净机房|496ms]",
-      "server": "8.211.174.60",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-30 [纯净机房|498ms]",
-      "server": "8.211.130.59",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-31 [纯净机房|500ms]",
-      "server": "8.216.15.55",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-32 [纯净机房|501ms]",
-      "server": "8.216.14.14",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-33 [纯净机房|501ms]",
-      "server": "8.216.18.173",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-34 [纯净机房|502ms]",
-      "server": "47.91.15.111",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-35 [纯净机房|503ms]",
-      "server": "47.74.24.29",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-36 [纯净机房|504ms]",
-      "server": "47.91.15.175",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-37 [纯净机房|505ms]",
-      "server": "8.216.6.223",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-38 [纯净机房|506ms]",
+      "tag": "🇯🇵 日本-东京-30 [纯净机房|514ms]",
       "server": "8.216.3.160",
       "server_port": 5555,
       "type": "shadowsocks",
@@ -767,71 +737,7 @@
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本-东京-39 [纯净机房|508ms]",
-      "server": "8.209.253.213",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-40 [纯净机房|508ms]",
-      "server": "8.216.9.151",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-41 [纯净机房|508ms]",
-      "server": "47.91.18.202",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-42 [纯净机房|509ms]",
-      "server": "8.209.196.11",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-43 [纯净机房|510ms]",
-      "server": "8.216.4.158",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-44 [纯净机房|510ms]",
-      "server": "8.211.129.80",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-45 [纯净机房|510ms]",
-      "server": "8.216.8.185",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-46 [纯净机房|510ms]",
-      "server": "8.216.17.52",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-47 [纯净机房|510ms]",
+      "tag": "🇯🇵 日本-东京-31 [纯净机房|514ms]",
       "server": "47.91.2.13",
       "server_port": 5555,
       "type": "shadowsocks",
@@ -839,39 +745,7 @@
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本-东京-48 [纯净机房|511ms]",
-      "server": "8.216.9.154",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-49 [纯净机房|511ms]",
-      "server": "8.211.128.146",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-50 [纯净机房|511ms]",
-      "server": "8.216.0.168",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-51 [纯净机房|512ms]",
-      "server": "8.216.8.176",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-52 [纯净机房|513ms]",
+      "tag": "🇯🇵 日本-东京-32 [纯净机房|515ms]",
       "server": "47.74.0.207",
       "server_port": 5555,
       "type": "shadowsocks",
@@ -879,173 +753,15 @@
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本-东京-53 [纯净机房|513ms]",
-      "server": "47.74.40.77",
+      "tag": "🇯🇵 日本-东京-33 [纯净机房|516ms]",
+      "server": "8.216.8.185",
       "server_port": 5555,
       "type": "shadowsocks",
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本-东京-54 [纯净机房|513ms]",
-      "server": "8.209.198.176",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-55 [纯净机房|514ms]",
-      "server": "8.216.15.46",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-56 [纯净机房|514ms]",
-      "server": "8.216.1.127",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-57 [纯净机房|514ms]",
-      "server": "8.211.131.30",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-58 [纯净机房|514ms]",
-      "server": "47.74.40.243",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-59 [纯净机房|514ms]",
-      "server": "47.91.31.150",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-60 [纯净机房|515ms]",
-      "server": "8.216.9.42",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-61 [纯净机房|515ms]",
-      "server": "8.216.9.142",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-62 [纯净机房|515ms]",
-      "server": "8.216.18.167",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-63 [纯净机房|515ms]",
-      "server": "8.216.16.98",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-64 [纯净机房|516ms]",
-      "server": "8.209.236.2",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-65 [纯净机房|516ms]",
-      "server": "8.216.9.41",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-66 [纯净机房|516ms]",
-      "server": "8.209.249.190",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-67 [原生ISP|666ms]",
-      "server": "82.47.148.24",
-      "server_port": 11371,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇯🇵 日本-东京-68 [纯净机房|519ms]",
-      "server": "47.91.29.60",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-69 [纯净机房|521ms]",
-      "server": "8.216.17.189",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-70 [纯净机房|524ms]",
-      "server": "8.216.18.170",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-71 [纯净机房|524ms]",
-      "server": "8.216.10.204",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-72 [纯净机房|526ms]",
-      "server": "47.74.17.125",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-73 [纯净机房|531ms]",
+      "tag": "🇯🇵 日本-东京-34 [纯净机房|516ms]",
       "server": "8.216.9.190",
       "server_port": 5555,
       "type": "shadowsocks",
@@ -1053,54 +769,15 @@
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本-东京-74 [原生ISP|685ms]",
-      "server": "82.47.148.33",
-      "server_port": 11371,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
+      "tag": "🇯🇵 日本-东京-35 [纯净机房|516ms]",
+      "server": "47.91.15.111",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本-东京-75 [原生ISP|687ms]",
-      "server": "82.47.148.16",
-      "server_port": 52014,
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "tag": "🇯🇵 日本-东京-76 [纯净机房|657ms]",
-      "server": "94.177.131.173",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "UX82473651",
-      "tls": {
-        "enabled": true,
-        "server_name": "logical-kodiak.otter826.click",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇯🇵 日本-东京-77 [原生ISP|690ms]",
+      "tag": "🇯🇵 日本-东京-36 [原生ISP|666ms]",
       "server": "82.47.148.34",
       "server_port": 52014,
       "type": "vless",
@@ -1121,7 +798,138 @@
       }
     },
     {
-      "tag": "🇯🇵 日本-东京-78 [原生ISP|706ms]",
+      "tag": "🇯🇵 日本-东京-37 [纯净机房|517ms]",
+      "server": "8.216.7.48",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-38 [纯净机房|517ms]",
+      "server": "8.216.4.146",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-39 [纯净机房|519ms]",
+      "server": "8.216.0.168",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-40 [原生ISP|669ms]",
+      "server": "82.47.148.7",
+      "server_port": 52014,
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 日本-东京-41 [纯净机房|520ms]",
+      "server": "8.209.236.2",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-42 [纯净机房|521ms]",
+      "server": "8.216.5.89",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-43 [纯净机房|521ms]",
+      "server": "8.216.10.204",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-44 [纯净机房|522ms]",
+      "server": "8.209.198.176",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-45 [纯净机房|522ms]",
+      "server": "8.216.16.98",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-46 [原生ISP|672ms]",
+      "server": "82.47.148.24",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇯🇵 日本-东京-47 [纯净机房|524ms]",
+      "server": "8.216.8.0",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-48 [纯净机房|524ms]",
+      "server": "8.216.17.189",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-49 [纯净机房|525ms]",
+      "server": "47.91.31.150",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-50 [纯净机房|527ms]",
+      "server": "47.91.15.175",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-51 [原生ISP|677ms]",
       "server": "82.47.148.25",
       "server_port": 52014,
       "type": "vless",
@@ -1142,23 +950,145 @@
       }
     },
     {
-      "tag": "🇯🇵 日本-东京-79 [纯净机房|718ms]",
-      "server": "8.211.174.191",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
+      "tag": "🇯🇵 日本-东京-52 [原生ISP|678ms]",
+      "server": "82.47.148.35",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
     },
     {
-      "tag": "🇯🇵 日本-东京-80 [纯净机房|718ms]",
-      "server": "8.216.6.19",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
+      "tag": "🇯🇵 日本-东京-53 [原生ISP|678ms]",
+      "server": "82.47.148.17",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
     },
     {
-      "tag": "🇯🇵 日本-东京-81 [纯净机房|730ms]",
+      "tag": "🇯🇵 日本-东京-54 [原生ISP|679ms]",
+      "server": "82.47.148.26",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇯🇵 日本-东京-55 [原生ISP|681ms]",
+      "server": "82.47.148.6",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇯🇵 日本-东京-56 [纯净机房|652ms]",
+      "server": "94.177.131.173",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "logical-kodiak.otter826.click",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇯🇵 日本-东京-57 [原生ISP|686ms]",
+      "server": "82.47.148.16",
+      "server_port": 52014,
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 日本-东京-58 [原生ISP|692ms]",
+      "server": "82.47.148.33",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇯🇵 日本-东京-59 [原生ISP|698ms]",
+      "server": "82.47.148.15",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇯🇵 日本-东京-60 [原生ISP|845ms]",
+      "server": "38.207.136.179",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co",
+          "short_id": "e60808a5876b245d"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 日本-东京-61 [纯净机房|723ms]",
       "server": "logical-kodiak.otter826.click",
       "server_port": 443,
       "type": "trojan",
@@ -1170,219 +1100,7 @@
       }
     },
     {
-      "tag": "🇯🇵 日本-东京-82 [原生ISP|810ms]",
-      "server": "14.137.237.91",
-      "server_port": 443,
-      "type": "http"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-83 [纯净机房|675ms]",
-      "server": "158.101.151.157",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8",
-          "short_id": "684c7531e599dec0"
-        }
-      }
-    },
-    {
-      "tag": "🇯🇵 日本-东京-84 [纯净机房|700ms]",
-      "server": "8.216.4.146",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-85 [纯净机房|701ms]",
-      "server": "8.209.249.205",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-86 [纯净机房|707ms]",
-      "server": "8.216.7.48",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-87 [纯净机房|707ms]",
-      "server": "47.245.40.193",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-88 [纯净机房|710ms]",
-      "server": "8.216.11.25",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-89 [纯净机房|716ms]",
-      "server": "8.211.132.94",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-90 [原生ISP|965ms]",
-      "server": "fan.571589.xyz",
-      "server_port": 443,
-      "type": "http"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-91 [纯净机房|920ms]",
-      "server": "8.209.236.164",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-92 [纯净机房|1145ms]",
-      "server": "8.209.245.25",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-93 [纯净机房|1048ms]",
-      "server": "jp.075661.xyz",
-      "server_port": 46935,
-      "type": "vless",
-      "uuid": "7a87d516-058e-495a-bc09-e527178639b4",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "yahoo.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4",
-          "short_id": "e582410c5e3ccd68"
-        }
-      }
-    },
-    {
-      "tag": "🇯🇵 日本-东京-94 [纯净机房|1112ms]",
-      "server": "8.216.9.217",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-95 [纯净机房|1146ms]",
-      "server": "8.216.17.19",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-96 [纯净机房|1172ms]",
-      "server": "8.216.19.169",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-97 [纯净机房|1259ms]",
-      "server": "47.91.16.50",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-98 [纯净机房|1277ms]",
-      "server": "62.106.70.68",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp3.yohototo.top",
-        "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/tyxyws",
-        "headers": {
-          "Host": "jp3.yohototo.top"
-        }
-      }
-    },
-    {
-      "tag": "🇯🇵 日本-东京-99 [纯净机房|1320ms]",
-      "server": "8.216.7.248",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-100 [纯净机房|1349ms]",
-      "server": "8.216.5.89",
-      "server_port": 5555,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-101 [纯净机房|1429ms]",
-      "server": "84.247.155.196",
-      "server_port": 443,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "3eOFeNssde7PYYMv"
-    },
-    {
-      "tag": "🇯🇵 日本-东京-102 [纯净机房|1612ms]",
-      "server": "154.31.114.162",
-      "server_port": 8443,
-      "type": "vless",
-      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp3.yohototo.top",
-        "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/tyxyws",
-        "headers": {
-          "Host": "jp3.yohototo.top"
-        }
-      }
-    },
-    {
-      "tag": "🇯🇵 日本-东京-103 [纯净机房|2799ms]",
+      "tag": "🇯🇵 日本-东京-62 [纯净机房|746ms]",
       "server": "177.3.88.104",
       "server_port": 46977,
       "type": "vless",
@@ -1403,18 +1121,103 @@
       }
     },
     {
-      "tag": "🇯🇵 日本-东京-104 [纯净机房|2717ms]",
-      "server": "43.170.8.95",
+      "tag": "🇯🇵 日本-东京-63 [纯净机房|659ms]",
+      "server": "84.247.155.196",
+      "server_port": 443,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "3eOFeNssde7PYYMv"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-64 [纯净机房|674ms]",
+      "server": "168.110.63.247",
+      "server_port": 8081,
+      "type": "vmess",
+      "uuid": "c3bde296-8e44-4b8c-a325-577d5b3cc7c8",
+      "security": "auto",
+      "alter_id": 0,
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": ""
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 日本-东京-65 [纯净机房|680ms]",
+      "server": "8.216.19.169",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-66 [纯净机房|717ms]",
+      "server": "8.216.15.55",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-67 [原生ISP|917ms]",
+      "server": "14.137.237.91",
+      "server_port": 443,
+      "type": "http"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-68 [纯净机房|847ms]",
+      "server": "158.101.151.157",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8",
+          "short_id": "684c7531e599dec0"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 日本-东京-69 [原生ISP|1002ms]",
+      "server": "fan.571589.xyz",
+      "server_port": 443,
+      "type": "http"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-70 [纯净机房|928ms]",
+      "server": "47.91.16.50",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-71 [纯净机房|1169ms]",
+      "server": "47.74.40.77",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-72 [纯净机房|1177ms]",
+      "server": "62.106.70.68",
       "server_port": 443,
       "type": "vless",
       "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
       "tls": {
         "enabled": true,
         "server_name": "jp3.yohototo.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "unsafe"
-        },
         "insecure": true
       },
       "transport": {
@@ -1426,23 +1229,72 @@
       }
     },
     {
-      "tag": "🇯🇵 日本-东京-105 [原生ISP|3999ms]",
-      "server": "23.175.24.62",
+      "tag": "🇯🇵 日本-东京-73 [纯净机房|1281ms]",
+      "server": "172.64.152.19",
       "server_port": 443,
       "type": "vless",
-      "uuid": "f0c9d84f-f740-4652-9ebb-d9dcca00c69f",
-      "flow": "xtls-rprx-vision",
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
       "tls": {
         "enabled": true,
-        "server_name": "www.apple.com",
+        "server_name": "jp3.yohototo.top",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/tyxyws",
+        "headers": {
+          "Host": "jp3.yohototo.top"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 日本-东京-74 [纯净机房|1379ms]",
+      "server": "104.21.0.1",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp3.yohototo.top",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/tyxyws",
+        "headers": {
+          "Host": "jp3.yohototo.top"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 日本-东京-75 [纯净机房|1548ms]",
+      "server": "8.209.199.75",
+      "server_port": 5555,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本-东京-76 [纯净机房|1459ms]",
+      "server": "104.16.244.34",
+      "server_port": 2053,
+      "type": "vless",
+      "uuid": "97514cec-cf70-42b1-9743-3f89122adc8e",
+      "tls": {
+        "enabled": true,
+        "server_name": "cffq.pages.dev",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
-        "reality": {
-          "enabled": true,
-          "public_key": "c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU",
-          "short_id": "a63367d06006b716"
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "cffq.pages.dev",
+          "User-Agent": "Mozilla/5.0 (Windows; U; Windows NT 6.1; de-DE) AppleWebKit/534.17 (KHTML, like Gecko) Chrome/10.0.649.0 Safari/534.17"
         }
       }
     },
@@ -1450,224 +1302,166 @@
       "type": "selector",
       "tag": "🔒 🇯🇵 日本-东京 (固定纯净IP)",
       "outbounds": [
-        "🇯🇵 日本-东京-01 [原生ISP|514ms]",
-        "🇯🇵 日本-东京-02 [原生ISP|517ms]",
-        "🇯🇵 日本-东京-03 [纯净机房|487ms]",
-        "🇯🇵 日本-东京-04 [原生ISP|517ms]",
-        "🇯🇵 日本-东京-05 [纯净机房|491ms]",
-        "🇯🇵 日本-东京-06 [纯净机房|499ms]",
-        "🇯🇵 日本-东京-07 [纯净机房|499ms]",
-        "🇯🇵 日本-东京-08 [纯净机房|499ms]",
-        "🇯🇵 日本-东京-09 [纯净机房|500ms]",
-        "🇯🇵 日本-东京-10 [纯净机房|508ms]",
-        "🇯🇵 日本-东京-11 [纯净机房|508ms]",
-        "🇯🇵 日本-东京-12 [纯净机房|510ms]",
-        "🇯🇵 日本-东京-13 [纯净机房|511ms]",
-        "🇯🇵 日本-东京-14 [纯净机房|512ms]",
-        "🇯🇵 日本-东京-15 [纯净机房|516ms]",
-        "🇯🇵 日本-东京-16 [纯净机房|518ms]",
-        "🇯🇵 日本-东京-17 [纯净机房|518ms]",
-        "🇯🇵 日本-东京-18 [纯净机房|520ms]",
-        "🇯🇵 日本-东京-19 [原生ISP|670ms]",
-        "🇯🇵 日本-东京-20 [纯净机房|522ms]",
-        "🇯🇵 日本-东京-21 [纯净机房|522ms]",
-        "🇯🇵 日本-东京-22 [原生ISP|685ms]",
-        "🇯🇵 日本-东京-23 [纯净机房|538ms]",
-        "🇯🇵 日本-东京-24 [原生ISP|701ms]",
-        "🇯🇵 日本-东京-25 [纯净机房|487ms]",
-        "🇯🇵 日本-东京-26 [纯净机房|487ms]",
-        "🇯🇵 日本-东京-27 [纯净机房|489ms]",
-        "🇯🇵 日本-东京-28 [纯净机房|496ms]",
-        "🇯🇵 日本-东京-29 [纯净机房|496ms]",
-        "🇯🇵 日本-东京-30 [纯净机房|498ms]",
-        "🇯🇵 日本-东京-31 [纯净机房|500ms]",
-        "🇯🇵 日本-东京-32 [纯净机房|501ms]",
-        "🇯🇵 日本-东京-33 [纯净机房|501ms]",
-        "🇯🇵 日本-东京-34 [纯净机房|502ms]",
-        "🇯🇵 日本-东京-35 [纯净机房|503ms]",
-        "🇯🇵 日本-东京-36 [纯净机房|504ms]",
-        "🇯🇵 日本-东京-37 [纯净机房|505ms]",
-        "🇯🇵 日本-东京-38 [纯净机房|506ms]",
-        "🇯🇵 日本-东京-39 [纯净机房|508ms]",
-        "🇯🇵 日本-东京-40 [纯净机房|508ms]",
-        "🇯🇵 日本-东京-41 [纯净机房|508ms]",
-        "🇯🇵 日本-东京-42 [纯净机房|509ms]",
-        "🇯🇵 日本-东京-43 [纯净机房|510ms]",
-        "🇯🇵 日本-东京-44 [纯净机房|510ms]",
-        "🇯🇵 日本-东京-45 [纯净机房|510ms]",
-        "🇯🇵 日本-东京-46 [纯净机房|510ms]",
-        "🇯🇵 日本-东京-47 [纯净机房|510ms]",
-        "🇯🇵 日本-东京-48 [纯净机房|511ms]",
-        "🇯🇵 日本-东京-49 [纯净机房|511ms]",
-        "🇯🇵 日本-东京-50 [纯净机房|511ms]",
-        "🇯🇵 日本-东京-51 [纯净机房|512ms]",
-        "🇯🇵 日本-东京-52 [纯净机房|513ms]",
-        "🇯🇵 日本-东京-53 [纯净机房|513ms]",
-        "🇯🇵 日本-东京-54 [纯净机房|513ms]",
-        "🇯🇵 日本-东京-55 [纯净机房|514ms]",
-        "🇯🇵 日本-东京-56 [纯净机房|514ms]",
-        "🇯🇵 日本-东京-57 [纯净机房|514ms]",
-        "🇯🇵 日本-东京-58 [纯净机房|514ms]",
-        "🇯🇵 日本-东京-59 [纯净机房|514ms]",
-        "🇯🇵 日本-东京-60 [纯净机房|515ms]",
-        "🇯🇵 日本-东京-61 [纯净机房|515ms]",
-        "🇯🇵 日本-东京-62 [纯净机房|515ms]",
-        "🇯🇵 日本-东京-63 [纯净机房|515ms]",
-        "🇯🇵 日本-东京-64 [纯净机房|516ms]",
-        "🇯🇵 日本-东京-65 [纯净机房|516ms]",
-        "🇯🇵 日本-东京-66 [纯净机房|516ms]",
-        "🇯🇵 日本-东京-67 [原生ISP|666ms]",
-        "🇯🇵 日本-东京-68 [纯净机房|519ms]",
-        "🇯🇵 日本-东京-69 [纯净机房|521ms]",
-        "🇯🇵 日本-东京-70 [纯净机房|524ms]",
-        "🇯🇵 日本-东京-71 [纯净机房|524ms]",
-        "🇯🇵 日本-东京-72 [纯净机房|526ms]",
-        "🇯🇵 日本-东京-73 [纯净机房|531ms]",
-        "🇯🇵 日本-东京-74 [原生ISP|685ms]",
-        "🇯🇵 日本-东京-75 [原生ISP|687ms]",
-        "🇯🇵 日本-东京-76 [纯净机房|657ms]",
-        "🇯🇵 日本-东京-77 [原生ISP|690ms]",
-        "🇯🇵 日本-东京-78 [原生ISP|706ms]",
-        "🇯🇵 日本-东京-79 [纯净机房|718ms]",
-        "🇯🇵 日本-东京-80 [纯净机房|718ms]",
-        "🇯🇵 日本-东京-81 [纯净机房|730ms]",
-        "🇯🇵 日本-东京-82 [原生ISP|810ms]",
-        "🇯🇵 日本-东京-83 [纯净机房|675ms]",
-        "🇯🇵 日本-东京-84 [纯净机房|700ms]",
-        "🇯🇵 日本-东京-85 [纯净机房|701ms]",
-        "🇯🇵 日本-东京-86 [纯净机房|707ms]",
-        "🇯🇵 日本-东京-87 [纯净机房|707ms]",
-        "🇯🇵 日本-东京-88 [纯净机房|710ms]",
-        "🇯🇵 日本-东京-89 [纯净机房|716ms]",
-        "🇯🇵 日本-东京-90 [原生ISP|965ms]",
-        "🇯🇵 日本-东京-91 [纯净机房|920ms]",
-        "🇯🇵 日本-东京-92 [纯净机房|1145ms]",
-        "🇯🇵 日本-东京-93 [纯净机房|1048ms]",
-        "🇯🇵 日本-东京-94 [纯净机房|1112ms]",
-        "🇯🇵 日本-东京-95 [纯净机房|1146ms]",
-        "🇯🇵 日本-东京-96 [纯净机房|1172ms]",
-        "🇯🇵 日本-东京-97 [纯净机房|1259ms]",
-        "🇯🇵 日本-东京-98 [纯净机房|1277ms]",
-        "🇯🇵 日本-东京-99 [纯净机房|1320ms]",
-        "🇯🇵 日本-东京-100 [纯净机房|1349ms]",
-        "🇯🇵 日本-东京-101 [纯净机房|1429ms]",
-        "🇯🇵 日本-东京-102 [纯净机房|1612ms]",
-        "🇯🇵 日本-东京-103 [纯净机房|2799ms]",
-        "🇯🇵 日本-东京-104 [纯净机房|2717ms]",
-        "🇯🇵 日本-东京-105 [原生ISP|3999ms]",
+        "🇯🇵 日本-东京-01 [原生ISP|502ms]",
+        "🇯🇵 日本-东京-02 [原生ISP|508ms]",
+        "🇯🇵 日本-东京-03 [原生ISP|517ms]",
+        "🇯🇵 日本-东京-04 [纯净机房|494ms]",
+        "🇯🇵 日本-东京-05 [纯净机房|498ms]",
+        "🇯🇵 日本-东京-06 [纯净机房|503ms]",
+        "🇯🇵 日本-东京-07 [纯净机房|504ms]",
+        "🇯🇵 日本-东京-08 [纯净机房|511ms]",
+        "🇯🇵 日本-东京-09 [纯净机房|511ms]",
+        "🇯🇵 日本-东京-10 [纯净机房|513ms]",
+        "🇯🇵 日本-东京-11 [纯净机房|518ms]",
+        "🇯🇵 日本-东京-12 [纯净机房|518ms]",
+        "🇯🇵 日本-东京-13 [纯净机房|519ms]",
+        "🇯🇵 日本-东京-14 [纯净机房|519ms]",
+        "🇯🇵 日本-东京-15 [纯净机房|519ms]",
+        "🇯🇵 日本-东京-16 [纯净机房|520ms]",
+        "🇯🇵 日本-东京-17 [原生ISP|687ms]",
+        "🇯🇵 日本-东京-18 [纯净机房|494ms]",
+        "🇯🇵 日本-东京-19 [纯净机房|496ms]",
+        "🇯🇵 日本-东京-20 [纯净机房|502ms]",
+        "🇯🇵 日本-东京-21 [纯净机房|505ms]",
+        "🇯🇵 日本-东京-22 [纯净机房|507ms]",
+        "🇯🇵 日本-东京-23 [纯净机房|508ms]",
+        "🇯🇵 日本-东京-24 [纯净机房|508ms]",
+        "🇯🇵 日本-东京-25 [纯净机房|509ms]",
+        "🇯🇵 日本-东京-26 [纯净机房|509ms]",
+        "🇯🇵 日本-东京-27 [纯净机房|512ms]",
+        "🇯🇵 日本-东京-28 [原生ISP|663ms]",
+        "🇯🇵 日本-东京-29 [纯净机房|514ms]",
+        "🇯🇵 日本-东京-30 [纯净机房|514ms]",
+        "🇯🇵 日本-东京-31 [纯净机房|514ms]",
+        "🇯🇵 日本-东京-32 [纯净机房|515ms]",
+        "🇯🇵 日本-东京-33 [纯净机房|516ms]",
+        "🇯🇵 日本-东京-34 [纯净机房|516ms]",
+        "🇯🇵 日本-东京-35 [纯净机房|516ms]",
+        "🇯🇵 日本-东京-36 [原生ISP|666ms]",
+        "🇯🇵 日本-东京-37 [纯净机房|517ms]",
+        "🇯🇵 日本-东京-38 [纯净机房|517ms]",
+        "🇯🇵 日本-东京-39 [纯净机房|519ms]",
+        "🇯🇵 日本-东京-40 [原生ISP|669ms]",
+        "🇯🇵 日本-东京-41 [纯净机房|520ms]",
+        "🇯🇵 日本-东京-42 [纯净机房|521ms]",
+        "🇯🇵 日本-东京-43 [纯净机房|521ms]",
+        "🇯🇵 日本-东京-44 [纯净机房|522ms]",
+        "🇯🇵 日本-东京-45 [纯净机房|522ms]",
+        "🇯🇵 日本-东京-46 [原生ISP|672ms]",
+        "🇯🇵 日本-东京-47 [纯净机房|524ms]",
+        "🇯🇵 日本-东京-48 [纯净机房|524ms]",
+        "🇯🇵 日本-东京-49 [纯净机房|525ms]",
+        "🇯🇵 日本-东京-50 [纯净机房|527ms]",
+        "🇯🇵 日本-东京-51 [原生ISP|677ms]",
+        "🇯🇵 日本-东京-52 [原生ISP|678ms]",
+        "🇯🇵 日本-东京-53 [原生ISP|678ms]",
+        "🇯🇵 日本-东京-54 [原生ISP|679ms]",
+        "🇯🇵 日本-东京-55 [原生ISP|681ms]",
+        "🇯🇵 日本-东京-56 [纯净机房|652ms]",
+        "🇯🇵 日本-东京-57 [原生ISP|686ms]",
+        "🇯🇵 日本-东京-58 [原生ISP|692ms]",
+        "🇯🇵 日本-东京-59 [原生ISP|698ms]",
+        "🇯🇵 日本-东京-60 [原生ISP|845ms]",
+        "🇯🇵 日本-东京-61 [纯净机房|723ms]",
+        "🇯🇵 日本-东京-62 [纯净机房|746ms]",
+        "🇯🇵 日本-东京-63 [纯净机房|659ms]",
+        "🇯🇵 日本-东京-64 [纯净机房|674ms]",
+        "🇯🇵 日本-东京-65 [纯净机房|680ms]",
+        "🇯🇵 日本-东京-66 [纯净机房|717ms]",
+        "🇯🇵 日本-东京-67 [原生ISP|917ms]",
+        "🇯🇵 日本-东京-68 [纯净机房|847ms]",
+        "🇯🇵 日本-东京-69 [原生ISP|1002ms]",
+        "🇯🇵 日本-东京-70 [纯净机房|928ms]",
+        "🇯🇵 日本-东京-71 [纯净机房|1169ms]",
+        "🇯🇵 日本-东京-72 [纯净机房|1177ms]",
+        "🇯🇵 日本-东京-73 [纯净机房|1281ms]",
+        "🇯🇵 日本-东京-74 [纯净机房|1379ms]",
+        "🇯🇵 日本-东京-75 [纯净机房|1548ms]",
+        "🇯🇵 日本-东京-76 [纯净机房|1459ms]",
         "direct"
       ],
-      "default": "🇯🇵 日本-东京-01 [原生ISP|514ms]"
+      "default": "🇯🇵 日本-东京-01 [原生ISP|502ms]"
     },
     {
       "type": "urltest",
       "tag": "⚡ 🇯🇵 日本-东京 (防抖优选)",
       "outbounds": [
-        "🇯🇵 日本-东京-01 [原生ISP|514ms]",
-        "🇯🇵 日本-东京-02 [原生ISP|517ms]",
-        "🇯🇵 日本-东京-03 [纯净机房|487ms]",
-        "🇯🇵 日本-东京-04 [原生ISP|517ms]",
-        "🇯🇵 日本-东京-05 [纯净机房|491ms]",
-        "🇯🇵 日本-东京-06 [纯净机房|499ms]",
-        "🇯🇵 日本-东京-07 [纯净机房|499ms]",
-        "🇯🇵 日本-东京-08 [纯净机房|499ms]",
-        "🇯🇵 日本-东京-09 [纯净机房|500ms]",
-        "🇯🇵 日本-东京-10 [纯净机房|508ms]",
-        "🇯🇵 日本-东京-11 [纯净机房|508ms]",
-        "🇯🇵 日本-东京-12 [纯净机房|510ms]",
-        "🇯🇵 日本-东京-13 [纯净机房|511ms]",
-        "🇯🇵 日本-东京-14 [纯净机房|512ms]",
-        "🇯🇵 日本-东京-15 [纯净机房|516ms]",
-        "🇯🇵 日本-东京-16 [纯净机房|518ms]",
-        "🇯🇵 日本-东京-17 [纯净机房|518ms]",
-        "🇯🇵 日本-东京-18 [纯净机房|520ms]",
-        "🇯🇵 日本-东京-19 [原生ISP|670ms]",
-        "🇯🇵 日本-东京-20 [纯净机房|522ms]",
-        "🇯🇵 日本-东京-21 [纯净机房|522ms]",
-        "🇯🇵 日本-东京-22 [原生ISP|685ms]",
-        "🇯🇵 日本-东京-23 [纯净机房|538ms]",
-        "🇯🇵 日本-东京-24 [原生ISP|701ms]",
-        "🇯🇵 日本-东京-25 [纯净机房|487ms]",
-        "🇯🇵 日本-东京-26 [纯净机房|487ms]",
-        "🇯🇵 日本-东京-27 [纯净机房|489ms]",
-        "🇯🇵 日本-东京-28 [纯净机房|496ms]",
-        "🇯🇵 日本-东京-29 [纯净机房|496ms]",
-        "🇯🇵 日本-东京-30 [纯净机房|498ms]",
-        "🇯🇵 日本-东京-31 [纯净机房|500ms]",
-        "🇯🇵 日本-东京-32 [纯净机房|501ms]",
-        "🇯🇵 日本-东京-33 [纯净机房|501ms]",
-        "🇯🇵 日本-东京-34 [纯净机房|502ms]",
-        "🇯🇵 日本-东京-35 [纯净机房|503ms]",
-        "🇯🇵 日本-东京-36 [纯净机房|504ms]",
-        "🇯🇵 日本-东京-37 [纯净机房|505ms]",
-        "🇯🇵 日本-东京-38 [纯净机房|506ms]",
-        "🇯🇵 日本-东京-39 [纯净机房|508ms]",
-        "🇯🇵 日本-东京-40 [纯净机房|508ms]",
-        "🇯🇵 日本-东京-41 [纯净机房|508ms]",
-        "🇯🇵 日本-东京-42 [纯净机房|509ms]",
-        "🇯🇵 日本-东京-43 [纯净机房|510ms]",
-        "🇯🇵 日本-东京-44 [纯净机房|510ms]",
-        "🇯🇵 日本-东京-45 [纯净机房|510ms]",
-        "🇯🇵 日本-东京-46 [纯净机房|510ms]",
-        "🇯🇵 日本-东京-47 [纯净机房|510ms]",
-        "🇯🇵 日本-东京-48 [纯净机房|511ms]",
-        "🇯🇵 日本-东京-49 [纯净机房|511ms]",
-        "🇯🇵 日本-东京-50 [纯净机房|511ms]",
-        "🇯🇵 日本-东京-51 [纯净机房|512ms]",
-        "🇯🇵 日本-东京-52 [纯净机房|513ms]",
-        "🇯🇵 日本-东京-53 [纯净机房|513ms]",
-        "🇯🇵 日本-东京-54 [纯净机房|513ms]",
-        "🇯🇵 日本-东京-55 [纯净机房|514ms]",
-        "🇯🇵 日本-东京-56 [纯净机房|514ms]",
-        "🇯🇵 日本-东京-57 [纯净机房|514ms]",
-        "🇯🇵 日本-东京-58 [纯净机房|514ms]",
-        "🇯🇵 日本-东京-59 [纯净机房|514ms]",
-        "🇯🇵 日本-东京-60 [纯净机房|515ms]",
-        "🇯🇵 日本-东京-61 [纯净机房|515ms]",
-        "🇯🇵 日本-东京-62 [纯净机房|515ms]",
-        "🇯🇵 日本-东京-63 [纯净机房|515ms]",
-        "🇯🇵 日本-东京-64 [纯净机房|516ms]",
-        "🇯🇵 日本-东京-65 [纯净机房|516ms]",
-        "🇯🇵 日本-东京-66 [纯净机房|516ms]",
-        "🇯🇵 日本-东京-67 [原生ISP|666ms]",
-        "🇯🇵 日本-东京-68 [纯净机房|519ms]",
-        "🇯🇵 日本-东京-69 [纯净机房|521ms]",
-        "🇯🇵 日本-东京-70 [纯净机房|524ms]",
-        "🇯🇵 日本-东京-71 [纯净机房|524ms]",
-        "🇯🇵 日本-东京-72 [纯净机房|526ms]",
-        "🇯🇵 日本-东京-73 [纯净机房|531ms]",
-        "🇯🇵 日本-东京-74 [原生ISP|685ms]",
-        "🇯🇵 日本-东京-75 [原生ISP|687ms]",
-        "🇯🇵 日本-东京-76 [纯净机房|657ms]",
-        "🇯🇵 日本-东京-77 [原生ISP|690ms]",
-        "🇯🇵 日本-东京-78 [原生ISP|706ms]",
-        "🇯🇵 日本-东京-79 [纯净机房|718ms]",
-        "🇯🇵 日本-东京-80 [纯净机房|718ms]",
-        "🇯🇵 日本-东京-81 [纯净机房|730ms]",
-        "🇯🇵 日本-东京-82 [原生ISP|810ms]",
-        "🇯🇵 日本-东京-83 [纯净机房|675ms]",
-        "🇯🇵 日本-东京-84 [纯净机房|700ms]",
-        "🇯🇵 日本-东京-85 [纯净机房|701ms]",
-        "🇯🇵 日本-东京-86 [纯净机房|707ms]",
-        "🇯🇵 日本-东京-87 [纯净机房|707ms]",
-        "🇯🇵 日本-东京-88 [纯净机房|710ms]",
-        "🇯🇵 日本-东京-89 [纯净机房|716ms]",
-        "🇯🇵 日本-东京-90 [原生ISP|965ms]",
-        "🇯🇵 日本-东京-91 [纯净机房|920ms]",
-        "🇯🇵 日本-东京-92 [纯净机房|1145ms]",
-        "🇯🇵 日本-东京-93 [纯净机房|1048ms]",
-        "🇯🇵 日本-东京-94 [纯净机房|1112ms]",
-        "🇯🇵 日本-东京-95 [纯净机房|1146ms]",
-        "🇯🇵 日本-东京-96 [纯净机房|1172ms]",
-        "🇯🇵 日本-东京-97 [纯净机房|1259ms]",
-        "🇯🇵 日本-东京-98 [纯净机房|1277ms]",
-        "🇯🇵 日本-东京-99 [纯净机房|1320ms]",
-        "🇯🇵 日本-东京-100 [纯净机房|1349ms]",
-        "🇯🇵 日本-东京-101 [纯净机房|1429ms]",
-        "🇯🇵 日本-东京-102 [纯净机房|1612ms]",
-        "🇯🇵 日本-东京-103 [纯净机房|2799ms]",
-        "🇯🇵 日本-东京-104 [纯净机房|2717ms]",
-        "🇯🇵 日本-东京-105 [原生ISP|3999ms]"
+        "🇯🇵 日本-东京-01 [原生ISP|502ms]",
+        "🇯🇵 日本-东京-02 [原生ISP|508ms]",
+        "🇯🇵 日本-东京-03 [原生ISP|517ms]",
+        "🇯🇵 日本-东京-04 [纯净机房|494ms]",
+        "🇯🇵 日本-东京-05 [纯净机房|498ms]",
+        "🇯🇵 日本-东京-06 [纯净机房|503ms]",
+        "🇯🇵 日本-东京-07 [纯净机房|504ms]",
+        "🇯🇵 日本-东京-08 [纯净机房|511ms]",
+        "🇯🇵 日本-东京-09 [纯净机房|511ms]",
+        "🇯🇵 日本-东京-10 [纯净机房|513ms]",
+        "🇯🇵 日本-东京-11 [纯净机房|518ms]",
+        "🇯🇵 日本-东京-12 [纯净机房|518ms]",
+        "🇯🇵 日本-东京-13 [纯净机房|519ms]",
+        "🇯🇵 日本-东京-14 [纯净机房|519ms]",
+        "🇯🇵 日本-东京-15 [纯净机房|519ms]",
+        "🇯🇵 日本-东京-16 [纯净机房|520ms]",
+        "🇯🇵 日本-东京-17 [原生ISP|687ms]",
+        "🇯🇵 日本-东京-18 [纯净机房|494ms]",
+        "🇯🇵 日本-东京-19 [纯净机房|496ms]",
+        "🇯🇵 日本-东京-20 [纯净机房|502ms]",
+        "🇯🇵 日本-东京-21 [纯净机房|505ms]",
+        "🇯🇵 日本-东京-22 [纯净机房|507ms]",
+        "🇯🇵 日本-东京-23 [纯净机房|508ms]",
+        "🇯🇵 日本-东京-24 [纯净机房|508ms]",
+        "🇯🇵 日本-东京-25 [纯净机房|509ms]",
+        "🇯🇵 日本-东京-26 [纯净机房|509ms]",
+        "🇯🇵 日本-东京-27 [纯净机房|512ms]",
+        "🇯🇵 日本-东京-28 [原生ISP|663ms]",
+        "🇯🇵 日本-东京-29 [纯净机房|514ms]",
+        "🇯🇵 日本-东京-30 [纯净机房|514ms]",
+        "🇯🇵 日本-东京-31 [纯净机房|514ms]",
+        "🇯🇵 日本-东京-32 [纯净机房|515ms]",
+        "🇯🇵 日本-东京-33 [纯净机房|516ms]",
+        "🇯🇵 日本-东京-34 [纯净机房|516ms]",
+        "🇯🇵 日本-东京-35 [纯净机房|516ms]",
+        "🇯🇵 日本-东京-36 [原生ISP|666ms]",
+        "🇯🇵 日本-东京-37 [纯净机房|517ms]",
+        "🇯🇵 日本-东京-38 [纯净机房|517ms]",
+        "🇯🇵 日本-东京-39 [纯净机房|519ms]",
+        "🇯🇵 日本-东京-40 [原生ISP|669ms]",
+        "🇯🇵 日本-东京-41 [纯净机房|520ms]",
+        "🇯🇵 日本-东京-42 [纯净机房|521ms]",
+        "🇯🇵 日本-东京-43 [纯净机房|521ms]",
+        "🇯🇵 日本-东京-44 [纯净机房|522ms]",
+        "🇯🇵 日本-东京-45 [纯净机房|522ms]",
+        "🇯🇵 日本-东京-46 [原生ISP|672ms]",
+        "🇯🇵 日本-东京-47 [纯净机房|524ms]",
+        "🇯🇵 日本-东京-48 [纯净机房|524ms]",
+        "🇯🇵 日本-东京-49 [纯净机房|525ms]",
+        "🇯🇵 日本-东京-50 [纯净机房|527ms]",
+        "🇯🇵 日本-东京-51 [原生ISP|677ms]",
+        "🇯🇵 日本-东京-52 [原生ISP|678ms]",
+        "🇯🇵 日本-东京-53 [原生ISP|678ms]",
+        "🇯🇵 日本-东京-54 [原生ISP|679ms]",
+        "🇯🇵 日本-东京-55 [原生ISP|681ms]",
+        "🇯🇵 日本-东京-56 [纯净机房|652ms]",
+        "🇯🇵 日本-东京-57 [原生ISP|686ms]",
+        "🇯🇵 日本-东京-58 [原生ISP|692ms]",
+        "🇯🇵 日本-东京-59 [原生ISP|698ms]",
+        "🇯🇵 日本-东京-60 [原生ISP|845ms]",
+        "🇯🇵 日本-东京-61 [纯净机房|723ms]",
+        "🇯🇵 日本-东京-62 [纯净机房|746ms]",
+        "🇯🇵 日本-东京-63 [纯净机房|659ms]",
+        "🇯🇵 日本-东京-64 [纯净机房|674ms]",
+        "🇯🇵 日本-东京-65 [纯净机房|680ms]",
+        "🇯🇵 日本-东京-66 [纯净机房|717ms]",
+        "🇯🇵 日本-东京-67 [原生ISP|917ms]",
+        "🇯🇵 日本-东京-68 [纯净机房|847ms]",
+        "🇯🇵 日本-东京-69 [原生ISP|1002ms]",
+        "🇯🇵 日本-东京-70 [纯净机房|928ms]",
+        "🇯🇵 日本-东京-71 [纯净机房|1169ms]",
+        "🇯🇵 日本-东京-72 [纯净机房|1177ms]",
+        "🇯🇵 日本-东京-73 [纯净机房|1281ms]",
+        "🇯🇵 日本-东京-74 [纯净机房|1379ms]",
+        "🇯🇵 日本-东京-75 [纯净机房|1548ms]",
+        "🇯🇵 日本-东京-76 [纯净机房|1459ms]"
       ],
       "url": "http://www.google.com/generate_204",
       "interval": "600s",
@@ -1675,7 +1469,7 @@
       "interrupt_connect_latency": "3s"
     },
     {
-      "tag": "🇯🇵 日本-大阪-01 [纯净机房|680ms]",
+      "tag": "🇯🇵 日本-大阪-01 [纯净机房|679ms]",
       "server": "161.33.20.255",
       "server_port": 8880,
       "type": "vmess",
@@ -1684,9 +1478,9 @@
       "alter_id": 0,
       "transport": {
         "type": "ws",
-        "path": "e0856508-d693-450a-a099-455091dc4f25-vm",
+        "path": "/e0856508-d693-450a-a099-455091dc4f25-vm",
         "headers": {
-          "Host": ""
+          "Host": "161.33.20.255"
         }
       }
     },
@@ -1694,16 +1488,16 @@
       "type": "selector",
       "tag": "🔒 🇯🇵 日本-大阪 (固定纯净IP)",
       "outbounds": [
-        "🇯🇵 日本-大阪-01 [纯净机房|680ms]",
+        "🇯🇵 日本-大阪-01 [纯净机房|679ms]",
         "direct"
       ],
-      "default": "🇯🇵 日本-大阪-01 [纯净机房|680ms]"
+      "default": "🇯🇵 日本-大阪-01 [纯净机房|679ms]"
     },
     {
       "type": "urltest",
       "tag": "⚡ 🇯🇵 日本-大阪 (防抖优选)",
       "outbounds": [
-        "🇯🇵 日本-大阪-01 [纯净机房|680ms]"
+        "🇯🇵 日本-大阪-01 [纯净机房|679ms]"
       ],
       "url": "http://www.google.com/generate_204",
       "interval": "600s",
@@ -1711,7 +1505,7 @@
       "interrupt_connect_latency": "3s"
     },
     {
-      "tag": "🇰🇷 韩国-首尔-01 [纯净机房|555ms]",
+      "tag": "🇰🇷 韩国-首尔-01 [纯净机房|548ms]",
       "server": "158.247.233.85",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -1719,21 +1513,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇰🇷 韩国-首尔-02 [纯净机房|736ms]",
-      "server": "158.247.233.85",
-      "server_port": 11371,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇰🇷 韩国-首尔-03 [纯净机房|767ms]",
+      "tag": "🇰🇷 韩国-首尔-02 [纯净机房|734ms]",
       "server": "158.247.225.206",
       "server_port": 1270,
       "type": "vmess",
@@ -1747,7 +1527,21 @@
       }
     },
     {
-      "tag": "🇰🇷 韩国-首尔-04 [纯净机房|840ms]",
+      "tag": "🇰🇷 韩国-首尔-03 [纯净机房|744ms]",
+      "server": "158.247.233.85",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇰🇷 韩国-首尔-04 [纯净机房|748ms]",
       "server": "161.118.136.62",
       "server_port": 23620,
       "type": "vmess",
@@ -1756,14 +1550,14 @@
       "alter_id": 0,
       "transport": {
         "type": "ws",
-        "path": "/",
+        "path": "",
         "headers": {
-          "Host": "161.118.136.62"
+          "Host": ""
         }
       }
     },
     {
-      "tag": "🇰🇷 韩国-首尔-05 [纯净机房|731ms]",
+      "tag": "🇰🇷 韩国-首尔-05 [纯净机房|745ms]",
       "server": "8.220.198.29",
       "server_port": 443,
       "type": "vless",
@@ -1784,7 +1578,7 @@
       }
     },
     {
-      "tag": "🇰🇷 韩国-首尔-06 [廉价机房|571ms]",
+      "tag": "🇰🇷 韩国-首尔-06 [廉价机房|559ms]",
       "server": "141.164.37.134",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -1792,7 +1586,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇰🇷 韩国-首尔-07 [廉价机房|573ms]",
+      "tag": "🇰🇷 韩国-首尔-07 [廉价机房|555ms]",
       "server": "141.164.34.105",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -1800,7 +1594,21 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇰🇷 韩国-首尔-08 [廉价机房|763ms]",
+      "tag": "🇰🇷 韩国-首尔-08 [廉价机房|733ms]",
+      "server": "141.164.37.134",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇰🇷 韩国-首尔-09 [廉价机房|746ms]",
       "server": "141.164.54.56",
       "server_port": 11371,
       "type": "vmess",
@@ -1814,21 +1622,7 @@
       }
     },
     {
-      "tag": "🇰🇷 韩国-首尔-09 [廉价机房|765ms]",
-      "server": "141.164.37.134",
-      "server_port": 1270,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇰🇷 韩国-首尔-10 [廉价机房|741ms]",
+      "tag": "🇰🇷 韩国-首尔-10 [廉价机房|745ms]",
       "server": "141.164.34.105",
       "server_port": 1270,
       "type": "vmess",
@@ -1842,7 +1636,7 @@
       }
     },
     {
-      "tag": "🇰🇷 韩国-首尔-11 [廉价机房|1357ms]",
+      "tag": "🇰🇷 韩国-首尔-11 [廉价机房|1339ms]",
       "server": "141.164.34.105",
       "server_port": 8443,
       "type": "vless",
@@ -1866,36 +1660,36 @@
       "type": "selector",
       "tag": "🔒 🇰🇷 韩国-首尔 (固定纯净IP)",
       "outbounds": [
-        "🇰🇷 韩国-首尔-01 [纯净机房|555ms]",
-        "🇰🇷 韩国-首尔-02 [纯净机房|736ms]",
-        "🇰🇷 韩国-首尔-03 [纯净机房|767ms]",
-        "🇰🇷 韩国-首尔-04 [纯净机房|840ms]",
-        "🇰🇷 韩国-首尔-05 [纯净机房|731ms]",
-        "🇰🇷 韩国-首尔-06 [廉价机房|571ms]",
-        "🇰🇷 韩国-首尔-07 [廉价机房|573ms]",
-        "🇰🇷 韩国-首尔-08 [廉价机房|763ms]",
-        "🇰🇷 韩国-首尔-09 [廉价机房|765ms]",
-        "🇰🇷 韩国-首尔-10 [廉价机房|741ms]",
-        "🇰🇷 韩国-首尔-11 [廉价机房|1357ms]",
+        "🇰🇷 韩国-首尔-01 [纯净机房|548ms]",
+        "🇰🇷 韩国-首尔-02 [纯净机房|734ms]",
+        "🇰🇷 韩国-首尔-03 [纯净机房|744ms]",
+        "🇰🇷 韩国-首尔-04 [纯净机房|748ms]",
+        "🇰🇷 韩国-首尔-05 [纯净机房|745ms]",
+        "🇰🇷 韩国-首尔-06 [廉价机房|559ms]",
+        "🇰🇷 韩国-首尔-07 [廉价机房|555ms]",
+        "🇰🇷 韩国-首尔-08 [廉价机房|733ms]",
+        "🇰🇷 韩国-首尔-09 [廉价机房|746ms]",
+        "🇰🇷 韩国-首尔-10 [廉价机房|745ms]",
+        "🇰🇷 韩国-首尔-11 [廉价机房|1339ms]",
         "direct"
       ],
-      "default": "🇰🇷 韩国-首尔-01 [纯净机房|555ms]"
+      "default": "🇰🇷 韩国-首尔-01 [纯净机房|548ms]"
     },
     {
       "type": "urltest",
       "tag": "⚡ 🇰🇷 韩国-首尔 (防抖优选)",
       "outbounds": [
-        "🇰🇷 韩国-首尔-01 [纯净机房|555ms]",
-        "🇰🇷 韩国-首尔-02 [纯净机房|736ms]",
-        "🇰🇷 韩国-首尔-03 [纯净机房|767ms]",
-        "🇰🇷 韩国-首尔-04 [纯净机房|840ms]",
-        "🇰🇷 韩国-首尔-05 [纯净机房|731ms]",
-        "🇰🇷 韩国-首尔-06 [廉价机房|571ms]",
-        "🇰🇷 韩国-首尔-07 [廉价机房|573ms]",
-        "🇰🇷 韩国-首尔-08 [廉价机房|763ms]",
-        "🇰🇷 韩国-首尔-09 [廉价机房|765ms]",
-        "🇰🇷 韩国-首尔-10 [廉价机房|741ms]",
-        "🇰🇷 韩国-首尔-11 [廉价机房|1357ms]"
+        "🇰🇷 韩国-首尔-01 [纯净机房|548ms]",
+        "🇰🇷 韩国-首尔-02 [纯净机房|734ms]",
+        "🇰🇷 韩国-首尔-03 [纯净机房|744ms]",
+        "🇰🇷 韩国-首尔-04 [纯净机房|748ms]",
+        "🇰🇷 韩国-首尔-05 [纯净机房|745ms]",
+        "🇰🇷 韩国-首尔-06 [廉价机房|559ms]",
+        "🇰🇷 韩国-首尔-07 [廉价机房|555ms]",
+        "🇰🇷 韩国-首尔-08 [廉价机房|733ms]",
+        "🇰🇷 韩国-首尔-09 [廉价机房|746ms]",
+        "🇰🇷 韩国-首尔-10 [廉价机房|745ms]",
+        "🇰🇷 韩国-首尔-11 [廉价机房|1339ms]"
       ],
       "url": "http://www.google.com/generate_204",
       "interval": "600s",
@@ -1903,15 +1697,7 @@
       "interrupt_connect_latency": "3s"
     },
     {
-      "tag": "🇸🇬 新加坡-01 [原生ISP|689ms]",
-      "server": "155.117.215.9",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇸🇬 新加坡-02 [原生ISP|692ms]",
+      "tag": "🇸🇬 新加坡-01 [原生ISP|678ms]",
       "server": "155.117.215.18",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -1919,7 +1705,15 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇸🇬 新加坡-03 [原生ISP|695ms]",
+      "tag": "🇸🇬 新加坡-02 [原生ISP|681ms]",
+      "server": "155.117.215.9",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇸🇬 新加坡-03 [原生ISP|686ms]",
       "server": "158.173.142.9",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -1927,7 +1721,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇸🇬 新加坡-04 [原生ISP|696ms]",
+      "tag": "🇸🇬 新加坡-04 [原生ISP|688ms]",
       "server": "158.173.142.209",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -1935,16 +1729,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇸🇬 新加坡-05 [纯净机房|702ms]",
-      "server": "158.178.239.36",
-      "server_port": 63360,
-      "type": "vmess",
-      "uuid": "2dbf7b63-01d3-4e4c-b4e8-0aaf44d0afc4",
-      "security": "auto",
-      "alter_id": 0
-    },
-    {
-      "tag": "🇸🇬 新加坡-06 [纯净机房|730ms]",
+      "tag": "🇸🇬 新加坡-05 [纯净机房|694ms]",
       "server": "158.178.239.36",
       "server_port": 46236,
       "type": "vmess",
@@ -1953,49 +1738,16 @@
       "alter_id": 0
     },
     {
-      "tag": "🇸🇬 新加坡-07 [原生ISP|905ms]",
-      "server": "155.117.215.15",
-      "server_port": 11371,
+      "tag": "🇸🇬 新加坡-06 [纯净机房|704ms]",
+      "server": "158.178.239.36",
+      "server_port": 63360,
       "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "uuid": "2dbf7b63-01d3-4e4c-b4e8-0aaf44d0afc4",
       "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
+      "alter_id": 0
     },
     {
-      "tag": "🇸🇬 新加坡-08 [原生ISP|917ms]",
-      "server": "178.83.114.107",
-      "server_port": 1270,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-09 [原生ISP|918ms]",
-      "server": "178.83.114.80",
-      "server_port": 1270,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-10 [原生ISP|919ms]",
+      "tag": "🇸🇬 新加坡-07 [原生ISP|892ms]",
       "server": "178.83.114.24",
       "server_port": 11371,
       "type": "vmess",
@@ -2009,7 +1761,49 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡-11 [原生ISP|921ms]",
+      "tag": "🇸🇬 新加坡-08 [原生ISP|896ms]",
+      "server": "178.83.114.107",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-09 [原生ISP|898ms]",
+      "server": "155.117.215.8",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-10 [原生ISP|903ms]",
+      "server": "155.117.215.15",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-11 [原生ISP|908ms]",
       "server": "178.83.114.105",
       "server_port": 11371,
       "type": "vmess",
@@ -2023,42 +1817,7 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡-12 [原生ISP|921ms]",
-      "server": "178.83.114.26",
-      "server_port": 1270,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-13 [原生ISP|924ms]",
-      "server": "163.128.99.186",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "08e8f802-15b1-4874-8ed5-724a869a359e",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00",
-          "short_id": "52cec7b7cc6880ad"
-        }
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-14 [原生ISP|928ms]",
+      "tag": "🇸🇬 新加坡-12 [原生ISP|909ms]",
       "server": "178.83.114.25",
       "server_port": 52014,
       "type": "vless",
@@ -2079,21 +1838,7 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡-15 [原生ISP|939ms]",
-      "server": "178.83.114.15",
-      "server_port": 11371,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-16 [原生ISP|940ms]",
+      "tag": "🇸🇬 新加坡-13 [原生ISP|911ms]",
       "server": "178.83.114.17",
       "server_port": 1270,
       "type": "vmess",
@@ -2107,7 +1852,7 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡-17 [原生ISP|940ms]",
+      "tag": "🇸🇬 新加坡-14 [原生ISP|914ms]",
       "server": "178.83.114.78",
       "server_port": 11371,
       "type": "vmess",
@@ -2121,8 +1866,22 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡-18 [原生ISP|943ms]",
-      "server": "155.117.215.8",
+      "tag": "🇸🇬 新加坡-15 [原生ISP|929ms]",
+      "server": "178.83.114.15",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-16 [原生ISP|942ms]",
+      "server": "178.83.114.80",
       "server_port": 1270,
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -2135,32 +1894,7 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡-19 [纯净机房|690ms]",
-      "server": "149.88.106.74",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇸🇬 新加坡-20 [纯净机房|700ms]",
-      "server": "149.88.23.207",
-      "server_port": 18000,
-      "type": "vmess",
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "security": "auto",
-      "alter_id": 0
-    },
-    {
-      "tag": "🇸🇬 新加坡-21 [纯净机房|702ms]",
-      "server": "149.88.107.47",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇸🇬 新加坡-22 [纯净机房|703ms]",
+      "tag": "🇸🇬 新加坡-17 [纯净机房|674ms]",
       "server": "149.88.106.73",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -2168,15 +1902,29 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇸🇬 新加坡-23 [纯净机房|709ms]",
-      "server": "149.88.107.74",
+      "tag": "🇸🇬 新加坡-18 [纯净机房|676ms]",
+      "server": "149.88.107.47",
       "server_port": 19999,
       "type": "shadowsocks",
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇸🇬 新加坡-24 [纯净机房|709ms]",
+      "tag": "🇸🇬 新加坡-19 [原生ISP|949ms]",
+      "server": "178.83.114.26",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-20 [纯净机房|679ms]",
       "server": "149.88.23.202",
       "server_port": 18000,
       "type": "vmess",
@@ -2185,295 +1933,32 @@
       "alter_id": 0
     },
     {
-      "tag": "🇸🇬 新加坡-25 [原生ISP|908ms]",
-      "server": "178.83.114.62",
-      "server_port": 1270,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-26 [原生ISP|911ms]",
-      "server": "178.83.114.42",
-      "server_port": 11371,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-27 [原生ISP|912ms]",
-      "server": "178.83.114.53",
-      "server_port": 1270,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-28 [原生ISP|913ms]",
-      "server": "178.83.114.87",
-      "server_port": 11371,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-29 [原生ISP|914ms]",
-      "server": "178.83.114.96",
-      "server_port": 11371,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-30 [原生ISP|916ms]",
-      "server": "178.83.114.71",
-      "server_port": 1270,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-31 [原生ISP|918ms]",
-      "server": "178.83.114.51",
-      "server_port": 11371,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-32 [原生ISP|922ms]",
-      "server": "178.83.114.33",
-      "server_port": 11371,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-33 [原生ISP|922ms]",
-      "server": "178.83.114.116",
-      "server_port": 1270,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-34 [原生ISP|922ms]",
-      "server": "178.83.114.44",
-      "server_port": 1270,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-35 [原生ISP|922ms]",
-      "server": "178.83.114.115",
-      "server_port": 52014,
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-36 [原生ISP|924ms]",
-      "server": "178.83.114.114",
-      "server_port": 11371,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-37 [原生ISP|925ms]",
-      "server": "178.83.114.60",
-      "server_port": 11371,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-38 [原生ISP|925ms]",
-      "server": "178.83.114.89",
-      "server_port": 1270,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-39 [原生ISP|926ms]",
-      "server": "178.83.114.98",
-      "server_port": 1270,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-40 [原生ISP|934ms]",
-      "server": "158.173.142.208",
-      "server_port": 1270,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-41 [原生ISP|936ms]",
-      "server": "178.83.114.52",
-      "server_port": 52014,
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-42 [原生ISP|938ms]",
-      "server": "178.83.114.69",
-      "server_port": 11371,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-43 [原生ISP|940ms]",
-      "server": "178.83.114.35",
-      "server_port": 1270,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-44 [纯净机房|790ms]",
-      "server": "129.150.59.74",
-      "server_port": 14384,
+      "tag": "🇸🇬 新加坡-21 [纯净机房|687ms]",
+      "server": "149.88.106.74",
+      "server_port": 19999,
       "type": "shadowsocks",
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA="
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇸🇬 新加坡-45 [原生ISP|950ms]",
+      "tag": "🇸🇬 新加坡-22 [纯净机房|688ms]",
+      "server": "149.88.23.207",
+      "server_port": 18000,
+      "type": "vmess",
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "security": "auto",
+      "alter_id": 0
+    },
+    {
+      "tag": "🇸🇬 新加坡-23 [纯净机房|706ms]",
+      "server": "149.88.107.74",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇸🇬 新加坡-24 [原生ISP|896ms]",
       "server": "178.83.114.88",
       "server_port": 52014,
       "type": "vless",
@@ -2494,7 +1979,308 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡-46 [纯净机房|940ms]",
+      "tag": "🇸🇬 新加坡-25 [原生ISP|902ms]",
+      "server": "178.83.114.35",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-26 [原生ISP|903ms]",
+      "server": "178.83.114.98",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-27 [原生ISP|905ms]",
+      "server": "178.83.114.53",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-28 [原生ISP|905ms]",
+      "server": "178.83.114.62",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-29 [原生ISP|906ms]",
+      "server": "178.83.114.96",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-30 [原生ISP|907ms]",
+      "server": "178.83.114.52",
+      "server_port": 52014,
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-31 [原生ISP|911ms]",
+      "server": "178.83.114.87",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-32 [原生ISP|913ms]",
+      "server": "178.83.114.34",
+      "server_port": 52014,
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-33 [原生ISP|916ms]",
+      "server": "178.83.114.116",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-34 [原生ISP|921ms]",
+      "server": "178.83.114.33",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-35 [原生ISP|921ms]",
+      "server": "178.83.114.60",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-36 [原生ISP|922ms]",
+      "server": "178.83.114.115",
+      "server_port": 52014,
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-37 [原生ISP|924ms]",
+      "server": "178.83.114.114",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-38 [原生ISP|926ms]",
+      "server": "158.173.142.208",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-39 [原生ISP|927ms]",
+      "server": "178.83.114.51",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-40 [原生ISP|929ms]",
+      "server": "178.83.114.71",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-41 [原生ISP|930ms]",
+      "server": "178.83.114.69",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-42 [原生ISP|934ms]",
+      "server": "178.83.114.44",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-43 [原生ISP|948ms]",
+      "server": "178.83.114.42",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-44 [原生ISP|951ms]",
+      "server": "178.83.114.89",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-45 [纯净机房|926ms]",
       "server": "66.90.116.135",
       "server_port": 443,
       "type": "vless",
@@ -2505,7 +2291,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -2515,7 +2301,15 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡-47 [纯净机房|948ms]",
+      "tag": "🇸🇬 新加坡-46 [纯净机房|814ms]",
+      "server": "129.150.59.74",
+      "server_port": 14384,
+      "type": "shadowsocks",
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA="
+    },
+    {
+      "tag": "🇸🇬 新加坡-47 [纯净机房|956ms]",
       "server": "66.90.116.78",
       "server_port": 443,
       "type": "vless",
@@ -2536,45 +2330,13 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡-48 [纯净机房|949ms]",
-      "server": "66.90.116.144",
-      "server_port": 443,
-      "type": "hysteria2",
-      "password": "ff7af332-575f-4078-b4cc-0c6945a90fa6",
-      "tls": {
-        "enabled": true,
-        "server_name": "app.streamru30.net",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-49 [原生ISP|1158ms]",
+      "tag": "🇸🇬 新加坡-48 [原生ISP|1135ms]",
       "server": "149.88.99.209",
       "server_port": 9443,
       "type": "http"
     },
     {
-      "tag": "🇸🇬 新加坡-50 [纯净机房|909ms]",
-      "server": "149.88.107.51",
-      "server_port": 1270,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-51 [纯净机房|1037ms]",
-      "server": "taiji.lol",
-      "server_port": 34675,
-      "type": "anytls"
-    },
-    {
-      "tag": "🇸🇬 新加坡-52 [纯净机房|928ms]",
+      "tag": "🇸🇬 新加坡-49 [纯净机房|919ms]",
       "server": "8.222.172.146",
       "server_port": 54327,
       "type": "vmess",
@@ -2590,101 +2352,27 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡-53 [纯净机房|1180ms]",
+      "tag": "🇸🇬 新加坡-50 [纯净机房|939ms]",
+      "server": "149.88.107.51",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡-51 [纯净机房|1199ms]",
       "server": "185.250.38.135",
       "server_port": 443,
       "type": "http"
     },
     {
-      "tag": "🇸🇬 新加坡-54 [原生ISP|1345ms]",
-      "server": "66.80.2.252",
-      "server_port": 62000,
-      "type": "socks5"
-    },
-    {
-      "tag": "🇸🇬 新加坡-55 [纯净机房|1406ms]",
-      "server": "154.26.138.253",
-      "server_port": 443,
-      "type": "http"
-    },
-    {
-      "tag": "🇸🇬 新加坡-56 [纯净机房|1291ms]",
-      "server": "146.235.18.14",
-      "server_port": 47776,
-      "type": "vless",
-      "uuid": "7d4a8e01-a063-4745-a791-e24233a14a5d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "yahoo.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "-8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM",
-          "short_id": "d819a4be9016"
-        }
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-57 [纯净机房|1457ms]",
-      "server": "154.26.138.233",
-      "server_port": 443,
-      "type": "http"
-    },
-    {
-      "tag": "🇸🇬 新加坡-58 [纯净机房|1376ms]",
-      "server": "154.26.138.78",
-      "server_port": 443,
-      "type": "http"
-    },
-    {
-      "tag": "🇸🇬 新加坡-59 [廉价机房|901ms]",
-      "server": "66.42.62.253",
-      "server_port": 443,
-      "type": "hysteria2",
-      "password": "lcukeQcjj91y5esgo4RzHjczY4Dv4UJy",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-60 [纯净机房|1484ms]",
-      "server": "154.26.139.24",
-      "server_port": 443,
-      "type": "http"
-    },
-    {
-      "tag": "🇸🇬 新加坡-61 [廉价机房|1179ms]",
-      "server": "66.42.49.247",
-      "server_port": 8443,
-      "type": "http"
-    },
-    {
-      "tag": "🇸🇬 新加坡-62 [纯净机房|3549ms]",
-      "server": "104.19.0.1",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "54b0b6d1-c378-47ae-b4f7-b1755bd6c63a",
-      "tls": {
-        "enabled": true,
-        "server_name": "orc.a56.me",
-        "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/cdnws",
-        "headers": {
-          "Host": "orc.a56.me"
-        }
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡-63 [纯净机房|3525ms]",
+      "tag": "🇸🇬 新加坡-52 [纯净机房|1162ms]",
       "server": "5.34.177.164",
       "server_port": 443,
       "type": "vless",
@@ -2705,175 +2393,192 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡-64 [原生ISP|7008ms]",
-      "server": "178.83.114.6",
-      "server_port": 11371,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
+      "tag": "🇸🇬 新加坡-53 [原生ISP|1343ms]",
+      "server": "66.80.2.252",
+      "server_port": 62000,
+      "type": "socks5"
+    },
+    {
+      "tag": "🇸🇬 新加坡-54 [纯净机房|1365ms]",
+      "server": "154.26.138.233",
+      "server_port": 443,
+      "type": "http"
+    },
+    {
+      "tag": "🇸🇬 新加坡-55 [纯净机房|1469ms]",
+      "server": "154.26.138.253",
+      "server_port": 443,
+      "type": "http"
+    },
+    {
+      "tag": "🇸🇬 新加坡-56 [纯净机房|1388ms]",
+      "server": "154.26.138.78",
+      "server_port": 443,
+      "type": "http"
+    },
+    {
+      "tag": "🇸🇬 新加坡-57 [纯净机房|1484ms]",
+      "server": "154.26.139.24",
+      "server_port": 443,
+      "type": "http"
+    },
+    {
+      "tag": "🇸🇬 新加坡-58 [纯净机房|1718ms]",
+      "server": "146.235.18.14",
+      "server_port": 47776,
+      "type": "vless",
+      "uuid": "7d4a8e01-a063-4745-a791-e24233a14a5d",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
+        "server_name": "yahoo.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "-8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM",
+          "short_id": "d819a4be9016"
+        }
       }
     },
     {
-      "tag": "🇸🇬 新加坡-65 [原生ISP|7025ms]",
-      "server": "178.83.114.8",
-      "server_port": 1270,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
+      "tag": "🇸🇬 新加坡-59 [廉价机房|1134ms]",
+      "server": "66.42.49.247",
+      "server_port": 8443,
+      "type": "http"
     },
     {
       "type": "selector",
       "tag": "🔒 🇸🇬 新加坡 (固定纯净IP)",
       "outbounds": [
-        "🇸🇬 新加坡-01 [原生ISP|689ms]",
-        "🇸🇬 新加坡-02 [原生ISP|692ms]",
-        "🇸🇬 新加坡-03 [原生ISP|695ms]",
-        "🇸🇬 新加坡-04 [原生ISP|696ms]",
-        "🇸🇬 新加坡-05 [纯净机房|702ms]",
-        "🇸🇬 新加坡-06 [纯净机房|730ms]",
-        "🇸🇬 新加坡-07 [原生ISP|905ms]",
-        "🇸🇬 新加坡-08 [原生ISP|917ms]",
-        "🇸🇬 新加坡-09 [原生ISP|918ms]",
-        "🇸🇬 新加坡-10 [原生ISP|919ms]",
-        "🇸🇬 新加坡-11 [原生ISP|921ms]",
-        "🇸🇬 新加坡-12 [原生ISP|921ms]",
-        "🇸🇬 新加坡-13 [原生ISP|924ms]",
-        "🇸🇬 新加坡-14 [原生ISP|928ms]",
-        "🇸🇬 新加坡-15 [原生ISP|939ms]",
-        "🇸🇬 新加坡-16 [原生ISP|940ms]",
-        "🇸🇬 新加坡-17 [原生ISP|940ms]",
-        "🇸🇬 新加坡-18 [原生ISP|943ms]",
-        "🇸🇬 新加坡-19 [纯净机房|690ms]",
-        "🇸🇬 新加坡-20 [纯净机房|700ms]",
-        "🇸🇬 新加坡-21 [纯净机房|702ms]",
-        "🇸🇬 新加坡-22 [纯净机房|703ms]",
-        "🇸🇬 新加坡-23 [纯净机房|709ms]",
-        "🇸🇬 新加坡-24 [纯净机房|709ms]",
-        "🇸🇬 新加坡-25 [原生ISP|908ms]",
-        "🇸🇬 新加坡-26 [原生ISP|911ms]",
-        "🇸🇬 新加坡-27 [原生ISP|912ms]",
-        "🇸🇬 新加坡-28 [原生ISP|913ms]",
-        "🇸🇬 新加坡-29 [原生ISP|914ms]",
-        "🇸🇬 新加坡-30 [原生ISP|916ms]",
-        "🇸🇬 新加坡-31 [原生ISP|918ms]",
-        "🇸🇬 新加坡-32 [原生ISP|922ms]",
-        "🇸🇬 新加坡-33 [原生ISP|922ms]",
-        "🇸🇬 新加坡-34 [原生ISP|922ms]",
-        "🇸🇬 新加坡-35 [原生ISP|922ms]",
-        "🇸🇬 新加坡-36 [原生ISP|924ms]",
-        "🇸🇬 新加坡-37 [原生ISP|925ms]",
-        "🇸🇬 新加坡-38 [原生ISP|925ms]",
-        "🇸🇬 新加坡-39 [原生ISP|926ms]",
-        "🇸🇬 新加坡-40 [原生ISP|934ms]",
-        "🇸🇬 新加坡-41 [原生ISP|936ms]",
-        "🇸🇬 新加坡-42 [原生ISP|938ms]",
-        "🇸🇬 新加坡-43 [原生ISP|940ms]",
-        "🇸🇬 新加坡-44 [纯净机房|790ms]",
-        "🇸🇬 新加坡-45 [原生ISP|950ms]",
-        "🇸🇬 新加坡-46 [纯净机房|940ms]",
-        "🇸🇬 新加坡-47 [纯净机房|948ms]",
-        "🇸🇬 新加坡-48 [纯净机房|949ms]",
-        "🇸🇬 新加坡-49 [原生ISP|1158ms]",
-        "🇸🇬 新加坡-50 [纯净机房|909ms]",
-        "🇸🇬 新加坡-51 [纯净机房|1037ms]",
-        "🇸🇬 新加坡-52 [纯净机房|928ms]",
-        "🇸🇬 新加坡-53 [纯净机房|1180ms]",
-        "🇸🇬 新加坡-54 [原生ISP|1345ms]",
-        "🇸🇬 新加坡-55 [纯净机房|1406ms]",
-        "🇸🇬 新加坡-56 [纯净机房|1291ms]",
-        "🇸🇬 新加坡-57 [纯净机房|1457ms]",
-        "🇸🇬 新加坡-58 [纯净机房|1376ms]",
-        "🇸🇬 新加坡-59 [廉价机房|901ms]",
-        "🇸🇬 新加坡-60 [纯净机房|1484ms]",
-        "🇸🇬 新加坡-61 [廉价机房|1179ms]",
-        "🇸🇬 新加坡-62 [纯净机房|3549ms]",
-        "🇸🇬 新加坡-63 [纯净机房|3525ms]",
-        "🇸🇬 新加坡-64 [原生ISP|7008ms]",
-        "🇸🇬 新加坡-65 [原生ISP|7025ms]",
+        "🇸🇬 新加坡-01 [原生ISP|678ms]",
+        "🇸🇬 新加坡-02 [原生ISP|681ms]",
+        "🇸🇬 新加坡-03 [原生ISP|686ms]",
+        "🇸🇬 新加坡-04 [原生ISP|688ms]",
+        "🇸🇬 新加坡-05 [纯净机房|694ms]",
+        "🇸🇬 新加坡-06 [纯净机房|704ms]",
+        "🇸🇬 新加坡-07 [原生ISP|892ms]",
+        "🇸🇬 新加坡-08 [原生ISP|896ms]",
+        "🇸🇬 新加坡-09 [原生ISP|898ms]",
+        "🇸🇬 新加坡-10 [原生ISP|903ms]",
+        "🇸🇬 新加坡-11 [原生ISP|908ms]",
+        "🇸🇬 新加坡-12 [原生ISP|909ms]",
+        "🇸🇬 新加坡-13 [原生ISP|911ms]",
+        "🇸🇬 新加坡-14 [原生ISP|914ms]",
+        "🇸🇬 新加坡-15 [原生ISP|929ms]",
+        "🇸🇬 新加坡-16 [原生ISP|942ms]",
+        "🇸🇬 新加坡-17 [纯净机房|674ms]",
+        "🇸🇬 新加坡-18 [纯净机房|676ms]",
+        "🇸🇬 新加坡-19 [原生ISP|949ms]",
+        "🇸🇬 新加坡-20 [纯净机房|679ms]",
+        "🇸🇬 新加坡-21 [纯净机房|687ms]",
+        "🇸🇬 新加坡-22 [纯净机房|688ms]",
+        "🇸🇬 新加坡-23 [纯净机房|706ms]",
+        "🇸🇬 新加坡-24 [原生ISP|896ms]",
+        "🇸🇬 新加坡-25 [原生ISP|902ms]",
+        "🇸🇬 新加坡-26 [原生ISP|903ms]",
+        "🇸🇬 新加坡-27 [原生ISP|905ms]",
+        "🇸🇬 新加坡-28 [原生ISP|905ms]",
+        "🇸🇬 新加坡-29 [原生ISP|906ms]",
+        "🇸🇬 新加坡-30 [原生ISP|907ms]",
+        "🇸🇬 新加坡-31 [原生ISP|911ms]",
+        "🇸🇬 新加坡-32 [原生ISP|913ms]",
+        "🇸🇬 新加坡-33 [原生ISP|916ms]",
+        "🇸🇬 新加坡-34 [原生ISP|921ms]",
+        "🇸🇬 新加坡-35 [原生ISP|921ms]",
+        "🇸🇬 新加坡-36 [原生ISP|922ms]",
+        "🇸🇬 新加坡-37 [原生ISP|924ms]",
+        "🇸🇬 新加坡-38 [原生ISP|926ms]",
+        "🇸🇬 新加坡-39 [原生ISP|927ms]",
+        "🇸🇬 新加坡-40 [原生ISP|929ms]",
+        "🇸🇬 新加坡-41 [原生ISP|930ms]",
+        "🇸🇬 新加坡-42 [原生ISP|934ms]",
+        "🇸🇬 新加坡-43 [原生ISP|948ms]",
+        "🇸🇬 新加坡-44 [原生ISP|951ms]",
+        "🇸🇬 新加坡-45 [纯净机房|926ms]",
+        "🇸🇬 新加坡-46 [纯净机房|814ms]",
+        "🇸🇬 新加坡-47 [纯净机房|956ms]",
+        "🇸🇬 新加坡-48 [原生ISP|1135ms]",
+        "🇸🇬 新加坡-49 [纯净机房|919ms]",
+        "🇸🇬 新加坡-50 [纯净机房|939ms]",
+        "🇸🇬 新加坡-51 [纯净机房|1199ms]",
+        "🇸🇬 新加坡-52 [纯净机房|1162ms]",
+        "🇸🇬 新加坡-53 [原生ISP|1343ms]",
+        "🇸🇬 新加坡-54 [纯净机房|1365ms]",
+        "🇸🇬 新加坡-55 [纯净机房|1469ms]",
+        "🇸🇬 新加坡-56 [纯净机房|1388ms]",
+        "🇸🇬 新加坡-57 [纯净机房|1484ms]",
+        "🇸🇬 新加坡-58 [纯净机房|1718ms]",
+        "🇸🇬 新加坡-59 [廉价机房|1134ms]",
         "direct"
       ],
-      "default": "🇸🇬 新加坡-01 [原生ISP|689ms]"
+      "default": "🇸🇬 新加坡-01 [原生ISP|678ms]"
     },
     {
       "type": "urltest",
       "tag": "⚡ 🇸🇬 新加坡 (防抖优选)",
       "outbounds": [
-        "🇸🇬 新加坡-01 [原生ISP|689ms]",
-        "🇸🇬 新加坡-02 [原生ISP|692ms]",
-        "🇸🇬 新加坡-03 [原生ISP|695ms]",
-        "🇸🇬 新加坡-04 [原生ISP|696ms]",
-        "🇸🇬 新加坡-05 [纯净机房|702ms]",
-        "🇸🇬 新加坡-06 [纯净机房|730ms]",
-        "🇸🇬 新加坡-07 [原生ISP|905ms]",
-        "🇸🇬 新加坡-08 [原生ISP|917ms]",
-        "🇸🇬 新加坡-09 [原生ISP|918ms]",
-        "🇸🇬 新加坡-10 [原生ISP|919ms]",
-        "🇸🇬 新加坡-11 [原生ISP|921ms]",
-        "🇸🇬 新加坡-12 [原生ISP|921ms]",
-        "🇸🇬 新加坡-13 [原生ISP|924ms]",
-        "🇸🇬 新加坡-14 [原生ISP|928ms]",
-        "🇸🇬 新加坡-15 [原生ISP|939ms]",
-        "🇸🇬 新加坡-16 [原生ISP|940ms]",
-        "🇸🇬 新加坡-17 [原生ISP|940ms]",
-        "🇸🇬 新加坡-18 [原生ISP|943ms]",
-        "🇸🇬 新加坡-19 [纯净机房|690ms]",
-        "🇸🇬 新加坡-20 [纯净机房|700ms]",
-        "🇸🇬 新加坡-21 [纯净机房|702ms]",
-        "🇸🇬 新加坡-22 [纯净机房|703ms]",
-        "🇸🇬 新加坡-23 [纯净机房|709ms]",
-        "🇸🇬 新加坡-24 [纯净机房|709ms]",
-        "🇸🇬 新加坡-25 [原生ISP|908ms]",
-        "🇸🇬 新加坡-26 [原生ISP|911ms]",
-        "🇸🇬 新加坡-27 [原生ISP|912ms]",
-        "🇸🇬 新加坡-28 [原生ISP|913ms]",
-        "🇸🇬 新加坡-29 [原生ISP|914ms]",
-        "🇸🇬 新加坡-30 [原生ISP|916ms]",
-        "🇸🇬 新加坡-31 [原生ISP|918ms]",
-        "🇸🇬 新加坡-32 [原生ISP|922ms]",
-        "🇸🇬 新加坡-33 [原生ISP|922ms]",
-        "🇸🇬 新加坡-34 [原生ISP|922ms]",
-        "🇸🇬 新加坡-35 [原生ISP|922ms]",
-        "🇸🇬 新加坡-36 [原生ISP|924ms]",
-        "🇸🇬 新加坡-37 [原生ISP|925ms]",
-        "🇸🇬 新加坡-38 [原生ISP|925ms]",
-        "🇸🇬 新加坡-39 [原生ISP|926ms]",
-        "🇸🇬 新加坡-40 [原生ISP|934ms]",
-        "🇸🇬 新加坡-41 [原生ISP|936ms]",
-        "🇸🇬 新加坡-42 [原生ISP|938ms]",
-        "🇸🇬 新加坡-43 [原生ISP|940ms]",
-        "🇸🇬 新加坡-44 [纯净机房|790ms]",
-        "🇸🇬 新加坡-45 [原生ISP|950ms]",
-        "🇸🇬 新加坡-46 [纯净机房|940ms]",
-        "🇸🇬 新加坡-47 [纯净机房|948ms]",
-        "🇸🇬 新加坡-48 [纯净机房|949ms]",
-        "🇸🇬 新加坡-49 [原生ISP|1158ms]",
-        "🇸🇬 新加坡-50 [纯净机房|909ms]",
-        "🇸🇬 新加坡-51 [纯净机房|1037ms]",
-        "🇸🇬 新加坡-52 [纯净机房|928ms]",
-        "🇸🇬 新加坡-53 [纯净机房|1180ms]",
-        "🇸🇬 新加坡-54 [原生ISP|1345ms]",
-        "🇸🇬 新加坡-55 [纯净机房|1406ms]",
-        "🇸🇬 新加坡-56 [纯净机房|1291ms]",
-        "🇸🇬 新加坡-57 [纯净机房|1457ms]",
-        "🇸🇬 新加坡-58 [纯净机房|1376ms]",
-        "🇸🇬 新加坡-59 [廉价机房|901ms]",
-        "🇸🇬 新加坡-60 [纯净机房|1484ms]",
-        "🇸🇬 新加坡-61 [廉价机房|1179ms]",
-        "🇸🇬 新加坡-62 [纯净机房|3549ms]",
-        "🇸🇬 新加坡-63 [纯净机房|3525ms]",
-        "🇸🇬 新加坡-64 [原生ISP|7008ms]",
-        "🇸🇬 新加坡-65 [原生ISP|7025ms]"
+        "🇸🇬 新加坡-01 [原生ISP|678ms]",
+        "🇸🇬 新加坡-02 [原生ISP|681ms]",
+        "🇸🇬 新加坡-03 [原生ISP|686ms]",
+        "🇸🇬 新加坡-04 [原生ISP|688ms]",
+        "🇸🇬 新加坡-05 [纯净机房|694ms]",
+        "🇸🇬 新加坡-06 [纯净机房|704ms]",
+        "🇸🇬 新加坡-07 [原生ISP|892ms]",
+        "🇸🇬 新加坡-08 [原生ISP|896ms]",
+        "🇸🇬 新加坡-09 [原生ISP|898ms]",
+        "🇸🇬 新加坡-10 [原生ISP|903ms]",
+        "🇸🇬 新加坡-11 [原生ISP|908ms]",
+        "🇸🇬 新加坡-12 [原生ISP|909ms]",
+        "🇸🇬 新加坡-13 [原生ISP|911ms]",
+        "🇸🇬 新加坡-14 [原生ISP|914ms]",
+        "🇸🇬 新加坡-15 [原生ISP|929ms]",
+        "🇸🇬 新加坡-16 [原生ISP|942ms]",
+        "🇸🇬 新加坡-17 [纯净机房|674ms]",
+        "🇸🇬 新加坡-18 [纯净机房|676ms]",
+        "🇸🇬 新加坡-19 [原生ISP|949ms]",
+        "🇸🇬 新加坡-20 [纯净机房|679ms]",
+        "🇸🇬 新加坡-21 [纯净机房|687ms]",
+        "🇸🇬 新加坡-22 [纯净机房|688ms]",
+        "🇸🇬 新加坡-23 [纯净机房|706ms]",
+        "🇸🇬 新加坡-24 [原生ISP|896ms]",
+        "🇸🇬 新加坡-25 [原生ISP|902ms]",
+        "🇸🇬 新加坡-26 [原生ISP|903ms]",
+        "🇸🇬 新加坡-27 [原生ISP|905ms]",
+        "🇸🇬 新加坡-28 [原生ISP|905ms]",
+        "🇸🇬 新加坡-29 [原生ISP|906ms]",
+        "🇸🇬 新加坡-30 [原生ISP|907ms]",
+        "🇸🇬 新加坡-31 [原生ISP|911ms]",
+        "🇸🇬 新加坡-32 [原生ISP|913ms]",
+        "🇸🇬 新加坡-33 [原生ISP|916ms]",
+        "🇸🇬 新加坡-34 [原生ISP|921ms]",
+        "🇸🇬 新加坡-35 [原生ISP|921ms]",
+        "🇸🇬 新加坡-36 [原生ISP|922ms]",
+        "🇸🇬 新加坡-37 [原生ISP|924ms]",
+        "🇸🇬 新加坡-38 [原生ISP|926ms]",
+        "🇸🇬 新加坡-39 [原生ISP|927ms]",
+        "🇸🇬 新加坡-40 [原生ISP|929ms]",
+        "🇸🇬 新加坡-41 [原生ISP|930ms]",
+        "🇸🇬 新加坡-42 [原生ISP|934ms]",
+        "🇸🇬 新加坡-43 [原生ISP|948ms]",
+        "🇸🇬 新加坡-44 [原生ISP|951ms]",
+        "🇸🇬 新加坡-45 [纯净机房|926ms]",
+        "🇸🇬 新加坡-46 [纯净机房|814ms]",
+        "🇸🇬 新加坡-47 [纯净机房|956ms]",
+        "🇸🇬 新加坡-48 [原生ISP|1135ms]",
+        "🇸🇬 新加坡-49 [纯净机房|919ms]",
+        "🇸🇬 新加坡-50 [纯净机房|939ms]",
+        "🇸🇬 新加坡-51 [纯净机房|1199ms]",
+        "🇸🇬 新加坡-52 [纯净机房|1162ms]",
+        "🇸🇬 新加坡-53 [原生ISP|1343ms]",
+        "🇸🇬 新加坡-54 [纯净机房|1365ms]",
+        "🇸🇬 新加坡-55 [纯净机房|1469ms]",
+        "🇸🇬 新加坡-56 [纯净机房|1388ms]",
+        "🇸🇬 新加坡-57 [纯净机房|1484ms]",
+        "🇸🇬 新加坡-58 [纯净机房|1718ms]",
+        "🇸🇬 新加坡-59 [廉价机房|1134ms]"
       ],
       "url": "http://www.google.com/generate_204",
       "interval": "600s",
@@ -2881,15 +2586,7 @@
       "interrupt_connect_latency": "3s"
     },
     {
-      "tag": "🇹🇼 台湾-台北-01 [原生ISP|472ms]",
-      "server": "136.176.200.18",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇹🇼 台湾-台北-02 [原生ISP|474ms]",
+      "tag": "🇹🇼 台湾-台北-01 [原生ISP|474ms]",
       "server": "136.176.200.9",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -2897,21 +2594,15 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇹🇼 台湾-台北-03 [原生ISP|631ms]",
-      "server": "136.176.200.6",
-      "server_port": 11371,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
+      "tag": "🇹🇼 台湾-台北-02 [原生ISP|480ms]",
+      "server": "136.176.200.18",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇹🇼 台湾-台北-04 [原生ISP|632ms]",
+      "tag": "🇹🇼 台湾-台北-03 [原生ISP|623ms]",
       "server": "136.176.200.8",
       "server_port": 1270,
       "type": "vmess",
@@ -2925,8 +2616,22 @@
       }
     },
     {
-      "tag": "🇹🇼 台湾-台北-05 [原生ISP|634ms]",
+      "tag": "🇹🇼 台湾-台北-04 [原生ISP|633ms]",
       "server": "136.176.200.15",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "none",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇹🇼 台湾-台北-05 [原生ISP|635ms]",
+      "server": "136.176.200.6",
       "server_port": 11371,
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -2939,35 +2644,27 @@
       }
     },
     {
-      "tag": "🇹🇼 台湾-台北-06 [原生ISP|1252ms]",
-      "server": "tw4-cdn-route.couldflare-cdn.com",
-      "server_port": 443,
-      "type": "http"
-    },
-    {
       "type": "selector",
       "tag": "🔒 🇹🇼 台湾-台北 (固定纯净IP)",
       "outbounds": [
-        "🇹🇼 台湾-台北-01 [原生ISP|472ms]",
-        "🇹🇼 台湾-台北-02 [原生ISP|474ms]",
-        "🇹🇼 台湾-台北-03 [原生ISP|631ms]",
-        "🇹🇼 台湾-台北-04 [原生ISP|632ms]",
-        "🇹🇼 台湾-台北-05 [原生ISP|634ms]",
-        "🇹🇼 台湾-台北-06 [原生ISP|1252ms]",
+        "🇹🇼 台湾-台北-01 [原生ISP|474ms]",
+        "🇹🇼 台湾-台北-02 [原生ISP|480ms]",
+        "🇹🇼 台湾-台北-03 [原生ISP|623ms]",
+        "🇹🇼 台湾-台北-04 [原生ISP|633ms]",
+        "🇹🇼 台湾-台北-05 [原生ISP|635ms]",
         "direct"
       ],
-      "default": "🇹🇼 台湾-台北-01 [原生ISP|472ms]"
+      "default": "🇹🇼 台湾-台北-01 [原生ISP|474ms]"
     },
     {
       "type": "urltest",
       "tag": "⚡ 🇹🇼 台湾-台北 (防抖优选)",
       "outbounds": [
-        "🇹🇼 台湾-台北-01 [原生ISP|472ms]",
-        "🇹🇼 台湾-台北-02 [原生ISP|474ms]",
-        "🇹🇼 台湾-台北-03 [原生ISP|631ms]",
-        "🇹🇼 台湾-台北-04 [原生ISP|632ms]",
-        "🇹🇼 台湾-台北-05 [原生ISP|634ms]",
-        "🇹🇼 台湾-台北-06 [原生ISP|1252ms]"
+        "🇹🇼 台湾-台北-01 [原生ISP|474ms]",
+        "🇹🇼 台湾-台北-02 [原生ISP|480ms]",
+        "🇹🇼 台湾-台北-03 [原生ISP|623ms]",
+        "🇹🇼 台湾-台北-04 [原生ISP|633ms]",
+        "🇹🇼 台湾-台北-05 [原生ISP|635ms]"
       ],
       "url": "http://www.google.com/generate_204",
       "interval": "600s",
@@ -2975,15 +2672,15 @@
       "interrupt_connect_latency": "3s"
     },
     {
-      "tag": "🇺🇸 美国-其他-01 [原生ISP|40ms]",
-      "server": "38.107.226.107",
+      "tag": "🇺🇸 美国-其他-01 [原生ISP|23ms]",
+      "server": "38.86.135.112",
       "server_port": 19999,
       "type": "shadowsocks",
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸 美国-其他-02 [原生ISP|44ms]",
+      "tag": "🇺🇸 美国-其他-02 [原生ISP|25ms]",
       "server": "38.107.226.37",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -2991,15 +2688,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸 美国-其他-03 [原生ISP|33ms]",
-      "server": "38.86.135.38",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-其他-04 [原生ISP|34ms]",
+      "tag": "🇺🇸 美国-其他-03 [原生ISP|19ms]",
       "server": "38.86.135.127",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -3007,23 +2696,39 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸 美国-其他-05 [原生ISP|34ms]",
-      "server": "38.107.226.45",
+      "tag": "🇺🇸 美国-其他-04 [原生ISP|21ms]",
+      "server": "38.107.226.242",
       "server_port": 19999,
       "type": "shadowsocks",
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸 美国-其他-06 [原生ISP|42ms]",
-      "server": "38.86.135.183",
+      "tag": "🇺🇸 美国-其他-05 [原生ISP|25ms]",
+      "server": "38.107.226.39",
       "server_port": 19999,
       "type": "shadowsocks",
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸 美国-其他-07 [原生ISP|45ms]",
+      "tag": "🇺🇸 美国-其他-06 [原生ISP|25ms]",
+      "server": "38.107.226.88",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国-其他-07 [原生ISP|26ms]",
+      "server": "38.86.135.243",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国-其他-08 [原生ISP|30ms]",
       "server": "38.107.226.5",
       "server_port": 1270,
       "type": "vmess",
@@ -3037,8 +2742,8 @@
       }
     },
     {
-      "tag": "🇺🇸 美国-其他-08 [原生ISP|47ms]",
-      "server": "38.86.135.210",
+      "tag": "🇺🇸 美国-其他-09 [原生ISP|31ms]",
+      "server": "38.86.135.159",
       "server_port": 1270,
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -3051,45 +2756,15 @@
       }
     },
     {
-      "tag": "🇺🇸 美国-其他-09 [原生ISP|49ms]",
-      "server": "38.107.226.46",
+      "tag": "🇺🇸 美国-其他-10 [原生ISP|32ms]",
+      "server": "38.86.135.38",
       "server_port": 19999,
       "type": "shadowsocks",
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸 美国-其他-10 [原生ISP|53ms]",
-      "server": "38.107.226.154",
-      "server_port": 1270,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇺🇸 美国-其他-11 [原生ISP|55ms]",
-      "server": "38.107.226.111",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-其他-12 [原生ISP|56ms]",
-      "server": "38.107.226.39",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-其他-13 [原生ISP|56ms]",
+      "tag": "🇺🇸 美国-其他-11 [原生ISP|39ms]",
       "server": "38.107.226.111",
       "server_port": 52014,
       "type": "vless",
@@ -3110,85 +2785,7 @@
       }
     },
     {
-      "tag": "🇺🇸 美国-其他-14 [原生ISP|59ms]",
-      "server": "38.86.135.113",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-其他-15 [原生ISP|60ms]",
-      "server": "38.107.226.173",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-其他-16 [纯净机房|33ms]",
-      "server": "23.154.136.42",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-其他-17 [原生ISP|63ms]",
-      "server": "38.107.226.88",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-其他-18 [纯净机房|36ms]",
-      "server": "23.154.136.113",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-其他-19 [原生ISP|66ms]",
-      "server": "38.107.226.17",
-      "server_port": 1270,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇺🇸 美国-其他-20 [纯净机房|37ms]",
-      "server": "23.154.136.130",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-其他-21 [纯净机房|38ms]",
-      "server": "23.154.136.167",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-其他-22 [纯净机房|38ms]",
-      "server": "172.111.38.241",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-其他-23 [纯净机房|38ms]",
+      "tag": "🇺🇸 美国-其他-12 [纯净机房|21ms]",
       "server": "172.111.38.151",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -3196,31 +2793,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸 美国-其他-24 [纯净机房|39ms]",
-      "server": "172.111.38.103",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-其他-25 [纯净机房|41ms]",
-      "server": "23.154.136.22",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-其他-26 [纯净机房|42ms]",
-      "server": "172.111.38.206",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-其他-27 [纯净机房|43ms]",
+      "tag": "🇺🇸 美国-其他-13 [纯净机房|21ms]",
       "server": "172.111.38.69",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -3228,13 +2801,55 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸 美国-其他-28 [纯净机房|44ms]",
-      "server": "172.64.69.89",
-      "server_port": 443,
-      "type": "http"
+      "tag": "🇺🇸 美国-其他-14 [纯净机房|22ms]",
+      "server": "23.154.136.22",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸 美国-其他-29 [纯净机房|52ms]",
+      "tag": "🇺🇸 美国-其他-15 [纯净机房|22ms]",
+      "server": "172.111.38.143",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国-其他-16 [纯净机房|22ms]",
+      "server": "172.111.38.241",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国-其他-17 [纯净机房|23ms]",
+      "server": "172.111.38.170",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国-其他-18 [纯净机房|24ms]",
+      "server": "23.154.136.130",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国-其他-19 [纯净机房|26ms]",
+      "server": "23.154.136.167",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国-其他-20 [纯净机房|32ms]",
       "server": "172.111.38.60",
       "server_port": 52014,
       "type": "vless",
@@ -3255,7 +2870,27 @@
       }
     },
     {
-      "tag": "🇺🇸 美国-其他-30 [纯净机房|58ms]",
+      "tag": "🇺🇸 美国-其他-21 [纯净机房|38ms]",
+      "server": "172.64.68.89",
+      "server_port": 443,
+      "type": "http"
+    },
+    {
+      "tag": "🇺🇸 美国-其他-22 [原生ISP|69ms]",
+      "server": "38.107.226.17",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇺🇸 美国-其他-23 [纯净机房|41ms]",
       "server": "172.111.38.55",
       "server_port": 1270,
       "type": "vmess",
@@ -3269,15 +2904,7 @@
       }
     },
     {
-      "tag": "🇺🇸 美国-其他-31 [纯净机房|63ms]",
-      "server": "172.111.38.170",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-其他-32 [纯净机房|32ms]",
+      "tag": "🇺🇸 美国-其他-24 [纯净机房|18ms]",
       "server": "185.230.230.18",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -3285,7 +2912,23 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸 美国-其他-33 [纯净机房|38ms]",
+      "tag": "🇺🇸 美国-其他-25 [纯净机房|19ms]",
+      "server": "172.111.38.211",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国-其他-26 [纯净机房|20ms]",
+      "server": "23.154.136.86",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国-其他-27 [纯净机房|21ms]",
       "server": "172.111.38.72",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -3293,7 +2936,23 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸 美国-其他-34 [纯净机房|49ms]",
+      "tag": "🇺🇸 美国-其他-28 [纯净机房|22ms]",
+      "server": "172.111.38.61",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国-其他-29 [纯净机房|28ms]",
+      "server": "23.154.136.45",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国-其他-30 [纯净机房|29ms]",
       "server": "172.111.38.246",
       "server_port": 1270,
       "type": "vmess",
@@ -3307,7 +2966,15 @@
       }
     },
     {
-      "tag": "🇺🇸 美国-其他-35 [纯净机房|51ms]",
+      "tag": "🇺🇸 美国-其他-31 [纯净机房|29ms]",
+      "server": "15.204.246.108",
+      "server_port": 8881,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "kDWvXYZoTBcGkC4"
+    },
+    {
+      "tag": "🇺🇸 美国-其他-32 [纯净机房|31ms]",
       "server": "185.230.230.16",
       "server_port": 52014,
       "type": "vless",
@@ -3328,31 +2995,7 @@
       }
     },
     {
-      "tag": "🇺🇸 美国-其他-36 [纯净机房|52ms]",
-      "server": "40.160.86.43",
-      "server_port": 8388,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-    },
-    {
-      "tag": "🇺🇸 美国-其他-37 [纯净机房|59ms]",
-      "server": "23.154.136.86",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-其他-38 [纯净机房|63ms]",
-      "server": "172.111.38.211",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-其他-39 [纯净机房|78ms]",
+      "tag": "🇺🇸 美国-其他-33 [纯净机房|31ms]",
       "server": "172.111.38.237",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -3360,65 +3003,8 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸 美国-其他-40 [纯净机房|93ms]",
-      "server": "23.154.136.150",
-      "server_port": 52014,
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 美国-其他-41 [纯净机房|1097ms]",
-      "server": "172.111.38.45",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-其他-42 [纯净机房|1268ms]",
-      "server": "104.26.0.1",
-      "server_port": 8443,
-      "type": "vmess",
-      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/lMnsZUN4/",
-        "headers": {
-          "Host": "v2ray1.dozapp.xyz"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 美国-其他-43 [纯净机房|2086ms]",
-      "server": "172.111.38.61",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-其他-44 [原生ISP|2777ms]",
-      "server": "38.107.226.141",
+      "tag": "🇺🇸 美国-其他-34 [纯净机房|33ms]",
+      "server": "172.111.38.173",
       "server_port": 52014,
       "type": "vless",
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -3438,9 +3024,67 @@
       }
     },
     {
-      "tag": "🇺🇸 美国-其他-45 [原生ISP|5080ms]",
-      "server": "38.107.226.144",
-      "server_port": 1270,
+      "tag": "🇺🇸 美国-其他-35 [纯净机房|34ms]",
+      "server": "172.111.38.48",
+      "server_port": 52014,
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 美国-其他-36 [纯净机房|35ms]",
+      "server": "172.111.38.71",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国-其他-37 [原生ISP|271ms]",
+      "server": "38.86.135.90",
+      "server_port": 52014,
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 美国-其他-38 [纯净机房|263ms]",
+      "server": "172.111.38.130",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国-其他-39 [纯净机房|267ms]",
+      "server": "172.111.38.196",
+      "server_port": 11371,
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -3452,107 +3096,232 @@
       }
     },
     {
+      "tag": "🇺🇸 美国-其他-40 [原生ISP|709ms]",
+      "server": "104.21.236.255",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "fa8bf33c-5684-499d-a793-83cadaa213c5",
+      "tls": {
+        "enabled": true,
+        "server_name": "dkt9xnol9qmo.k67412042.workers.dev",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/stream/NV_CORE/83cadaa213c5",
+        "headers": {
+          "Host": "dkt9xnol9qmo.k67412042.workers.dev",
+          "User-Agent": "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.110 Safari/537.36"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 美国-其他-41 [原生ISP|804ms]",
+      "server": "103.116.7.10",
+      "server_port": 2053,
+      "type": "vless",
+      "uuid": "50414e45-4c5f-5a45-5553-9c45f3fee7fb",
+      "tls": {
+        "enabled": true,
+        "server_name": "dzzxiyeku44s.mahdihonarvar5.workers.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/stream/PANEL_ZEUS/9c45f3fee7fb",
+        "headers": {
+          "Host": "dzzxiyeku44s.mahdihonarvar5.workers.dev",
+          "User-Agent": "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/34.0.1847.131 Safari/537.36"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 美国-其他-42 [纯净机房|726ms]",
+      "server": "104.24.200.94",
+      "server_port": 8443,
+      "type": "vmess",
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "v2ray1.dozapp.xyz",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/lMnsZUN4/",
+        "headers": {
+          "Host": "v2ray1.dozapp.xyz"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 美国-其他-43 [纯净机房|1057ms]",
+      "server": "172.111.38.94",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国-其他-44 [纯净机房|1236ms]",
+      "server": "104.17.77.77",
+      "server_port": 8443,
+      "type": "vmess",
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "security": "none",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "v2ray1.dozapp.xyz",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/lMnsZUN4/",
+        "headers": {
+          "Host": "v2ray1.dozapp.xyz"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 美国-其他-45 [纯净机房|4539ms]",
+      "server": "23.154.136.150",
+      "server_port": 52014,
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 美国-其他-46 [原生ISP|5035ms]",
+      "server": "38.107.226.124",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "selector",
       "tag": "🔒 🇺🇸 美国-其他 (固定纯净IP)",
       "outbounds": [
-        "🇺🇸 美国-其他-01 [原生ISP|40ms]",
-        "🇺🇸 美国-其他-02 [原生ISP|44ms]",
-        "🇺🇸 美国-其他-03 [原生ISP|33ms]",
-        "🇺🇸 美国-其他-04 [原生ISP|34ms]",
-        "🇺🇸 美国-其他-05 [原生ISP|34ms]",
-        "🇺🇸 美国-其他-06 [原生ISP|42ms]",
-        "🇺🇸 美国-其他-07 [原生ISP|45ms]",
-        "🇺🇸 美国-其他-08 [原生ISP|47ms]",
-        "🇺🇸 美国-其他-09 [原生ISP|49ms]",
-        "🇺🇸 美国-其他-10 [原生ISP|53ms]",
-        "🇺🇸 美国-其他-11 [原生ISP|55ms]",
-        "🇺🇸 美国-其他-12 [原生ISP|56ms]",
-        "🇺🇸 美国-其他-13 [原生ISP|56ms]",
-        "🇺🇸 美国-其他-14 [原生ISP|59ms]",
-        "🇺🇸 美国-其他-15 [原生ISP|60ms]",
-        "🇺🇸 美国-其他-16 [纯净机房|33ms]",
-        "🇺🇸 美国-其他-17 [原生ISP|63ms]",
-        "🇺🇸 美国-其他-18 [纯净机房|36ms]",
-        "🇺🇸 美国-其他-19 [原生ISP|66ms]",
-        "🇺🇸 美国-其他-20 [纯净机房|37ms]",
+        "🇺🇸 美国-其他-01 [原生ISP|23ms]",
+        "🇺🇸 美国-其他-02 [原生ISP|25ms]",
+        "🇺🇸 美国-其他-03 [原生ISP|19ms]",
+        "🇺🇸 美国-其他-04 [原生ISP|21ms]",
+        "🇺🇸 美国-其他-05 [原生ISP|25ms]",
+        "🇺🇸 美国-其他-06 [原生ISP|25ms]",
+        "🇺🇸 美国-其他-07 [原生ISP|26ms]",
+        "🇺🇸 美国-其他-08 [原生ISP|30ms]",
+        "🇺🇸 美国-其他-09 [原生ISP|31ms]",
+        "🇺🇸 美国-其他-10 [原生ISP|32ms]",
+        "🇺🇸 美国-其他-11 [原生ISP|39ms]",
+        "🇺🇸 美国-其他-12 [纯净机房|21ms]",
+        "🇺🇸 美国-其他-13 [纯净机房|21ms]",
+        "🇺🇸 美国-其他-14 [纯净机房|22ms]",
+        "🇺🇸 美国-其他-15 [纯净机房|22ms]",
+        "🇺🇸 美国-其他-16 [纯净机房|22ms]",
+        "🇺🇸 美国-其他-17 [纯净机房|23ms]",
+        "🇺🇸 美国-其他-18 [纯净机房|24ms]",
+        "🇺🇸 美国-其他-19 [纯净机房|26ms]",
+        "🇺🇸 美国-其他-20 [纯净机房|32ms]",
         "🇺🇸 美国-其他-21 [纯净机房|38ms]",
-        "🇺🇸 美国-其他-22 [纯净机房|38ms]",
-        "🇺🇸 美国-其他-23 [纯净机房|38ms]",
-        "🇺🇸 美国-其他-24 [纯净机房|39ms]",
-        "🇺🇸 美国-其他-25 [纯净机房|41ms]",
-        "🇺🇸 美国-其他-26 [纯净机房|42ms]",
-        "🇺🇸 美国-其他-27 [纯净机房|43ms]",
-        "🇺🇸 美国-其他-28 [纯净机房|44ms]",
-        "🇺🇸 美国-其他-29 [纯净机房|52ms]",
-        "🇺🇸 美国-其他-30 [纯净机房|58ms]",
-        "🇺🇸 美国-其他-31 [纯净机房|63ms]",
-        "🇺🇸 美国-其他-32 [纯净机房|32ms]",
-        "🇺🇸 美国-其他-33 [纯净机房|38ms]",
-        "🇺🇸 美国-其他-34 [纯净机房|49ms]",
-        "🇺🇸 美国-其他-35 [纯净机房|51ms]",
-        "🇺🇸 美国-其他-36 [纯净机房|52ms]",
-        "🇺🇸 美国-其他-37 [纯净机房|59ms]",
-        "🇺🇸 美国-其他-38 [纯净机房|63ms]",
-        "🇺🇸 美国-其他-39 [纯净机房|78ms]",
-        "🇺🇸 美国-其他-40 [纯净机房|93ms]",
-        "🇺🇸 美国-其他-41 [纯净机房|1097ms]",
-        "🇺🇸 美国-其他-42 [纯净机房|1268ms]",
-        "🇺🇸 美国-其他-43 [纯净机房|2086ms]",
-        "🇺🇸 美国-其他-44 [原生ISP|2777ms]",
-        "🇺🇸 美国-其他-45 [原生ISP|5080ms]",
+        "🇺🇸 美国-其他-22 [原生ISP|69ms]",
+        "🇺🇸 美国-其他-23 [纯净机房|41ms]",
+        "🇺🇸 美国-其他-24 [纯净机房|18ms]",
+        "🇺🇸 美国-其他-25 [纯净机房|19ms]",
+        "🇺🇸 美国-其他-26 [纯净机房|20ms]",
+        "🇺🇸 美国-其他-27 [纯净机房|21ms]",
+        "🇺🇸 美国-其他-28 [纯净机房|22ms]",
+        "🇺🇸 美国-其他-29 [纯净机房|28ms]",
+        "🇺🇸 美国-其他-30 [纯净机房|29ms]",
+        "🇺🇸 美国-其他-31 [纯净机房|29ms]",
+        "🇺🇸 美国-其他-32 [纯净机房|31ms]",
+        "🇺🇸 美国-其他-33 [纯净机房|31ms]",
+        "🇺🇸 美国-其他-34 [纯净机房|33ms]",
+        "🇺🇸 美国-其他-35 [纯净机房|34ms]",
+        "🇺🇸 美国-其他-36 [纯净机房|35ms]",
+        "🇺🇸 美国-其他-37 [原生ISP|271ms]",
+        "🇺🇸 美国-其他-38 [纯净机房|263ms]",
+        "🇺🇸 美国-其他-39 [纯净机房|267ms]",
+        "🇺🇸 美国-其他-40 [原生ISP|709ms]",
+        "🇺🇸 美国-其他-41 [原生ISP|804ms]",
+        "🇺🇸 美国-其他-42 [纯净机房|726ms]",
+        "🇺🇸 美国-其他-43 [纯净机房|1057ms]",
+        "🇺🇸 美国-其他-44 [纯净机房|1236ms]",
+        "🇺🇸 美国-其他-45 [纯净机房|4539ms]",
+        "🇺🇸 美国-其他-46 [原生ISP|5035ms]",
         "direct"
       ],
-      "default": "🇺🇸 美国-其他-01 [原生ISP|40ms]"
+      "default": "🇺🇸 美国-其他-01 [原生ISP|23ms]"
     },
     {
       "type": "urltest",
       "tag": "⚡ 🇺🇸 美国-其他 (防抖优选)",
       "outbounds": [
-        "🇺🇸 美国-其他-01 [原生ISP|40ms]",
-        "🇺🇸 美国-其他-02 [原生ISP|44ms]",
-        "🇺🇸 美国-其他-03 [原生ISP|33ms]",
-        "🇺🇸 美国-其他-04 [原生ISP|34ms]",
-        "🇺🇸 美国-其他-05 [原生ISP|34ms]",
-        "🇺🇸 美国-其他-06 [原生ISP|42ms]",
-        "🇺🇸 美国-其他-07 [原生ISP|45ms]",
-        "🇺🇸 美国-其他-08 [原生ISP|47ms]",
-        "🇺🇸 美国-其他-09 [原生ISP|49ms]",
-        "🇺🇸 美国-其他-10 [原生ISP|53ms]",
-        "🇺🇸 美国-其他-11 [原生ISP|55ms]",
-        "🇺🇸 美国-其他-12 [原生ISP|56ms]",
-        "🇺🇸 美国-其他-13 [原生ISP|56ms]",
-        "🇺🇸 美国-其他-14 [原生ISP|59ms]",
-        "🇺🇸 美国-其他-15 [原生ISP|60ms]",
-        "🇺🇸 美国-其他-16 [纯净机房|33ms]",
-        "🇺🇸 美国-其他-17 [原生ISP|63ms]",
-        "🇺🇸 美国-其他-18 [纯净机房|36ms]",
-        "🇺🇸 美国-其他-19 [原生ISP|66ms]",
-        "🇺🇸 美国-其他-20 [纯净机房|37ms]",
+        "🇺🇸 美国-其他-01 [原生ISP|23ms]",
+        "🇺🇸 美国-其他-02 [原生ISP|25ms]",
+        "🇺🇸 美国-其他-03 [原生ISP|19ms]",
+        "🇺🇸 美国-其他-04 [原生ISP|21ms]",
+        "🇺🇸 美国-其他-05 [原生ISP|25ms]",
+        "🇺🇸 美国-其他-06 [原生ISP|25ms]",
+        "🇺🇸 美国-其他-07 [原生ISP|26ms]",
+        "🇺🇸 美国-其他-08 [原生ISP|30ms]",
+        "🇺🇸 美国-其他-09 [原生ISP|31ms]",
+        "🇺🇸 美国-其他-10 [原生ISP|32ms]",
+        "🇺🇸 美国-其他-11 [原生ISP|39ms]",
+        "🇺🇸 美国-其他-12 [纯净机房|21ms]",
+        "🇺🇸 美国-其他-13 [纯净机房|21ms]",
+        "🇺🇸 美国-其他-14 [纯净机房|22ms]",
+        "🇺🇸 美国-其他-15 [纯净机房|22ms]",
+        "🇺🇸 美国-其他-16 [纯净机房|22ms]",
+        "🇺🇸 美国-其他-17 [纯净机房|23ms]",
+        "🇺🇸 美国-其他-18 [纯净机房|24ms]",
+        "🇺🇸 美国-其他-19 [纯净机房|26ms]",
+        "🇺🇸 美国-其他-20 [纯净机房|32ms]",
         "🇺🇸 美国-其他-21 [纯净机房|38ms]",
-        "🇺🇸 美国-其他-22 [纯净机房|38ms]",
-        "🇺🇸 美国-其他-23 [纯净机房|38ms]",
-        "🇺🇸 美国-其他-24 [纯净机房|39ms]",
-        "🇺🇸 美国-其他-25 [纯净机房|41ms]",
-        "🇺🇸 美国-其他-26 [纯净机房|42ms]",
-        "🇺🇸 美国-其他-27 [纯净机房|43ms]",
-        "🇺🇸 美国-其他-28 [纯净机房|44ms]",
-        "🇺🇸 美国-其他-29 [纯净机房|52ms]",
-        "🇺🇸 美国-其他-30 [纯净机房|58ms]",
-        "🇺🇸 美国-其他-31 [纯净机房|63ms]",
-        "🇺🇸 美国-其他-32 [纯净机房|32ms]",
-        "🇺🇸 美国-其他-33 [纯净机房|38ms]",
-        "🇺🇸 美国-其他-34 [纯净机房|49ms]",
-        "🇺🇸 美国-其他-35 [纯净机房|51ms]",
-        "🇺🇸 美国-其他-36 [纯净机房|52ms]",
-        "🇺🇸 美国-其他-37 [纯净机房|59ms]",
-        "🇺🇸 美国-其他-38 [纯净机房|63ms]",
-        "🇺🇸 美国-其他-39 [纯净机房|78ms]",
-        "🇺🇸 美国-其他-40 [纯净机房|93ms]",
-        "🇺🇸 美国-其他-41 [纯净机房|1097ms]",
-        "🇺🇸 美国-其他-42 [纯净机房|1268ms]",
-        "🇺🇸 美国-其他-43 [纯净机房|2086ms]",
-        "🇺🇸 美国-其他-44 [原生ISP|2777ms]",
-        "🇺🇸 美国-其他-45 [原生ISP|5080ms]"
+        "🇺🇸 美国-其他-22 [原生ISP|69ms]",
+        "🇺🇸 美国-其他-23 [纯净机房|41ms]",
+        "🇺🇸 美国-其他-24 [纯净机房|18ms]",
+        "🇺🇸 美国-其他-25 [纯净机房|19ms]",
+        "🇺🇸 美国-其他-26 [纯净机房|20ms]",
+        "🇺🇸 美国-其他-27 [纯净机房|21ms]",
+        "🇺🇸 美国-其他-28 [纯净机房|22ms]",
+        "🇺🇸 美国-其他-29 [纯净机房|28ms]",
+        "🇺🇸 美国-其他-30 [纯净机房|29ms]",
+        "🇺🇸 美国-其他-31 [纯净机房|29ms]",
+        "🇺🇸 美国-其他-32 [纯净机房|31ms]",
+        "🇺🇸 美国-其他-33 [纯净机房|31ms]",
+        "🇺🇸 美国-其他-34 [纯净机房|33ms]",
+        "🇺🇸 美国-其他-35 [纯净机房|34ms]",
+        "🇺🇸 美国-其他-36 [纯净机房|35ms]",
+        "🇺🇸 美国-其他-37 [原生ISP|271ms]",
+        "🇺🇸 美国-其他-38 [纯净机房|263ms]",
+        "🇺🇸 美国-其他-39 [纯净机房|267ms]",
+        "🇺🇸 美国-其他-40 [原生ISP|709ms]",
+        "🇺🇸 美国-其他-41 [原生ISP|804ms]",
+        "🇺🇸 美国-其他-42 [纯净机房|726ms]",
+        "🇺🇸 美国-其他-43 [纯净机房|1057ms]",
+        "🇺🇸 美国-其他-44 [纯净机房|1236ms]",
+        "🇺🇸 美国-其他-45 [纯净机房|4539ms]",
+        "🇺🇸 美国-其他-46 [原生ISP|5035ms]"
       ],
       "url": "http://www.google.com/generate_204",
       "interval": "600s",
@@ -3560,28 +3329,13 @@
       "interrupt_connect_latency": "3s"
     },
     {
-      "tag": "🇺🇸 美国-芝加哥-01 [纯净机房|1423ms]",
-      "server": "172.66.0.1",
-      "server_port": 443,
-      "type": "vmess",
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "vmess.lbw666.dpdns.org",
-        "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
-        }
-      }
+      "tag": "🇺🇸 美国-芝加哥-01 [纯净机房|1227ms]",
+      "server": "taiji.lol",
+      "server_port": 27456,
+      "type": "anytls"
     },
     {
-      "tag": "🇺🇸 美国-芝加哥-02 [纯净机房|3436ms]",
+      "tag": "🇺🇸 美国-芝加哥-02 [纯净机房|6308ms]",
       "server": "104.16.0.1",
       "server_port": 443,
       "type": "vmess",
@@ -3602,21 +3356,43 @@
       }
     },
     {
+      "tag": "🇺🇸 美国-芝加哥-03 [纯净机房|7859ms]",
+      "server": "104.17.136.198",
+      "server_port": 443,
+      "type": "vmess",
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "vmess.lbw666.dpdns.org"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "🔒 🇺🇸 美国-芝加哥 (固定纯净IP)",
       "outbounds": [
-        "🇺🇸 美国-芝加哥-01 [纯净机房|1423ms]",
-        "🇺🇸 美国-芝加哥-02 [纯净机房|3436ms]",
+        "🇺🇸 美国-芝加哥-01 [纯净机房|1227ms]",
+        "🇺🇸 美国-芝加哥-02 [纯净机房|6308ms]",
+        "🇺🇸 美国-芝加哥-03 [纯净机房|7859ms]",
         "direct"
       ],
-      "default": "🇺🇸 美国-芝加哥-01 [纯净机房|1423ms]"
+      "default": "🇺🇸 美国-芝加哥-01 [纯净机房|1227ms]"
     },
     {
       "type": "urltest",
       "tag": "⚡ 🇺🇸 美国-芝加哥 (防抖优选)",
       "outbounds": [
-        "🇺🇸 美国-芝加哥-01 [纯净机房|1423ms]",
-        "🇺🇸 美国-芝加哥-02 [纯净机房|3436ms]"
+        "🇺🇸 美国-芝加哥-01 [纯净机房|1227ms]",
+        "🇺🇸 美国-芝加哥-02 [纯净机房|6308ms]",
+        "🇺🇸 美国-芝加哥-03 [纯净机房|7859ms]"
       ],
       "url": "http://www.google.com/generate_204",
       "interval": "600s",
@@ -3624,44 +3400,15 @@
       "interrupt_connect_latency": "3s"
     },
     {
-      "tag": "🇺🇸 美国-阿什本-01 [原生ISP|55ms]",
-      "server": "216.106.176.180",
-      "server_port": 52014,
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 美国-阿什本-02 [纯净机房|36ms]",
-      "server": "142.202.49.108",
+      "tag": "🇺🇸 美国-阿什本-01 [原生ISP|29ms]",
+      "server": "216.106.176.109",
       "server_port": 19999,
       "type": "shadowsocks",
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸 美国-阿什本-03 [纯净机房|39ms]",
-      "server": "142.202.49.80",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-阿什本-04 [纯净机房|44ms]",
+      "tag": "🇺🇸 美国-阿什本-02 [纯净机房|21ms]",
       "server": "142.202.49.106",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -3669,7 +3416,23 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸 美国-阿什本-05 [纯净机房|48ms]",
+      "tag": "🇺🇸 美国-阿什本-03 [纯净机房|22ms]",
+      "server": "142.202.49.108",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国-阿什本-04 [纯净机房|24ms]",
+      "server": "142.202.49.80",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国-阿什本-05 [纯净机房|29ms]",
       "server": "142.202.49.106",
       "server_port": 11371,
       "type": "vmess",
@@ -3683,39 +3446,23 @@
       }
     },
     {
-      "tag": "🇺🇸 美国-阿什本-06 [纯净机房|51ms]",
-      "server": "67.220.95.143",
+      "tag": "🇺🇸 美国-阿什本-06 [纯净机房|20ms]",
+      "server": "67.220.95.43",
       "server_port": 19999,
       "type": "shadowsocks",
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸 美国-阿什本-07 [纯净机房|53ms]",
-      "server": "142.202.49.109",
+      "tag": "🇺🇸 美国-阿什本-07 [纯净机房|20ms]",
+      "server": "67.220.95.70",
       "server_port": 19999,
       "type": "shadowsocks",
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸 美国-阿什本-08 [纯净机房|54ms]",
-      "server": "67.220.95.169",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-阿什本-09 [纯净机房|38ms]",
-      "server": "142.202.49.105",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-阿什本-10 [纯净机房|39ms]",
+      "tag": "🇺🇸 美国-阿什本-08 [纯净机房|21ms]",
       "server": "45.86.51.18",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -3723,29 +3470,49 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸 美国-阿什本-11 [纯净机房|39ms]",
-      "server": "45.86.51.7",
-      "server_port": 52014,
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
+      "tag": "🇺🇸 美国-阿什本-09 [纯净机房|22ms]",
+      "server": "66.163.122.95",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸 美国-阿什本-12 [纯净机房|42ms]",
-      "server": "67.220.95.246",
+      "tag": "🇺🇸 美国-阿什本-10 [纯净机房|25ms]",
+      "server": "66.163.122.94",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国-阿什本-11 [纯净机房|25ms]",
+      "server": "142.202.49.94",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国-阿什本-12 [纯净机房|27ms]",
+      "server": "67.220.95.3",
+      "server_port": 18000,
+      "type": "vmess",
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "security": "auto",
+      "alter_id": 0
+    },
+    {
+      "tag": "🇺🇸 美国-阿什本-13 [纯净机房|27ms]",
+      "server": "142.202.49.107",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国-阿什本-14 [纯净机房|30ms]",
+      "server": "142.202.49.105",
       "server_port": 1270,
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -3758,7 +3525,7 @@
       }
     },
     {
-      "tag": "🇺🇸 美国-阿什本-13 [纯净机房|48ms]",
+      "tag": "🇺🇸 美国-阿什本-15 [纯净机房|31ms]",
       "server": "5.161.16.83",
       "server_port": 443,
       "type": "vless",
@@ -3778,28 +3545,21 @@
       }
     },
     {
-      "tag": "🇺🇸 美国-阿什本-14 [纯净机房|51ms]",
-      "server": "5.161.29.23",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "cdb5ab76-8610-45d9-b22d-dbb351e2b135",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇺🇸 美国-阿什本-16 [纯净机房|31ms]",
+      "server": "142.202.49.103",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "www.python.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk",
-          "short_id": "f79125b987dc2e81"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": true
       }
     },
     {
-      "tag": "🇺🇸 美国-阿什本-15 [纯净机房|51ms]",
+      "tag": "🇺🇸 美国-阿什本-17 [纯净机房|32ms]",
       "server": "67.220.95.74",
       "server_port": 52014,
       "type": "vless",
@@ -3820,111 +3580,15 @@
       }
     },
     {
-      "tag": "🇺🇸 美国-阿什本-16 [纯净机房|51ms]",
-      "server": "142.202.49.69",
-      "server_port": 1270,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇺🇸 美国-阿什本-17 [纯净机房|52ms]",
-      "server": "67.220.95.3",
-      "server_port": 18000,
-      "type": "vmess",
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "security": "auto",
-      "alter_id": 0
-    },
-    {
-      "tag": "🇺🇸 美国-阿什本-18 [纯净机房|54ms]",
-      "server": "142.202.49.105",
-      "server_port": 1270,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇺🇸 美国-阿什本-19 [纯净机房|54ms]",
-      "server": "142.202.49.103",
+      "tag": "🇺🇸 美国-阿什本-18 [纯净机房|39ms]",
+      "server": "67.220.95.130",
       "server_port": 19999,
       "type": "shadowsocks",
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸 美国-阿什本-20 [纯净机房|58ms]",
-      "server": "67.220.95.43",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-阿什本-21 [纯净机房|61ms]",
-      "server": "142.202.49.103",
-      "server_port": 1270,
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇺🇸 美国-阿什本-22 [纯净机房|274ms]",
-      "server": "5.161.18.186",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "3c86ce8d-764e-4268-8271-2b6315919a4c",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ya.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M",
-          "short_id": "82ac653a007b1ae8"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 美国-阿什本-23 [廉价机房|48ms]",
-      "server": "108.181.133.138",
-      "server_port": 443,
-      "type": "shadowsocks",
-      "method": "chacha20-ietf-poly1305",
-      "password": "H12pAAJYL"
-    },
-    {
-      "tag": "🇺🇸 美国-阿什本-24 [原生ISP|2176ms]",
-      "server": "216.106.176.197",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇺🇸 美国-阿什本-25 [纯净机房|2735ms]",
+      "tag": "🇺🇸 美国-阿什本-19 [纯净机房|40ms]",
       "server": "67.220.95.205",
       "server_port": 52014,
       "type": "vless",
@@ -3945,8 +3609,72 @@
       }
     },
     {
-      "tag": "🇺🇸 美国-阿什本-26 [纯净机房|4762ms]",
-      "server": "142.202.49.105",
+      "tag": "🇺🇸 美国-阿什本-20 [纯净机房|41ms]",
+      "server": "142.202.49.103",
+      "server_port": 52014,
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 美国-阿什本-21 [纯净机房|173ms]",
+      "server": "67.220.95.143",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国-阿什本-22 [纯净机房|1517ms]",
+      "server": "67.220.95.49",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇺🇸 美国-阿什本-23 [纯净机房|2762ms]",
+      "server": "66.163.122.94",
+      "server_port": 52014,
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 美国-阿什本-24 [原生ISP|4830ms]",
+      "server": "216.106.176.180",
       "server_port": 52014,
       "type": "vless",
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -3969,66 +3697,62 @@
       "type": "selector",
       "tag": "🔒 🇺🇸 美国-阿什本 (固定纯净IP)",
       "outbounds": [
-        "🇺🇸 美国-阿什本-01 [原生ISP|55ms]",
-        "🇺🇸 美国-阿什本-02 [纯净机房|36ms]",
-        "🇺🇸 美国-阿什本-03 [纯净机房|39ms]",
-        "🇺🇸 美国-阿什本-04 [纯净机房|44ms]",
-        "🇺🇸 美国-阿什本-05 [纯净机房|48ms]",
-        "🇺🇸 美国-阿什本-06 [纯净机房|51ms]",
-        "🇺🇸 美国-阿什本-07 [纯净机房|53ms]",
-        "🇺🇸 美国-阿什本-08 [纯净机房|54ms]",
-        "🇺🇸 美国-阿什本-09 [纯净机房|38ms]",
-        "🇺🇸 美国-阿什本-10 [纯净机房|39ms]",
-        "🇺🇸 美国-阿什本-11 [纯净机房|39ms]",
-        "🇺🇸 美国-阿什本-12 [纯净机房|42ms]",
-        "🇺🇸 美国-阿什本-13 [纯净机房|48ms]",
-        "🇺🇸 美国-阿什本-14 [纯净机房|51ms]",
-        "🇺🇸 美国-阿什本-15 [纯净机房|51ms]",
-        "🇺🇸 美国-阿什本-16 [纯净机房|51ms]",
-        "🇺🇸 美国-阿什本-17 [纯净机房|52ms]",
-        "🇺🇸 美国-阿什本-18 [纯净机房|54ms]",
-        "🇺🇸 美国-阿什本-19 [纯净机房|54ms]",
-        "🇺🇸 美国-阿什本-20 [纯净机房|58ms]",
-        "🇺🇸 美国-阿什本-21 [纯净机房|61ms]",
-        "🇺🇸 美国-阿什本-22 [纯净机房|274ms]",
-        "🇺🇸 美国-阿什本-23 [廉价机房|48ms]",
-        "🇺🇸 美国-阿什本-24 [原生ISP|2176ms]",
-        "🇺🇸 美国-阿什本-25 [纯净机房|2735ms]",
-        "🇺🇸 美国-阿什本-26 [纯净机房|4762ms]",
+        "🇺🇸 美国-阿什本-01 [原生ISP|29ms]",
+        "🇺🇸 美国-阿什本-02 [纯净机房|21ms]",
+        "🇺🇸 美国-阿什本-03 [纯净机房|22ms]",
+        "🇺🇸 美国-阿什本-04 [纯净机房|24ms]",
+        "🇺🇸 美国-阿什本-05 [纯净机房|29ms]",
+        "🇺🇸 美国-阿什本-06 [纯净机房|20ms]",
+        "🇺🇸 美国-阿什本-07 [纯净机房|20ms]",
+        "🇺🇸 美国-阿什本-08 [纯净机房|21ms]",
+        "🇺🇸 美国-阿什本-09 [纯净机房|22ms]",
+        "🇺🇸 美国-阿什本-10 [纯净机房|25ms]",
+        "🇺🇸 美国-阿什本-11 [纯净机房|25ms]",
+        "🇺🇸 美国-阿什本-12 [纯净机房|27ms]",
+        "🇺🇸 美国-阿什本-13 [纯净机房|27ms]",
+        "🇺🇸 美国-阿什本-14 [纯净机房|30ms]",
+        "🇺🇸 美国-阿什本-15 [纯净机房|31ms]",
+        "🇺🇸 美国-阿什本-16 [纯净机房|31ms]",
+        "🇺🇸 美国-阿什本-17 [纯净机房|32ms]",
+        "🇺🇸 美国-阿什本-18 [纯净机房|39ms]",
+        "🇺🇸 美国-阿什本-19 [纯净机房|40ms]",
+        "🇺🇸 美国-阿什本-20 [纯净机房|41ms]",
+        "🇺🇸 美国-阿什本-21 [纯净机房|173ms]",
+        "🇺🇸 美国-阿什本-22 [纯净机房|1517ms]",
+        "🇺🇸 美国-阿什本-23 [纯净机房|2762ms]",
+        "🇺🇸 美国-阿什本-24 [原生ISP|4830ms]",
         "direct"
       ],
-      "default": "🇺🇸 美国-阿什本-01 [原生ISP|55ms]"
+      "default": "🇺🇸 美国-阿什本-01 [原生ISP|29ms]"
     },
     {
       "type": "urltest",
       "tag": "⚡ 🇺🇸 美国-阿什本 (防抖优选)",
       "outbounds": [
-        "🇺🇸 美国-阿什本-01 [原生ISP|55ms]",
-        "🇺🇸 美国-阿什本-02 [纯净机房|36ms]",
-        "🇺🇸 美国-阿什本-03 [纯净机房|39ms]",
-        "🇺🇸 美国-阿什本-04 [纯净机房|44ms]",
-        "🇺🇸 美国-阿什本-05 [纯净机房|48ms]",
-        "🇺🇸 美国-阿什本-06 [纯净机房|51ms]",
-        "🇺🇸 美国-阿什本-07 [纯净机房|53ms]",
-        "🇺🇸 美国-阿什本-08 [纯净机房|54ms]",
-        "🇺🇸 美国-阿什本-09 [纯净机房|38ms]",
-        "🇺🇸 美国-阿什本-10 [纯净机房|39ms]",
-        "🇺🇸 美国-阿什本-11 [纯净机房|39ms]",
-        "🇺🇸 美国-阿什本-12 [纯净机房|42ms]",
-        "🇺🇸 美国-阿什本-13 [纯净机房|48ms]",
-        "🇺🇸 美国-阿什本-14 [纯净机房|51ms]",
-        "🇺🇸 美国-阿什本-15 [纯净机房|51ms]",
-        "🇺🇸 美国-阿什本-16 [纯净机房|51ms]",
-        "🇺🇸 美国-阿什本-17 [纯净机房|52ms]",
-        "🇺🇸 美国-阿什本-18 [纯净机房|54ms]",
-        "🇺🇸 美国-阿什本-19 [纯净机房|54ms]",
-        "🇺🇸 美国-阿什本-20 [纯净机房|58ms]",
-        "🇺🇸 美国-阿什本-21 [纯净机房|61ms]",
-        "🇺🇸 美国-阿什本-22 [纯净机房|274ms]",
-        "🇺🇸 美国-阿什本-23 [廉价机房|48ms]",
-        "🇺🇸 美国-阿什本-24 [原生ISP|2176ms]",
-        "🇺🇸 美国-阿什本-25 [纯净机房|2735ms]",
-        "🇺🇸 美国-阿什本-26 [纯净机房|4762ms]"
+        "🇺🇸 美国-阿什本-01 [原生ISP|29ms]",
+        "🇺🇸 美国-阿什本-02 [纯净机房|21ms]",
+        "🇺🇸 美国-阿什本-03 [纯净机房|22ms]",
+        "🇺🇸 美国-阿什本-04 [纯净机房|24ms]",
+        "🇺🇸 美国-阿什本-05 [纯净机房|29ms]",
+        "🇺🇸 美国-阿什本-06 [纯净机房|20ms]",
+        "🇺🇸 美国-阿什本-07 [纯净机房|20ms]",
+        "🇺🇸 美国-阿什本-08 [纯净机房|21ms]",
+        "🇺🇸 美国-阿什本-09 [纯净机房|22ms]",
+        "🇺🇸 美国-阿什本-10 [纯净机房|25ms]",
+        "🇺🇸 美国-阿什本-11 [纯净机房|25ms]",
+        "🇺🇸 美国-阿什本-12 [纯净机房|27ms]",
+        "🇺🇸 美国-阿什本-13 [纯净机房|27ms]",
+        "🇺🇸 美国-阿什本-14 [纯净机房|30ms]",
+        "🇺🇸 美国-阿什本-15 [纯净机房|31ms]",
+        "🇺🇸 美国-阿什本-16 [纯净机房|31ms]",
+        "🇺🇸 美国-阿什本-17 [纯净机房|32ms]",
+        "🇺🇸 美国-阿什本-18 [纯净机房|39ms]",
+        "🇺🇸 美国-阿什本-19 [纯净机房|40ms]",
+        "🇺🇸 美国-阿什本-20 [纯净机房|41ms]",
+        "🇺🇸 美国-阿什本-21 [纯净机房|173ms]",
+        "🇺🇸 美国-阿什本-22 [纯净机房|1517ms]",
+        "🇺🇸 美国-阿什本-23 [纯净机房|2762ms]",
+        "🇺🇸 美国-阿什本-24 [原生ISP|4830ms]"
       ],
       "url": "http://www.google.com/generate_204",
       "interval": "600s",
