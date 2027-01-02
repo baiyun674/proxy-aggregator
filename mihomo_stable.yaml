@@ -14,7 +14,36 @@ dns:
   - https://1.1.1.1/dns-query
   - https://dns.google/dns-query
 proxies:
-- name: 🇩🇪 德国-法兰克福-01 [纯净机房|410ms]
+- name: 🇩🇪 德国-其他-01 [纯净机房|404ms]
+  type: vless
+  network: ws
+  server: 172.217.117.24
+  port: 443
+  uuid: 800a232e-97a0-4025-a3ab-afe7636ccacb
+  servername: tm-google-cloud-260151848748.europe-west3.run.app
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  flow: ''
+  ws-opts:
+    headers:
+      Host: tm-google-cloud-260151848748.europe-west3.run.app
+    path: /
+- name: 🇩🇪 德国-法兰克福-01 [原生ISP|511ms]
+  type: vless
+  server: 82.41.188.101
+  port: 443
+  udp: true
+  uuid: 027b0ae1-7a98-45ef-9ebb-f449d48baa1f
+  tls: true
+  servername: 6d92a0t.de27.quorral.top
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: suhSVR3hxVXQ3gXOyNcrO00SuzSp7iQwqbfB4mriZUI
+    short-id: a2676c52e73fd4d3
+- name: 🇩🇪 德国-法兰克福-02 [纯净机房|530ms]
   type: vless
   server: 82.41.188.158
   port: 443
@@ -26,30 +55,75 @@ proxies:
   reality-opts:
     public-key: lneTk9CP66okHF_VgXVaSj_QNpRzEmvrAmRxmux5JVU
     short-id: 08485ad122fafbd5
-- name: 🇭🇰 香港-01 [原生ISP|49ms]
+- name: 🇩🇪 德国-法兰克福-03 [纯净机房|699ms]
+  type: vless
+  server: e8a4fat.de36.garnetvale.icu
+  port: 443
+  udp: true
+  uuid: bd935b80-fbcf-4c71-b3bb-f3a56081624b
+  tls: true
+  servername: e8a4fat.de36.garnetvale.icu
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: SOVbXd7wgZc7eJ26XVJHHs0SL60TsJLkBk3T_i5rJTA
+    short-id: 733489ff15cccdc3
+- name: 🇬🇧 英国-伦敦-01 [原生ISP|86ms]
   type: ss
-  server: 157.254.25.18
+  server: 176.126.194.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇭🇰 香港-02 [原生ISP|49ms]
+- name: 🇬🇧 英国-伦敦-02 [原生ISP|90ms]
   type: ss
-  server: 157.254.25.9
+  server: 176.126.192.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇭🇰 香港-03 [原生ISP|51ms]
+- name: 🇬🇧 英国-伦敦-03 [原生ISP|91ms]
   type: ss
-  server: 157.254.25.27
+  server: 176.126.192.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇭🇰 香港-04 [原生ISP|63ms]
+- name: 🇬🇧 英国-伦敦-04 [原生ISP|91ms]
+  type: ss
+  server: 176.126.194.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国-伦敦-05 [原生ISP|92ms]
+  type: ss
+  server: 176.126.194.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国-伦敦-06 [原生ISP|98ms]
+  type: ss
+  server: 176.126.194.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国-伦敦-07 [原生ISP|99ms]
   type: vmess
-  server: 157.254.25.24
+  server: 176.126.194.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇬🇧 英国-伦敦-08 [原生ISP|100ms]
+  type: vmess
+  server: 176.126.192.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -58,10 +132,10 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇭🇰 香港-05 [原生ISP|63ms]
+- name: 🇬🇧 英国-伦敦-09 [原生ISP|101ms]
   type: vmess
-  server: 157.254.25.17
-  port: 1270
+  server: 176.126.194.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -69,68 +143,33 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇭🇰 香港-06 [原生ISP|65ms]
+- name: 🇬🇧 英国-伦敦-10 [原生ISP|102ms]
+  type: vmess
+  server: 176.126.192.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇬🇧 英国-伦敦-11 [原生ISP|103ms]
   type: vless
-  server: 157.254.25.25
+  server: 176.126.194.16
   port: 52014
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇭🇰 香港-07 [原生ISP|661ms]
-  type: ss
-  server: 87.83.171.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇭🇰 香港-08 [原生ISP|672ms]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.44.9
-  type: ss
-- name: 🇭🇰 香港-09 [原生ISP|687ms]
-  type: ss
-  server: 151.247.44.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇭🇰 香港-10 [原生ISP|851ms]
-  type: vless
-  server: 209.9.201.184
-  port: 443
-  udp: true
-  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
-  tls: true
-  servername: fastcdn.hoyoverse.com
-  client-fingerprint: ios
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A
-    short-id: e9d638b375f67e5b
-- name: 🇭🇰 香港-11 [原生ISP|857ms]
-  type: vless
-  server: 16.106.48.199
-  port: 2053
-  udp: true
-  uuid: 8ab86707-6dc1-43bc-8a90-39000f8ee7c0
-  tls: true
-  servername: aws.amazon.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: IUwuvwwZB62A-Due0C3vUEWXNmZD1oizU4LjWBA_rkI
-    short-id: 855e3367
-- name: 🇭🇰 香港-12 [原生ISP|871ms]
+- name: 🇬🇧 英国-伦敦-12 [原生ISP|104ms]
   type: vmess
-  server: 151.247.44.17
+  server: 176.126.194.26
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -139,9 +178,33 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇭🇰 香港-13 [原生ISP|874ms]
+- name: 🇬🇧 英国-伦敦-13 [原生ISP|105ms]
+  type: vmess
+  server: 176.126.194.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇬🇧 英国-伦敦-14 [原生ISP|105ms]
   type: vless
-  server: 151.247.44.7
+  server: 176.126.194.43
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇬🇧 英国-伦敦-15 [原生ISP|106ms]
+  type: vless
+  server: 176.126.192.7
   port: 52014
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -152,20 +215,22 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇭🇰 香港-14 [原生ISP|877ms]
-  type: vmess
-  server: 151.247.44.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇬🇧 英国-伦敦-16 [原生ISP|106ms]
+  type: vless
+  server: 176.126.194.7
+  port: 52014
   udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇭🇰 香港-15 [原生ISP|887ms]
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇬🇧 英国-伦敦-17 [原生ISP|106ms]
   type: vmess
-  server: 87.83.171.8
+  server: 176.126.194.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -174,20 +239,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇭🇰 香港-16 [原生ISP|892ms]
+- name: 🇬🇧 英国-伦敦-18 [原生ISP|108ms]
   type: vmess
-  server: 151.247.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇭🇰 香港-17 [原生ISP|906ms]
-  type: vmess
-  server: 151.247.44.15
+  server: 176.126.194.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -196,66 +250,113 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇭🇰 香港-18 [纯净机房|662ms]
+- name: 🇬🇧 英国-伦敦-19 [原生ISP|108ms]
+  type: vless
+  server: 176.126.194.25
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇬🇧 英国-伦敦-20 [原生ISP|109ms]
+  type: vmess
+  server: 176.126.194.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇬🇧 英国-伦敦-21 [原生ISP|114ms]
+  type: vless
+  server: 176.126.192.16
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇬🇧 英国-伦敦-22 [原生ISP|114ms]
+  type: vmess
+  server: 176.126.194.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇬🇧 英国-伦敦-23 [原生ISP|162ms]
+  type: vless
+  server: 176.126.194.34
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇭🇰 香港-01 [原生ISP|141ms]
   type: ss
-  server: 138.199.62.226
+  server: 157.254.25.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇭🇰 香港-19 [纯净机房|844ms]
-  type: vmess
-  server: 156.226.169.36
-  port: 12753
-  uuid: e9b7976f-44c7-47c2-98cb-471481a022db
-  alterId: 0
-  cipher: auto
+- name: 🇭🇰 香港-02 [原生ISP|154ms]
+  type: ss
+  server: 157.254.25.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  network: ws
-  ws-opts:
-    path: /adfavvawd
-    headers:
-      Host: hk2.kkgezi.cloudns.be
-- name: 🇭🇰 香港-20 [纯净机房|898ms]
+- name: 🇭🇰 香港-03 [原生ISP|163ms]
+  type: ss
+  server: 157.254.25.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇭🇰 香港-04 [原生ISP|210ms]
   type: vless
-  server: 181.215.18.22
-  port: 443
+  server: 157.254.25.25
+  port: 52014
   udp: true
-  uuid: b0f584cf-d5a1-41db-92a5-aa5b22b24bed
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
-  servername: www.ubuntu.com
+  servername: cloudflare.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: nN-dapb9wZH7U5qxQ4PyJUnftMJO1KQK6pUqA_1feHE
-    short-id: fac2b6838ebd77f9
-- name: 🇭🇰 香港-21 [原生ISP|998ms]
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇭🇰 香港-05 [原生ISP|237ms]
   type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  server: 157.254.25.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: www.pubgmobile.com
-- name: 🇭🇰 香港-22 [纯净机房|866ms]
-  type: vless
-  server: 8.217.1.203
-  port: 8443
-  udp: true
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
   tls: true
-  servername: www.apple.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: 0bf55f64
-- name: 🇭🇰 香港-23 [原生ISP|1257ms]
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇭🇰 香港-06 [原生ISP|243ms]
   type: vless
   server: 157.254.25.7
   port: 52014
@@ -268,38 +369,110 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇭🇰 香港-24 [纯净机房|1264ms]
-  type: socks5
-  server: 47.242.19.215
-  port: 8899
-  username: admin
-  password: admin
-- name: 🇭🇰 香港-25 [纯净机房|1246ms]
-  type: socks5
-  server: 2.26.204.46
-  port: 31003
-  username: socks
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-- name: 🇭🇰 香港-26 [纯净机房|1250ms]
-  type: socks5
-  server: 8.217.208.190
-  port: 3060
-  username: '123'
-  password: '123'
-- name: 🇭🇰 香港-27 [纯净机房|4263ms]
-  type: vless
-  server: 156.226.168.221
-  port: 35193
+- name: 🇭🇰 香港-07 [原生ISP|538ms]
+  type: ss
+  server: 151.247.44.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
+- cipher: aes-256-gcm
+  name: 🇭🇰 香港-08 [原生ISP|555ms]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
+- name: 🇭🇰 香港-09 [原生ISP|566ms]
+  type: ss
+  server: 87.83.171.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇭🇰 香港-10 [原生ISP|705ms]
+  type: vless
+  server: 151.247.44.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
-  servername: www.apple.com
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇭🇰 香港-11 [原生ISP|707ms]
+  type: vmess
+  server: 87.83.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇭🇰 香港-12 [原生ISP|713ms]
+  type: vless
+  server: 16.106.48.199
+  port: 2053
+  udp: true
+  uuid: 8ab86707-6dc1-43bc-8a90-39000f8ee7c0
+  tls: true
+  servername: aws.amazon.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE
-    short-id: e8daed2d
-- name: 🇭🇰 香港-28 [原生ISP|5044ms]
+    public-key: IUwuvwwZB62A-Due0C3vUEWXNmZD1oizU4LjWBA_rkI
+    short-id: 855e3367
+- name: 🇭🇰 香港-13 [原生ISP|715ms]
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇭🇰 香港-14 [原生ISP|717ms]
+  type: vmess
+  server: 151.247.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇭🇰 香港-15 [原生ISP|720ms]
+  type: vless
+  server: 209.9.201.184
+  port: 443
+  udp: true
+  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
+  tls: true
+  servername: fastcdn.hoyoverse.com
+  client-fingerprint: ios
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A
+    short-id: e9d638b375f67e5b
+- name: 🇭🇰 香港-16 [原生ISP|723ms]
+  type: vmess
+  server: 151.247.44.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇭🇰 香港-17 [原生ISP|729ms]
   type: vless
   server: 151.247.44.16
   port: 52014
@@ -312,20 +485,142 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇭🇰 香港-其他-01 [原生ISP|856ms]
+- name: 🇭🇰 香港-18 [原生ISP|729ms]
+  type: vmess
+  server: 151.247.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇭🇰 香港-19 [原生ISP|748ms]
+  type: vmess
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: www.pubgmobile.com
+- name: 🇭🇰 香港-20 [纯净机房|723ms]
+  type: vmess
+  server: 47.83.171.176
+  port: 20292
+  uuid: 57f5c2bd-bb79-4fd8-eea1-a84d1ddf3a21
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇭🇰 香港-21 [纯净机房|724ms]
+  type: vmess
+  server: 156.226.169.36
+  port: 12753
+  uuid: e9b7976f-44c7-47c2-98cb-471481a022db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /adfavvawd
+    headers:
+      Host: hk2.kkgezi.cloudns.be
+- name: 🇭🇰 香港-22 [纯净机房|735ms]
   type: vless
-  server: 42.200.230.114
+  server: 103.38.83.82
   port: 443
   udp: true
-  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
+  uuid: d7ceaf26-59f6-44ac-b2c5-60abd815ae3e
   tls: true
-  servername: fastcdn.hoyoverse.com
-  client-fingerprint: ios
+  servername: www.microsoft.com
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: 9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA
-    short-id: f3d8f175622f37
-- name: 🇭🇰 香港-其他-02 [原生ISP|864ms]
+    public-key: Fu3ULyVGHHyfSLo0GbCRFzA-uLN2peJYY8TOak1271A
+    short-id: c6950dfa6f3bd156
+- name: 🇭🇰 香港-23 [纯净机房|723ms]
+  type: vless
+  server: 8.217.1.203
+  port: 8443
+  udp: true
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
+- name: 🇭🇰 香港-24 [纯净机房|900ms]
+  type: vmess
+  server: ven.spread-dev.com
+  port: 8566
+  uuid: 213c7cab-7214-4dbd-bb39-3fc149c6787a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: ven.spread-dev.com
+  network: ws
+  ws-opts:
+    path: /b27d73a/
+    headers:
+      Host: ven.spread-dev.com
+  skip-cert-verify: true
+- name: 🇭🇰 香港-25 [纯净机房|949ms]
+  type: vless
+  server: 181.215.18.22
+  port: 443
+  udp: true
+  uuid: b0f584cf-d5a1-41db-92a5-aa5b22b24bed
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: nN-dapb9wZH7U5qxQ4PyJUnftMJO1KQK6pUqA_1feHE
+    short-id: fac2b6838ebd77f9
+- name: 🇭🇰 香港-26 [纯净机房|1483ms]
+  type: ss
+  server: 138.199.62.226
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇭🇰 香港-27 [纯净机房|1651ms]
+  type: vless
+  server: 156.226.168.118
+  port: 56045
+  udp: true
+  uuid: d482e657-ef11-45d1-8fc9-1533a26ae35a
+  tls: true
+  servername: 156.226.168.118
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: 🇭🇰 香港-28 [纯净机房|6228ms]
+  type: vless
+  server: 156.226.168.221
+  port: 35193
+  udp: true
+  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE
+    short-id: e8daed2d
+- name: 🇭🇰 香港-其他-01 [原生ISP|746ms]
   type: vmess
   server: 103.225.22.54
   port: 56780
@@ -338,7 +633,15 @@ proxies:
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
     headers:
       Host: www.bing.com
-- name: 🇭🇰 香港-其他-03 [原生ISP|865ms]
+- name: 🇭🇰 香港-其他-02 [原生ISP|765ms]
+  type: vless
+  server: 202.85.53.7
+  port: 48826
+  udp: true
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  tls: false
+  network: ws
+- name: 🇭🇰 香港-其他-03 [原生ISP|770ms]
   server: 39.109.101.59
   port: 8443
   type: vless
@@ -352,15 +655,32 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: 🇭🇰 香港-其他-04 [原生ISP|915ms]
+- name: 🇭🇰 香港-其他-04 [原生ISP|771ms]
   type: vless
-  server: 202.85.53.7
-  port: 48826
+  server: 39.109.101.59
+  port: 443
   udp: true
-  uuid: c190fa36-269d-4de8-9a34-79125242f061
-  tls: false
-  network: ws
-- name: 🇭🇰 香港-其他-05 [原生ISP|1197ms]
+  uuid: 938463b7-7a71-4d2a-872b-9db71009f440
+  tls: true
+  servername: www.microsoft.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: gHy2BRFzbZlrW8568goKqlCQ-YpsG64iJuGMP_wtVTg
+    short-id: b23efa60
+- name: 🇭🇰 香港-其他-05 [纯净机房|714ms]
+  type: vless
+  server: 103.143.81.88
+  port: 8443
+  uuid: c1ab3442-af28-41f9-833c-d1ff68b0fc43
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 0ndMUNRbnevBKJkFTXZJKKaUmtOhYLIRFu453oMOaWE
+    short-id: 6ba85179e30d4fc2
+- name: 🇭🇰 香港-其他-06 [原生ISP|926ms]
   port: 443
   server: fan.240104.xyz
   skip-cert-verify: true
@@ -368,61 +688,47 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇯🇵 日本-东京-01 [原生ISP|499ms]
+- name: 🇭🇰 香港-其他-07 [纯净机房|1193ms]
+  type: vless
+  server: 85.155.149.171
+  port: 443
+  udp: true
+  uuid: 9285b55d-ad50-4908-a1ad-9be28427c462
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: TA40HnnTC91oXccGREVMJzWD_eOUbD2ZNeCowk6oOh0
+    short-id: 131762b75bb6de0e
+- name: 🇭🇰 香港-其他-08 [原生ISP|1347ms]
+  type: vless
+  server: 42.200.230.114
+  port: 443
+  udp: true
+  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
+  tls: true
+  servername: fastcdn.hoyoverse.com
+  client-fingerprint: ios
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA
+    short-id: f3d8f175622f37
+- name: 🇯🇵 日本-东京-01 [原生ISP|400ms]
   type: ss
   server: 163.8.44.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇯🇵 日本-东京-02 [原生ISP|508ms]
+- name: 🇯🇵 日本-东京-02 [原生ISP|404ms]
   type: ss
   server: 163.8.44.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇯🇵 日本-东京-03 [原生ISP|502ms]
-  type: ss
-  server: 82.47.148.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇯🇵 日本-东京-04 [纯净机房|479ms]
-  type: ss
-  server: 149.88.103.207
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-05 [纯净机房|486ms]
-  password: '123456'
-  port: 5555
-  server: 8.209.245.25
-  type: ss
-- name: 🇯🇵 日本-东京-06 [原生ISP|516ms]
-  type: ss
-  server: 82.47.148.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇯🇵 日本-东京-07 [纯净机房|493ms]
-  type: ss
-  server: 8.216.8.135
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-08 [纯净机房|498ms]
-  password: '123456'
-  port: 5555
-  server: 8.216.6.19
-  type: ss
-- name: 🇯🇵 日本-东京-09 [原生ISP|650ms]
+- name: 🇯🇵 日本-东京-03 [原生ISP|519ms]
   type: vless
   server: 23.175.24.78
   port: 443
@@ -435,19 +741,26 @@ proxies:
   reality-opts:
     public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
     short-id: 24a3286fe092a0c5
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-10 [纯净机房|500ms]
-  password: '123456'
-  port: 5555
-  server: 8.209.221.90
+- name: 🇯🇵 日本-东京-04 [原生ISP|399ms]
   type: ss
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-11 [纯净机房|504ms]
-  password: '123456'
-  port: 5555
-  server: 8.216.15.30
-  type: ss
-- name: 🇯🇵 日本-东京-12 [原生ISP|670ms]
+  server: 82.47.148.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 日本-东京-05 [原生ISP|522ms]
+  type: vless
+  server: 64.204.49.141
+  port: 443
+  uuid: 4288b4b0-8358-4f50-85e8-9b36c86c193d
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 2wucKlY1OgzcVNkXKPxVtvClLmdBVvWji0nLLeICFmw
+    short-id: 9ebfde4d8022766b
+- name: 🇯🇵 日本-东京-06 [原生ISP|523ms]
   type: vless
   server: 96.62.214.20
   port: 443
@@ -460,18 +773,7 @@ proxies:
   reality-opts:
     public-key: D2W-BzoDiBX29dF2xRIVPxke9RfMG2JH5RA1Q99MpiA
     short-id: 4c9c63a5f4c30175
-- name: 🇯🇵 日本-东京-13 [原生ISP|680ms]
-  type: vmess
-  server: 163.8.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇯🇵 日本-东京-14 [原生ISP|681ms]
+- name: 🇯🇵 日本-东京-07 [原生ISP|524ms]
   type: vmess
   server: 163.8.44.8
   port: 1270
@@ -482,154 +784,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇯🇵 日本-东京-15 [纯净机房|482ms]
+- name: 🇯🇵 日本-东京-08 [原生ISP|407ms]
   type: ss
-  server: 8.216.9.190
-  port: 5555
+  server: 82.47.148.27
+  port: 19999
   cipher: aes-256-gcm
-  password: '123456'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇯🇵 日本-东京-16 [纯净机房|483ms]
-  type: ss
-  server: 8.211.131.30
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-17 [纯净机房|484ms]
-  password: '123456'
-  port: 5555
-  server: 8.216.6.223
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-18 [纯净机房|486ms]
-  password: '123456'
-  port: 5555
-  server: 8.216.14.14
-  type: ss
-- name: 🇯🇵 日本-东京-19 [纯净机房|486ms]
-  type: ss
-  server: 8.216.8.185
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本-东京-20 [纯净机房|487ms]
-  type: ss
-  server: 47.91.18.202
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-21 [纯净机房|491ms]
-  password: '123456'
-  port: 5555
-  server: 8.209.249.190
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-22 [纯净机房|493ms]
-  password: '123456'
-  port: 5555
-  server: 8.211.130.59
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-23 [纯净机房|493ms]
-  password: '123456'
-  port: 5555
-  server: 8.216.9.151
-  type: ss
-- name: 🇯🇵 日本-东京-24 [纯净机房|494ms]
-  type: ss
-  server: 8.216.0.168
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本-东京-25 [纯净机房|496ms]
-  type: ss
-  server: 8.216.15.46
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-26 [纯净机房|497ms]
-  password: '123456'
-  port: 5555
-  server: 8.216.9.42
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-27 [纯净机房|498ms]
-  password: '123456'
-  port: 5555
-  server: 8.216.17.52
-  type: ss
-- name: 🇯🇵 日本-东京-28 [纯净机房|498ms]
-  type: ss
-  server: 8.216.17.189
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本-东京-29 [纯净机房|498ms]
-  type: ss
-  server: 8.216.4.146
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本-东京-30 [纯净机房|499ms]
-  type: ss
-  server: 47.91.16.50
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-31 [纯净机房|500ms]
-  password: '123456'
-  port: 6666
-  server: 8.216.7.10
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-32 [纯净机房|501ms]
-  password: '123456'
-  port: 5555
-  server: 8.216.9.217
-  type: ss
-- name: 🇯🇵 日本-东京-33 [纯净机房|504ms]
-  type: ss
-  server: 8.216.19.169
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本-东京-34 [原生ISP|654ms]
-  type: vless
-  server: 82.47.148.34
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇯🇵 日本-东京-35 [纯净机房|505ms]
-  type: ss
-  server: 8.216.16.98
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本-东京-36 [原生ISP|662ms]
+- name: 🇯🇵 日本-东京-09 [原生ISP|529ms]
   type: vmess
-  server: 82.47.148.6
-  port: 11371
+  server: 163.8.44.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -637,28 +802,95 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇯🇵 日本-东京-37 [纯净机房|633ms]
-  type: vless
-  server: 140.245.91.236
-  port: 52923
+- name: 🇯🇵 日本-东京-10 [原生ISP|416ms]
+  type: ss
+  server: 82.47.148.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
-  tls: false
-  network: ws
-- name: 🇯🇵 日本-东京-38 [原生ISP|664ms]
-  type: vless
-  server: 82.47.148.16
-  port: 52014
+- name: 🇯🇵 日本-东京-11 [纯净机房|391ms]
+  type: ss
+  server: 149.88.103.207
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇯🇵 日本-东京-39 [原生ISP|665ms]
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-东京-12 [纯净机房|399ms]
+  password: '123456'
+  port: 5555
+  server: 47.74.18.249
+  type: ss
+- name: 🇯🇵 日本-东京-13 [纯净机房|400ms]
+  type: ss
+  server: 8.216.3.83
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-东京-14 [纯净机房|404ms]
+  password: '123456'
+  port: 5555
+  server: 8.209.245.25
+  type: ss
+- name: 🇯🇵 日本-东京-15 [纯净机房|408ms]
+  type: ss
+  server: 47.245.42.226
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-16 [纯净机房|408ms]
+  type: ss
+  server: 47.74.27.11
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-17 [纯净机房|409ms]
+  type: ss
+  server: 47.245.32.129
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-18 [纯净机房|410ms]
+  type: ss
+  server: 8.216.8.135
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-19 [纯净机房|410ms]
+  type: ss
+  server: 8.211.174.191
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-20 [纯净机房|411ms]
+  type: ss
+  server: 8.216.18.139
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-东京-21 [纯净机房|412ms]
+  password: '123456'
+  port: 5555
+  server: 8.216.15.30
+  type: ss
+- name: 🇯🇵 日本-东京-22 [纯净机房|413ms]
+  type: ss
+  server: 8.216.17.86
+  port: 6666
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-23 [原生ISP|497ms]
   type: vless
   server: 82.47.148.25
   port: 52014
@@ -671,9 +903,9 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇯🇵 日本-东京-40 [原生ISP|666ms]
+- name: 🇯🇵 日本-东京-24 [原生ISP|512ms]
   type: vmess
-  server: 82.47.148.24
+  server: 82.47.148.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -682,44 +914,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇯🇵 日本-东京-41 [原生ISP|667ms]
-  type: vmess
-  server: 82.47.148.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇯🇵 日本-东京-42 [纯净机房|639ms]
-  type: vless
-  server: 129.203.128.199
-  port: 443
-  udp: true
-  uuid: acafe29e-348d-479a-a9d5-9d711ea48f9a
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: ubIoRuyMBOwajmaR58Qid6n3OsSb_kgKhtucGHDfESM
-    short-id: 36e01cd1ef834218
-- name: 🇯🇵 日本-东京-43 [纯净机房|646ms]
-  type: vless
-  server: 43.167.222.161
-  port: 8443
-  udp: true
-  uuid: cc3e05f7-7971-4e82-bf03-f02feee5bb56
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: mXhU1DPXD32ff2fenSVr87c-SvWcbXgdaPNVoNMT8AY
-    short-id: 0123456789abcdef
-- name: 🇯🇵 日本-东京-44 [原生ISP|681ms]
+- name: 🇯🇵 日本-东京-25 [原生ISP|515ms]
   type: vmess
   server: 82.47.148.26
   port: 1270
@@ -730,17 +925,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇯🇵 日本-东京-45 [纯净机房|652ms]
-  type: vless
-  server: 132.145.119.56
-  port: 21467
-  udp: true
-  uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
-  tls: false
-  network: ws
-- name: 🇯🇵 日本-东京-46 [原生ISP|682ms]
+- name: 🇯🇵 日本-东京-26 [原生ISP|516ms]
   type: vmess
-  server: 82.47.148.15
+  server: 82.47.148.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇯🇵 日本-东京-27 [原生ISP|517ms]
+  type: vmess
+  server: 82.47.148.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -749,14 +947,31 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇯🇵 日本-东京-47 [原生ISP|682ms]
-  type: ss
-  server: 82.47.148.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本-东京-28 [原生ISP|519ms]
+  type: vless
+  server: 82.47.148.34
+  port: 52014
   udp: true
-- name: 🇯🇵 日本-东京-48 [原生ISP|684ms]
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇯🇵 日本-东京-29 [原生ISP|523ms]
+  type: vmess
+  server: 82.47.148.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇯🇵 日本-东京-30 [原生ISP|525ms]
   type: vless
   server: 82.47.148.7
   port: 52014
@@ -769,9 +984,20 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇯🇵 日本-东京-49 [原生ISP|690ms]
+- name: 🇯🇵 日本-东京-31 [原生ISP|526ms]
   type: vmess
-  server: 82.47.148.17
+  server: 82.47.148.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇯🇵 日本-东京-32 [原生ISP|529ms]
+  type: vmess
+  server: 82.47.148.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -780,20 +1006,145 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇯🇵 日本-东京-50 [纯净机房|665ms]
+- name: 🇯🇵 日本-东京-33 [原生ISP|533ms]
+  type: vmess
+  server: 82.47.148.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇯🇵 日本-东京-34 [原生ISP|535ms]
   type: vless
-  server: 35.213.73.162
+  server: 82.47.148.16
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇯🇵 日本-东京-35 [纯净机房|508ms]
+  type: vless
+  server: 43.167.222.161
   port: 8443
   udp: true
-  uuid: 42fef488-b331-4982-9ac3-5fd7c99488e4
+  uuid: cc3e05f7-7971-4e82-bf03-f02feee5bb56
   tls: true
-  servername: www.microsoft.com
+  servername: www.cloudflare.com
   client-fingerprint: firefox
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: 6UNSN4hLXOl_meGB4VbOLvV8MdrJex-UqTrfQ2iT2xY
-    short-id: a93c74ba2bd41e5f
-- name: 🇯🇵 日本-东京-51 [纯净机房|665ms]
+    public-key: mXhU1DPXD32ff2fenSVr87c-SvWcbXgdaPNVoNMT8AY
+    short-id: 0123456789abcdef
+- name: 🇯🇵 日本-东京-36 [纯净机房|514ms]
+  type: vless
+  server: 140.245.91.236
+  port: 52923
+  udp: true
+  uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
+  tls: false
+  network: ws
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-东京-37 [纯净机房|396ms]
+  password: '123456'
+  port: 5555
+  server: 8.216.14.14
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-东京-38 [纯净机房|398ms]
+  password: '123456'
+  port: 5555
+  server: 8.216.6.223
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-东京-39 [纯净机房|398ms]
+  password: '123456'
+  port: 5555
+  server: 47.74.17.125
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-东京-40 [纯净机房|398ms]
+  password: '123456'
+  port: 5555
+  server: 8.211.174.60
+  type: ss
+- name: 🇯🇵 日本-东京-41 [纯净机房|398ms]
+  type: ss
+  server: 8.216.1.127
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-42 [纯净机房|399ms]
+  type: ss
+  server: 8.216.8.176
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-43 [纯净机房|400ms]
+  type: ss
+  server: 8.216.8.185
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-44 [纯净机房|401ms]
+  type: ss
+  server: 8.216.0.168
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-东京-45 [纯净机房|402ms]
+  password: '123456'
+  port: 5555
+  server: 8.216.9.42
+  type: ss
+- name: 🇯🇵 日本-东京-46 [纯净机房|402ms]
+  type: ss
+  server: 8.216.16.98
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-47 [纯净机房|402ms]
+  type: ss
+  server: 8.216.4.158
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-48 [纯净机房|405ms]
+  type: ss
+  server: 47.91.18.202
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-49 [纯净机房|406ms]
+  type: ss
+  server: 8.216.17.19
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-50 [纯净机房|406ms]
+  type: ss
+  server: 8.211.128.146
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-51 [纯净机房|527ms]
   type: vless
   server: 35.213.73.162
   port: 443
@@ -806,32 +1157,157 @@ proxies:
   reality-opts:
     public-key: 6UNSN4hLXOl_meGB4VbOLvV8MdrJex-UqTrfQ2iT2xY
     short-id: a93c74ba2bd41e5f
+- name: 🇯🇵 日本-东京-52 [纯净机房|407ms]
+  type: ss
+  server: 8.216.9.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-52 [纯净机房|696ms]
+  name: 🇯🇵 日本-东京-53 [纯净机房|407ms]
+  password: '123456'
+  port: 5555
+  server: 8.216.9.217
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-东京-54 [纯净机房|408ms]
+  password: '123456'
+  port: 5555
+  server: 8.216.18.170
+  type: ss
+- name: 🇯🇵 日本-东京-55 [纯净机房|529ms]
+  type: vless
+  server: 129.203.128.199
+  port: 443
+  udp: true
+  uuid: acafe29e-348d-479a-a9d5-9d711ea48f9a
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: ubIoRuyMBOwajmaR58Qid6n3OsSb_kgKhtucGHDfESM
+    short-id: 36e01cd1ef834218
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-东京-56 [纯净机房|409ms]
+  password: '123456'
+  port: 5555
+  server: 8.216.18.189
+  type: ss
+- name: 🇯🇵 日本-东京-57 [纯净机房|409ms]
+  type: ss
+  server: 8.209.198.176
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-58 [纯净机房|409ms]
+  type: ss
+  server: 8.211.131.30
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-59 [纯净机房|410ms]
+  type: ss
+  server: 8.216.9.142
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-60 [纯净机房|410ms]
+  type: ss
+  server: 47.91.16.50
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-东京-61 [纯净机房|410ms]
+  password: '123456'
+  port: 5555
+  server: 8.216.9.154
+  type: ss
+- name: 🇯🇵 日本-东京-62 [纯净机房|411ms]
+  type: ss
+  server: 8.209.249.205
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-东京-63 [纯净机房|411ms]
+  password: '123456'
+  port: 5555
+  server: 8.211.130.59
+  type: ss
+- name: 🇯🇵 日本-东京-64 [纯净机房|411ms]
+  type: ss
+  server: 47.91.31.150
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-东京-65 [纯净机房|413ms]
+  password: '123456'
+  port: 6666
+  server: 8.216.7.10
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-东京-66 [纯净机房|413ms]
+  password: '123456'
+  port: 5555
+  server: 8.216.9.151
+  type: ss
+- name: 🇯🇵 日本-东京-67 [纯净机房|413ms]
+  type: ss
+  server: 8.216.5.89
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-68 [纯净机房|416ms]
+  type: ss
+  server: 8.216.15.46
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-69 [纯净机房|419ms]
+  type: ss
+  server: 8.216.10.204
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-70 [纯净机房|428ms]
+  type: ss
+  server: 47.74.40.77
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-东京-71 [纯净机房|615ms]
   password: '123456'
   port: 5555
   server: 8.216.14.94
   type: ss
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-53 [纯净机房|703ms]
-  password: '123456'
-  port: 5555
-  server: 8.216.16.102
-  type: ss
-- name: 🇯🇵 日本-东京-54 [原生ISP|762ms]
+- name: 🇯🇵 日本-东京-72 [纯净机房|518ms]
   type: vless
-  server: 38.174.216.225
+  server: 74.82.201.79
   port: 443
   udp: true
-  uuid: 93c16a77-d75a-4987-bacc-24970f5c77d2
+  uuid: c6f04954-8187-4f9a-a6d8-ed981fcc338b
   tls: true
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
+  servername: www.samsung.com
+  client-fingerprint: firefox
   reality-opts:
-    public-key: IRJYkieZA_FjjWfDCiDltkn7owydZAc4pDzAl47ZXBs
-    short-id: e55ea1f5
-- name: 🇯🇵 日本-东京-55 [纯净机房|656ms]
+    public-key: 6DZ_e4S_Lf9jkxja-p655ol9kndIB4vdkz9y2EGVsjg
+    short-id: 0123456789abcdef
+- name: 🇯🇵 日本-东京-73 [纯净机房|524ms]
   type: vless
   server: 158.101.151.157
   port: 443
@@ -845,67 +1321,73 @@ proxies:
     public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
     short-id: 684c7531e599dec0
 - cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-56 [纯净机房|679ms]
-  password: '123456'
-  port: 5555
-  server: 8.216.9.154
-  type: ss
-- name: 🇯🇵 日本-东京-57 [原生ISP|830ms]
-  type: vmess
-  server: 82.47.148.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇯🇵 日本-东京-58 [纯净机房|692ms]
-  type: ss
-  server: 8.216.9.142
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本-东京-59 [纯净机房|693ms]
-  type: ss
-  server: 47.91.15.175
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-60 [纯净机房|694ms]
+  name: 🇯🇵 日本-东京-74 [纯净机房|562ms]
   password: '123456'
   port: 5555
   server: 8.216.18.167
   type: ss
-- name: 🇯🇵 日本-东京-61 [原生ISP|850ms]
-  type: vmess
-  server: 82.47.148.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇯🇵 日本-东京-75 [纯净机房|695ms]
+  type: vless
+  server: 132.145.119.56
+  port: 21467
   udp: true
+  uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
+  tls: false
+  network: ws
+- name: 🇯🇵 日本-东京-76 [纯净机房|576ms]
+  type: ss
+  server: 8.216.15.55
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-77 [原生ISP|728ms]
+  type: vless
+  server: 38.174.216.225
+  port: 443
+  udp: true
+  uuid: 93c16a77-d75a-4987-bacc-24970f5c77d2
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: IRJYkieZA_FjjWfDCiDltkn7owydZAc4pDzAl47ZXBs
+    short-id: e55ea1f5
+- name: 🇯🇵 日本-东京-78 [纯净机房|705ms]
+  type: vless
+  server: 35.213.73.162
+  port: 8443
+  udp: true
+  uuid: 42fef488-b331-4982-9ac3-5fd7c99488e4
+  tls: true
+  servername: www.microsoft.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 6UNSN4hLXOl_meGB4VbOLvV8MdrJex-UqTrfQ2iT2xY
+    short-id: a93c74ba2bd41e5f
+- name: 🇯🇵 日本-东京-79 [纯净机房|587ms]
+  type: ss
+  server: 47.245.40.193
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-80 [纯净机房|612ms]
+  type: ss
+  server: 8.209.253.213
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-62 [纯净机房|701ms]
+  name: 🇯🇵 日本-东京-81 [纯净机房|615ms]
   password: '123456'
   port: 5555
-  server: 47.74.17.125
+  server: 8.216.17.52
   type: ss
-- name: 🇯🇵 日本-东京-63 [原生ISP|884ms]
-  port: 443
-  server: fan.587475.xyz
-  sni: fan.587475.xyz
-  tls: true
-  type: http
-  skip-cert-verify: true
-- name: 🇯🇵 日本-东京-64 [纯净机房|773ms]
+- name: 🇯🇵 日本-东京-82 [纯净机房|632ms]
   type: vless
   server: 31.76.91.98
   port: 443
@@ -918,20 +1400,25 @@ proxies:
   reality-opts:
     public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
     short-id: bd6f67b6b2152b45
-- name: 🇯🇵 日本-东京-65 [纯净机房|922ms]
-  type: vless
-  server: 177.3.88.104
-  port: 46977
-  udp: true
-  uuid: 5ace207a-c6e5-4d76-9341-c0726e628fe1
+- name: 🇯🇵 日本-东京-83 [原生ISP|787ms]
+  password: ''
+  port: 443
+  server: fan.571589.xyz
+  skip-cert-verify: true
+  sni: fan.571589.xyz
   tls: true
-  servername: www.amazon.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
-    short-id: ''
-- name: 🇯🇵 日本-东京-66 [纯净机房|829ms]
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: 🇯🇵 日本-东京-84 [原生ISP|799ms]
+  port: 443
+  server: fan.587475.xyz
+  sni: fan.587475.xyz
+  tls: true
+  type: http
+  skip-cert-verify: true
+- name: 🇯🇵 日本-东京-85 [纯净机房|651ms]
   type: vless
   server: fuji.etherhub.cc
   port: 443
@@ -944,38 +1431,33 @@ proxies:
   reality-opts:
     public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
     short-id: bd6f67b6b2152b45
-- name: 🇯🇵 日本-东京-67 [纯净机房|918ms]
-  type: ss
-  server: 8.216.5.89
-  port: 5555
-  cipher: aes-256-gcm
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-东京-86 [纯净机房|831ms]
   password: '123456'
-  udp: true
-- name: 🇯🇵 日本-东京-68 [原生ISP|1068ms]
-  password: ''
-  port: 443
-  server: fan.571589.xyz
-  skip-cert-verify: true
-  sni: fan.571589.xyz
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: 🇯🇵 日本-东京-69 [纯净机房|1106ms]
+  port: 5555
+  server: 8.216.16.102
   type: ss
-  server: 8.216.3.83
+- name: 🇯🇵 日本-东京-87 [纯净机房|853ms]
+  type: ss
+  server: 8.216.19.169
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-70 [纯净机房|1133ms]
+  name: 🇯🇵 日本-东京-88 [纯净机房|857ms]
   password: '123456'
   port: 5555
-  server: 47.74.18.249
+  server: 8.209.249.190
   type: ss
-- name: 🇯🇵 日本-东京-71 [廉价机房|599ms]
+- name: 🇯🇵 日本-东京-89 [廉价机房|414ms]
+  type: ss
+  server: 104.105.137.70
+  port: 1081
+  cipher: chacha20-ietf-poly1305
+  password: zfIzZ8ra2qDXGu9LthR1uA
+  udp: true
+- name: 🇯🇵 日本-东京-90 [廉价机房|470ms]
   type: ss
   server: jp.sth-outline.giize.com
   port: 1081
@@ -983,18 +1465,70 @@ proxies:
   password: zfIzZ8ra2qDXGu9LthR1uA
   udp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-72 [纯净机房|1098ms]
+  name: 🇯🇵 日本-东京-91 [纯净机房|1444ms]
   password: '123456'
   port: 5555
-  server: 8.216.18.170
+  server: 8.216.6.19
   type: ss
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-东京-73 [纯净机房|3435ms]
-  password: '123456'
+- name: 🇯🇵 日本-东京-92 [纯净机房|1412ms]
+  type: ss
+  server: 8.216.4.146
   port: 5555
-  server: 8.211.174.60
-  type: ss
-- name: 🇯🇵 日本-大阪-01 [纯净机房|709ms]
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本-东京-93 [纯净机房|1892ms]
+  type: vless
+  server: 177.3.88.104
+  port: 46977
+  udp: true
+  uuid: 5ace207a-c6e5-4d76-9341-c0726e628fe1
+  tls: true
+  servername: www.amazon.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
+    short-id: ''
+- name: 🇯🇵 日本-东京-94 [纯净机房|3573ms]
+  type: vless
+  server: 45.192.207.238
+  port: 443
+  udp: true
+  uuid: c959f936-9291-408d-b3ae-7760044ab902
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 5HxrodlLRYamo1kScufXj30uXe-MH_mxRYblWxxp2AA
+    short-id: dbd6ddd1a25499d4
+- name: 🇯🇵 日本-大阪-01 [纯净机房|529ms]
+  type: vmess
+  server: 129.225.236.29
+  port: 26965
+  uuid: 8a2fb1ed-0a9f-4de4-b16e-41c6014db025
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /8a2fb1ed-0a9f-4de4-b16e-41c6014db025-vm
+    headers:
+      Host: www.bing.com
+- name: 🇯🇵 日本-大阪-02 [纯净机房|537ms]
+  type: vless
+  server: node2.565651.xyz
+  port: 22
+  udp: true
+  uuid: 5fdf9447-06e8-46a9-9cd2-67e949f32f17
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
+    short-id: 814461672b42cf54
+- name: 🇯🇵 日本-大阪-03 [纯净机房|542ms]
   type: vless
   server: 129.225.216.246
   port: 2053
@@ -1007,20 +1541,7 @@ proxies:
   reality-opts:
     public-key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
     short-id: 4cec9735d61bb53e
-- name: 🇯🇵 日本-大阪-02 [纯净机房|720ms]
-  type: vless
-  server: node1.565651.xyz
-  port: 2053
-  udp: true
-  uuid: bbeb1d86-f4a6-46c3-adcb-e67290d95ad7
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
-    short-id: 4cec9735d61bb53e
-- name: 🇯🇵 日本-大阪-03 [纯净机房|736ms]
+- name: 🇯🇵 日本-大阪-04 [纯净机房|562ms]
   type: vless
   server: node2.565651.xyz
   port: 443
@@ -1033,7 +1554,20 @@ proxies:
   reality-opts:
     public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
     short-id: e295fe30ac8e9c41
-- name: 🇯🇵 日本-大阪-04 [纯净机房|657ms]
+- name: 🇯🇵 日本-大阪-05 [纯净机房|563ms]
+  type: vless
+  server: node1.565651.xyz
+  port: 2053
+  udp: true
+  uuid: bbeb1d86-f4a6-46c3-adcb-e67290d95ad7
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
+    short-id: 4cec9735d61bb53e
+- name: 🇯🇵 日本-大阪-06 [纯净机房|531ms]
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -1045,22 +1579,8 @@ proxies:
   ws-opts:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
-      Host: 161.33.20.255
-- name: 🇰🇷 韩国-首尔-01 [纯净机房|545ms]
-  type: ss
-  server: 158.247.197.93
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇷 韩国-首尔-02 [纯净机房|556ms]
-  type: ss
-  server: 158.247.233.85
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇷 韩国-首尔-03 [原生ISP|780ms]
+      Host: ''
+- name: 🇰🇷 韩国-首尔-01 [原生ISP|641ms]
   type: vless
   server: 89.19.49.175
   port: 443
@@ -1073,60 +1593,14 @@ proxies:
   reality-opts:
     public-key: LXK0Tpr1hvjmn46-5LmXg3S_vcpmAZPmoi19jQK_7DE
     short-id: f0b83ca39040cf62
-- name: 🇰🇷 韩国-首尔-04 [纯净机房|557ms]
+- name: 🇰🇷 韩国-首尔-02 [纯净机房|467ms]
   type: ss
   server: 158.247.239.153
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇰🇷 韩国-首尔-05 [纯净机房|722ms]
-  type: vmess
-  server: 158.247.233.85
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇰🇷 韩国-首尔-06 [纯净机房|722ms]
-  type: vmess
-  server: 158.247.233.85
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇰🇷 韩国-首尔-07 [纯净机房|727ms]
-  type: vmess
-  server: 158.247.225.206
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇰🇷 韩国-首尔-08 [纯净机房|728ms]
-  type: vless
-  server: 158.247.233.85
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇰🇷 韩国-首尔-09 [纯净机房|730ms]
+- name: 🇰🇷 韩国-首尔-03 [纯净机房|593ms]
   type: vless
   server: 158.247.197.93
   port: 52014
@@ -1139,108 +1613,9 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇰🇷 韩国-首尔-10 [纯净机房|719ms]
+- name: 🇰🇷 韩国-首尔-04 [纯净机房|593ms]
   type: vmess
-  server: 158.247.239.153
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇰🇷 韩国-首尔-11 [纯净机房|724ms]
-  type: vmess
-  server: 140.238.2.81
-  port: 39892
-  uuid: 2f05e358-0758-45ef-98c0-23e975ad2c46
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
-    headers:
-      Host: 140.238.2.81
-- name: 🇰🇷 韩国-首尔-12 [纯净机房|726ms]
-  type: vless
-  server: 64.176.226.66
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇰🇷 韩国-首尔-13 [纯净机房|726ms]
-  type: vless
-  server: 158.247.239.153
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇰🇷 韩国-首尔-14 [纯净机房|729ms]
-  type: vmess
-  server: 158.247.218.240
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇰🇷 韩国-首尔-15 [纯净机房|731ms]
-  type: vmess
-  server: 64.176.226.66
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇰🇷 韩国-首尔-16 [纯净机房|735ms]
-  type: vless
-  server: 158.247.218.240
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇰🇷 韩国-首尔-17 [廉价机房|546ms]
-  type: ss
-  server: 141.164.37.134
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇷 韩国-首尔-18 [廉价机房|547ms]
-  type: ss
-  server: 141.164.54.56
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇷 韩国-首尔-19 [廉价机房|725ms]
-  type: vmess
-  server: 141.164.54.56
+  server: 158.247.233.85
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1249,22 +1624,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇰🇷 韩国-首尔-20 [廉价机房|727ms]
-  type: vless
-  server: 141.164.37.134
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇰🇷 韩国-首尔-21 [廉价机房|730ms]
+- name: 🇰🇷 韩国-首尔-05 [纯净机房|597ms]
   type: vmess
-  server: 141.164.54.56
+  server: 158.247.233.85
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1273,9 +1635,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇰🇷 韩国-首尔-22 [廉价机房|730ms]
+- name: 🇰🇷 韩国-首尔-06 [纯净机房|601ms]
   type: vmess
-  server: 141.164.37.134
+  server: 158.247.225.206
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1284,33 +1646,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇰🇷 韩国-首尔-23 [廉价机房|731ms]
+- name: 🇰🇷 韩国-首尔-07 [纯净机房|602ms]
   type: vless
-  server: 141.164.54.56
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇰🇷 韩国-首尔-24 [廉价机房|722ms]
-  type: vmess
-  server: 141.164.34.105
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇰🇷 韩国-首尔-25 [廉价机房|729ms]
-  type: vless
-  server: 141.164.34.105
+  server: 158.247.233.85
   port: 52014
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -1321,20 +1659,79 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇰🇷 韩国-首尔-26 [廉价机房|1268ms]
+- name: 🇰🇷 韩国-首尔-08 [纯净机房|589ms]
   type: vless
-  server: 141.164.34.105
-  port: 8443
+  server: 158.247.218.240
+  port: 52014
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
-  servername: adfstat.yandex.ru
+  servername: cloudflare.com
   client-fingerprint: random
   flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇰🇷 韩国-首尔-27 [纯净机房|2478ms]
+- name: 🇰🇷 韩国-首尔-09 [纯净机房|607ms]
+  type: vmess
+  server: 158.247.239.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇰🇷 韩国-首尔-10 [纯净机房|610ms]
+  type: vmess
+  server: 64.176.226.66
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇰🇷 韩国-首尔-11 [纯净机房|615ms]
+  type: vless
+  server: 158.247.239.153
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇰🇷 韩国-首尔-12 [纯净机房|663ms]
+  type: vless
+  server: 64.176.226.66
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇰🇷 韩国-首尔-13 [纯净机房|667ms]
+  type: vmess
+  server: 158.247.218.240
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇰🇷 韩国-首尔-14 [纯净机房|817ms]
   type: vless
   server: 108.165.140.148
   port: 8443
@@ -1347,61 +1744,233 @@ proxies:
   reality-opts:
     public-key: KQMDDdGj3hem9JcqiXUvnaWMI27W3VHUyXwPhR3B_CM
     short-id: a0
-- name: 🇸🇬 新加坡-01 [原生ISP|677ms]
+- name: 🇰🇷 韩国-首尔-15 [纯净机房|777ms]
+  type: vmess
+  server: 140.238.2.81
+  port: 39892
+  uuid: 2f05e358-0758-45ef-98c0-23e975ad2c46
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
+    headers:
+      Host: 140.238.2.81
+- name: 🇰🇷 韩国-首尔-16 [廉价机房|453ms]
   type: ss
-  server: 178.83.114.108
+  server: 141.164.54.56
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇬 新加坡-02 [原生ISP|677ms]
+- name: 🇰🇷 韩国-首尔-17 [廉价机房|479ms]
   type: ss
-  server: 91.124.168.18
+  server: 141.164.37.134
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- cipher: aes-256-gcm
-  name: 🇸🇬 新加坡-03 [原生ISP|678ms]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 91.124.168.9
-  type: ss
-- name: 🇸🇬 新加坡-04 [原生ISP|684ms]
+- name: 🇰🇷 韩国-首尔-18 [廉价机房|590ms]
+  type: vmess
+  server: 141.164.54.56
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇰🇷 韩国-首尔-19 [廉价机房|592ms]
+  type: vmess
+  server: 141.164.37.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇰🇷 韩国-首尔-20 [廉价机房|605ms]
+  type: vless
+  server: 141.164.37.134
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇰🇷 韩国-首尔-21 [廉价机房|612ms]
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇰🇷 韩国-首尔-22 [廉价机房|624ms]
+  type: vless
+  server: 141.164.54.56
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇰🇷 韩国-首尔-23 [廉价机房|584ms]
+  type: vmess
+  server: 141.164.34.105
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇰🇷 韩国-首尔-24 [廉价机房|620ms]
+  type: vless
+  server: 141.164.34.105
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇰🇷 韩国-首尔-25 [纯净机房|1633ms]
+  type: vless
+  server: 72.155.88.50
+  port: 443
+  uuid: 679ac476-f488-4491-983e-c916c0972bbc
+  flow: xtls-rprx-vision
+  tls: true
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: s0MV-5CfLpqjx0-lGaYOuLZYoUDIX1RPsOfu2ieHuk4
+    short-id: b78b992ea8516674
+- name: 🇰🇷 韩国-首尔-26 [廉价机房|1159ms]
+  type: vless
+  server: 141.164.34.105
+  port: 8443
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: adfstat.yandex.ru
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇸🇬 新加坡-01 [原生ISP|584ms]
   type: ss
   server: 155.117.215.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇬 新加坡-05 [原生ISP|677ms]
+- cipher: aes-256-gcm
+  name: 🇸🇬 新加坡-02 [原生ISP|588ms]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.124.168.9
   type: ss
-  server: 178.83.114.90
+- name: 🇸🇬 新加坡-03 [原生ISP|589ms]
+  type: ss
+  server: 155.117.215.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇬 新加坡-06 [原生ISP|679ms]
+- name: 🇸🇬 新加坡-04 [原生ISP|589ms]
+  type: ss
+  server: 178.83.114.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡-05 [原生ISP|601ms]
+  type: ss
+  server: 91.124.168.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡-06 [原生ISP|595ms]
   type: ss
   server: 158.173.142.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇸🇬 新加坡-07 [原生ISP|596ms]
+  type: ss
+  server: 178.83.114.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - cipher: aes-256-gcm
-  name: 🇸🇬 新加坡-07 [原生ISP|680ms]
+  name: 🇸🇬 新加坡-08 [原生ISP|604ms]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.142.9
   type: ss
-- name: 🇸🇬 新加坡-08 [纯净机房|684ms]
+- name: 🇸🇬 新加坡-09 [纯净机房|596ms]
   type: ss
   server: 15.235.212.184
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇬 新加坡-09 [原生ISP|894ms]
+- name: 🇸🇬 新加坡-10 [原生ISP|630ms]
+  type: vmess
+  server: 195.133.135.238
+  port: 10086
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 🇸🇬 新加坡-11 [原生ISP|760ms]
+  type: vmess
+  server: 155.117.215.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-12 [原生ISP|765ms]
+  type: vmess
+  server: 155.117.215.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-13 [原生ISP|772ms]
   type: vmess
   server: 91.124.168.8
   port: 1270
@@ -1412,7 +1981,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇸🇬 新加坡-10 [原生ISP|895ms]
+- name: 🇸🇬 新加坡-14 [原生ISP|773ms]
   type: vmess
   server: 178.83.114.8
   port: 1270
@@ -1423,62 +1992,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇸🇬 新加坡-11 [原生ISP|900ms]
-  type: vmess
-  server: 178.83.114.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-12 [原生ISP|902ms]
-  type: vmess
-  server: 178.83.114.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-13 [原生ISP|902ms]
-  type: vmess
-  server: 178.83.114.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-14 [原生ISP|902ms]
-  type: vmess
-  server: 91.124.168.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-15 [原生ISP|902ms]
-  type: vmess
-  server: 91.124.168.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-16 [原生ISP|902ms]
+- name: 🇸🇬 新加坡-15 [原生ISP|774ms]
   type: vless
   server: 155.117.215.16
   port: 52014
@@ -1491,7 +2005,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇸🇬 新加坡-17 [原生ISP|903ms]
+- name: 🇸🇬 新加坡-16 [原生ISP|775ms]
   type: vmess
   server: 178.83.114.107
   port: 1270
@@ -1502,112 +2016,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇸🇬 新加坡-18 [原生ISP|903ms]
-  type: vless
-  server: 178.83.114.79
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇸🇬 新加坡-19 [原生ISP|903ms]
-  type: vmess
-  server: 178.83.114.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-20 [原生ISP|904ms]
-  type: vmess
-  server: 155.117.215.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-21 [原生ISP|904ms]
-  type: vmess
-  server: 178.83.114.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-22 [原生ISP|904ms]
-  type: vmess
-  server: 155.117.215.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-23 [原生ISP|905ms]
-  type: vless
-  server: 178.83.114.25
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇸🇬 新加坡-24 [原生ISP|905ms]
-  type: vmess
-  server: 178.83.114.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-25 [原生ISP|908ms]
-  type: vless
-  server: 178.83.114.106
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇸🇬 新加坡-26 [原生ISP|909ms]
-  type: vmess
-  server: 178.83.114.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-27 [原生ISP|914ms]
+- name: 🇸🇬 新加坡-17 [原生ISP|777ms]
   type: vless
   server: 91.124.168.7
   port: 52014
@@ -1620,20 +2029,18 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇸🇬 新加坡-28 [原生ISP|915ms]
-  type: vless
-  server: 163.128.98.245
-  port: 443
+- name: 🇸🇬 新加坡-18 [原生ISP|777ms]
+  type: vmess
+  server: 178.83.114.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
   tls: true
-  servername: www.apple.com
-  client-fingerprint: safari
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
-    short-id: f85930b7b7fd1b57
-- name: 🇸🇬 新加坡-29 [原生ISP|917ms]
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-19 [原生ISP|781ms]
   type: vless
   server: 91.124.168.16
   port: 52014
@@ -1646,7 +2053,134 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇸🇬 新加坡-30 [原生ISP|920ms]
+- name: 🇸🇬 新加坡-20 [原生ISP|781ms]
+  type: vless
+  server: 163.128.98.245
+  port: 443
+  udp: true
+  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: safari
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
+    short-id: f85930b7b7fd1b57
+- name: 🇸🇬 新加坡-21 [原生ISP|783ms]
+  type: vmess
+  server: 91.124.168.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-22 [原生ISP|783ms]
+  type: vmess
+  server: 178.83.114.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-23 [原生ISP|783ms]
+  type: vmess
+  server: 155.117.215.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-24 [原生ISP|784ms]
+  type: vmess
+  server: 178.83.114.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-25 [原生ISP|785ms]
+  type: vless
+  server: 178.83.114.106
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇸🇬 新加坡-26 [原生ISP|785ms]
+  type: vmess
+  server: 178.83.114.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-27 [原生ISP|787ms]
+  type: vmess
+  server: 91.124.168.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-28 [原生ISP|788ms]
+  type: vmess
+  server: 178.83.114.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-29 [原生ISP|788ms]
+  type: vless
+  server: 178.83.114.79
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇸🇬 新加坡-30 [原生ISP|789ms]
+  type: vmess
+  server: 178.83.114.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-31 [原生ISP|790ms]
   type: vmess
   server: 91.124.168.15
   port: 11371
@@ -1657,9 +2191,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇸🇬 新加坡-31 [原生ISP|921ms]
+- name: 🇸🇬 新加坡-32 [原生ISP|804ms]
   type: vmess
-  server: 155.117.215.8
+  server: 178.83.114.80
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1668,43 +2202,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- cipher: aes-256-gcm
-  name: 🇸🇬 新加坡-32 [纯净机房|679ms]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.47
-  type: ss
-- name: 🇸🇬 新加坡-33 [纯净机房|682ms]
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-- name: 🇸🇬 新加坡-34 [纯净机房|683ms]
-  type: ss
-  server: 149.88.107.37
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡-35 [纯净机房|690ms]
-  type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-- name: 🇸🇬 新加坡-36 [纯净机房|714ms]
-  type: ss
-  server: 129.150.59.74
-  port: 14384
-  cipher: 2022-blake3-aes-256-gcm
-  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
-  udp: true
-- name: 🇸🇬 新加坡-37 [原生ISP|1002ms]
+- name: 🇸🇬 新加坡-33 [原生ISP|830ms]
   type: vless
   server: 46.250.231.137
   port: 443
@@ -1717,42 +2215,28 @@ proxies:
   reality-opts:
     public-key: nR5wnQRneBv-NV-NlHhbpbHFdn6JMMQvRXHJLoHk0DE
     short-id: d073dd2e8fded097
-- name: 🇸🇬 新加坡-38 [原生ISP|894ms]
+- cipher: aes-256-gcm
+  name: 🇸🇬 新加坡-34 [纯净机房|601ms]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
+  type: ss
+- name: 🇸🇬 新加坡-35 [纯净机房|602ms]
   type: vmess
-  server: 178.83.114.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-39 [原生ISP|896ms]
-  type: vless
-  server: 178.83.114.88
-  port: 52014
+- name: 🇸🇬 新加坡-36 [纯净机房|606ms]
+  type: ss
+  server: 149.88.107.37
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇸🇬 新加坡-40 [原生ISP|897ms]
-  type: vmess
-  server: 178.83.114.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-41 [原生ISP|898ms]
+- name: 🇸🇬 新加坡-37 [原生ISP|766ms]
   type: vmess
   server: 178.83.114.98
   port: 1270
@@ -1763,9 +2247,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇸🇬 新加坡-42 [原生ISP|900ms]
+- name: 🇸🇬 新加坡-38 [原生ISP|768ms]
   type: vmess
-  server: 178.83.114.116
+  server: 158.173.142.208
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1774,62 +2258,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇸🇬 新加坡-43 [原生ISP|901ms]
-  type: vmess
-  server: 178.83.114.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-44 [原生ISP|901ms]
-  type: vmess
-  server: 178.83.114.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-45 [原生ISP|902ms]
-  type: vmess
-  server: 178.83.114.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-46 [原生ISP|902ms]
-  type: vmess
-  server: 178.83.114.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-47 [原生ISP|903ms]
-  type: vmess
-  server: 178.83.114.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-48 [原生ISP|905ms]
+- name: 🇸🇬 新加坡-39 [原生ISP|768ms]
   type: vmess
   server: 178.83.114.33
   port: 11371
@@ -1840,7 +2269,102 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇸🇬 新加坡-49 [原生ISP|906ms]
+- name: 🇸🇬 新加坡-40 [原生ISP|776ms]
+  type: vmess
+  server: 158.173.142.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-41 [原生ISP|776ms]
+  type: vmess
+  server: 178.83.114.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-42 [原生ISP|778ms]
+  type: vmess
+  server: 178.83.114.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-43 [原生ISP|780ms]
+  type: vmess
+  server: 178.83.114.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-44 [原生ISP|780ms]
+  type: vmess
+  server: 178.83.114.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-45 [原生ISP|781ms]
+  type: vmess
+  server: 178.83.114.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-46 [原生ISP|781ms]
+  type: vmess
+  server: 178.83.114.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-47 [原生ISP|783ms]
+  type: vmess
+  server: 178.83.114.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-48 [纯净机房|636ms]
+  type: ss
+  server: 129.150.59.74
+  port: 14384
+  cipher: 2022-blake3-aes-256-gcm
+  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
+  udp: true
+- name: 🇸🇬 新加坡-49 [原生ISP|788ms]
   type: vless
   server: 178.83.114.61
   port: 52014
@@ -1853,7 +2377,55 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇸🇬 新加坡-50 [原生ISP|907ms]
+- name: 🇸🇬 新加坡-50 [原生ISP|788ms]
+  type: vmess
+  server: 178.83.114.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-51 [原生ISP|789ms]
+  type: vmess
+  server: 178.83.114.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-52 [原生ISP|790ms]
+  type: vless
+  server: 178.83.114.43
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇸🇬 新加坡-53 [原生ISP|791ms]
+  type: vless
+  server: 178.83.114.88
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇸🇬 新加坡-54 [原生ISP|791ms]
   type: vless
   server: 178.83.114.52
   port: 52014
@@ -1866,20 +2438,9 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇸🇬 新加坡-51 [原生ISP|907ms]
+- name: 🇸🇬 新加坡-55 [原生ISP|793ms]
   type: vmess
-  server: 178.83.114.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-52 [原生ISP|907ms]
-  type: vmess
-  server: 178.83.114.44
+  server: 178.83.114.71
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1888,503 +2449,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇸🇬 新加坡-53 [原生ISP|909ms]
-  type: vmess
-  server: 158.173.142.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-54 [原生ISP|912ms]
-  type: vmess
-  server: 178.83.114.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-55 [原生ISP|1033ms]
-  server: sg-sg-003.superfast-vpn.com
-  port: 443
-  type: vless
-  uuid: 8673eeae-6eb2-4161-bc64-eae476d74990
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: _Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY
-    short-id: 2a51b55c
-  servername: www.googletagmanager.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇸🇬 新加坡-56 [原生ISP|915ms]
-  type: vmess
-  server: 178.83.114.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-57 [原生ISP|915ms]
-  type: vmess
-  server: 158.173.142.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-58 [原生ISP|915ms]
-  type: vmess
-  server: 178.83.114.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-59 [原生ISP|916ms]
-  type: vless
-  server: 178.83.114.34
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇸🇬 新加坡-60 [原生ISP|924ms]
-  type: vmess
-  server: 178.83.114.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-61 [纯净机房|903ms]
-  type: vmess
-  server: 15.235.212.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-62 [纯净机房|943ms]
-  type: vless
-  server: 66.90.116.135
-  port: 443
-  udp: true
-  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
-    short-id: 3694f3a8e358a29d
-- name: 🇸🇬 新加坡-63 [纯净机房|960ms]
-  type: vless
-  server: 38.127.216.82
-  port: 443
-  udp: true
-  uuid: 89900e62-0bb3-410e-991f-73001837294c
-  tls: true
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 1lHyOfeMQnJ6e6tq75lwxCeLH6TGvjWoMP4R8zlCcBI
-    short-id: 13f0524036c12fc7
-- name: 🇸🇬 新加坡-64 [纯净机房|976ms]
-  network: ws
-  port: 45119
-  server: 138.2.102.168
-  tls: false
-  type: vless
-  uuid: 61d839a8-2bc8-4739-a737-585d8fa38350
-  ws-opts:
-    headers:
-      Host: 138.2.102.168
-    path: /
-- name: 🇸🇬 新加坡-65 [原生ISP|1132ms]
-  password: ''
-  port: 9443
-  server: 149.88.99.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-66 [纯净机房|901ms]
-  type: vless
-  server: 149.88.106.67
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇸🇬 新加坡-67 [纯净机房|906ms]
-  type: vmess
-  server: 149.88.106.67
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-68 [纯净机房|911ms]
-  type: vless
-  server: 206.206.78.36
-  port: 443
-  udp: true
-  uuid: e3f0c894-0f76-4683-a751-6a93da8fd14d
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ
-    short-id: 133a3f10a1581047
-- name: 🇸🇬 新加坡-69 [纯净机房|916ms]
-  type: vmess
-  server: 149.88.106.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-70 [纯净机房|1167ms]
-  type: vless
-  server: 66.90.116.78
-  port: 443
-  udp: true
-  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
-    short-id: e148f71a25c7f167
-- name: 🇸🇬 新加坡-71 [纯净机房|1229ms]
-  port: 443
-  server: 185.250.38.135
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-72 [纯净机房|1240ms]
-  port: 443
-  server: 185.250.38.137
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-73 [纯净机房|1148ms]
-  type: vless
-  server: 140.245.113.33
-  port: 443
-  udp: true
-  uuid: f4ca59b2-767d-3425-8dfc-95a96a0e6802
-  tls: true
-  servername: learn.microsoft.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY
-    short-id: c940a3b6d60b8611
-- name: 🇸🇬 新加坡-74 [原生ISP|1361ms]
-  password: c0a34a
-  port: 62000
-  server: 66.80.2.252
-  type: socks5
-  username: usereb7d
-- name: 🇸🇬 新加坡-75 [纯净机房|1359ms]
-  port: 443
-  server: 154.26.138.241
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-76 [纯净机房|1373ms]
-  port: 443
-  server: 154.26.138.233
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-77 [纯净机房|1373ms]
-  port: 443
-  server: 154.26.138.216
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-78 [纯净机房|1376ms]
-  port: 443
-  server: 154.26.138.236
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇸🇬 新加坡-79 [纯净机房|1261ms]
-  type: vless
-  server: 149.88.107.37
-  port: 8443
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: adfstat.yandex.ru
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇸🇬 新加坡-80 [纯净机房|1263ms]
-  type: vless
-  server: 149.88.106.69
-  port: 8443
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: adfstat.yandex.ru
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇸🇬 新加坡-81 [纯净机房|1392ms]
-  port: 443
-  server: 154.26.139.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-82 [纯净机房|1273ms]
-  type: vless
-  server: 146.235.18.14
-  port: 47776
-  udp: true
-  uuid: 7d4a8e01-a063-4745-a791-e24233a14a5d
-  tls: true
-  servername: yahoo.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: -8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM
-    short-id: d819a4be9016
-- name: 🇸🇬 新加坡-83 [纯净机房|1394ms]
-  port: 443
-  server: 154.26.138.229
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-84 [纯净机房|1395ms]
-  port: 443
-  server: 154.26.138.246
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-85 [纯净机房|1397ms]
-  port: 443
-  server: 154.26.138.166
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-86 [纯净机房|1280ms]
-  type: vless
-  server: 149.88.106.67
-  port: 8443
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: adfstat.yandex.ru
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇸🇬 新加坡-87 [纯净机房|1409ms]
-  port: 443
-  server: 154.26.138.253
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-88 [纯净机房|1429ms]
-  port: 443
-  server: 154.26.138.240
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-89 [纯净机房|1431ms]
-  port: 443
-  server: 154.26.138.244
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-90 [纯净机房|1439ms]
-  port: 443
-  server: 154.26.138.186
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-91 [纯净机房|1497ms]
-  port: 443
-  server: 154.26.139.7
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-92 [纯净机房|1500ms]
-  port: 443
-  server: 154.26.138.248
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-93 [廉价机房|910ms]
-  type: vless
-  server: 134.209.100.253
-  port: 443
-  udp: true
-  uuid: defe027c-1f00-417a-9417-0b74151b7db9
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: gy-cyFwu_qIvPE6KI4FM466KD2TOZgr9pTSmxT5JlXY
-    short-id: 1a3ecc610f3960ad
-- name: 🇸🇬 新加坡-94 [纯净机房|1401ms]
-  port: 443
-  server: 154.26.138.78
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-95 [纯净机房|1407ms]
-  port: 443
-  server: 154.26.139.29
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-96 [纯净机房|1409ms]
-  port: 443
-  server: 154.26.139.27
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-97 [纯净机房|1583ms]
-  port: 443
-  server: 154.26.138.249
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-98 [廉价机房|1038ms]
-  type: vless
-  server: freenettunneling.sahanwickraramasinghe.tech
-  port: 443
-  udp: true
-  uuid: b57c4221-a838-408c-8ca6-2e7ca1329ae1
-  tls: true
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-99 [纯净机房|1648ms]
-  port: 443
-  server: 154.26.138.157
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-100 [纯净机房|1716ms]
-  port: 443
-  server: 194.233.73.140
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-101 [廉价机房|1140ms]
-  type: http
-  server: 66.42.49.247
-  port: 8443
-  tls: true
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-102 [纯净机房|1951ms]
-  type: vless
-  server: 140.245.39.199
-  port: 443
-  udp: true
-  uuid: 35d4f917-83ff-479e-97f1-a8c83778c33d
-  tls: true
-  servername: of.interviewpig.xyz
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡-103 [原生ISP|2594ms]
+- name: 🇸🇬 新加坡-56 [原生ISP|793ms]
   type: vless
   server: 178.83.114.115
   port: 52014
@@ -2397,11 +2462,480 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+- name: 🇸🇬 新加坡-57 [原生ISP|793ms]
+  type: vmess
+  server: 178.83.114.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-58 [原生ISP|794ms]
+  type: vmess
+  server: 178.83.114.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-59 [原生ISP|794ms]
+  type: vmess
+  server: 178.83.114.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-60 [原生ISP|800ms]
+  type: vmess
+  server: 178.83.114.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-61 [纯净机房|775ms]
+  type: vmess
+  server: 15.235.212.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-62 [纯净机房|663ms]
+  type: vmess
+  server: 149.88.23.202
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 🇸🇬 新加坡-63 [纯净机房|785ms]
+  type: vless
+  server: 66.90.116.78
+  port: 443
+  udp: true
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+- name: 🇸🇬 新加坡-64 [原生ISP|954ms]
+  password: ''
+  port: 9443
+  server: 149.88.99.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-65 [纯净机房|806ms]
+  type: vless
+  server: 38.127.216.82
+  port: 443
+  udp: true
+  uuid: 89900e62-0bb3-410e-991f-73001837294c
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1lHyOfeMQnJ6e6tq75lwxCeLH6TGvjWoMP4R8zlCcBI
+    short-id: 13f0524036c12fc7
+- name: 🇸🇬 新加坡-66 [纯净机房|810ms]
+  network: ws
+  port: 45119
+  server: 138.2.102.168
+  tls: false
+  type: vless
+  uuid: 61d839a8-2bc8-4739-a737-585d8fa38350
+  ws-opts:
+    headers:
+      Host: 138.2.102.168
+    path: /
+- name: 🇸🇬 新加坡-67 [纯净机房|811ms]
+  type: vless
+  server: 66.90.116.135
+  port: 443
+  udp: true
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+    short-id: 3694f3a8e358a29d
+- name: 🇸🇬 新加坡-68 [纯净机房|841ms]
+  type: vless
+  server: 13.214.104.187
+  port: 65473
+  uuid: 9982bbea-5cc8-42d2-ac8f-1815426ef3df
+  flow: xtls-rprx-vision
+  tls: true
+  servername: aws.amazon.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: fWVC_NR850JIr4nrCfYfvX3ctG4XvKy6ngJ2MPe8Hn0
+- name: 🇸🇬 新加坡-69 [纯净机房|776ms]
+  type: vmess
+  server: 149.88.106.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-70 [纯净机房|782ms]
+  type: vmess
+  server: 149.88.106.67
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-71 [纯净机房|790ms]
+  type: vless
+  server: 149.88.106.67
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇸🇬 新加坡-72 [纯净机房|793ms]
+  type: vless
+  server: 206.206.78.36
+  port: 443
+  udp: true
+  uuid: e3f0c894-0f76-4683-a751-6a93da8fd14d
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ
+    short-id: 133a3f10a1581047
+- name: 🇸🇬 新加坡-73 [纯净机房|984ms]
+  port: 443
+  server: 185.250.38.137
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-74 [纯净机房|1144ms]
+  port: 443
+  server: 154.26.138.229
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-75 [纯净机房|1156ms]
+  port: 443
+  server: 154.26.138.186
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-76 [纯净机房|1158ms]
+  port: 443
+  server: 154.26.138.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-77 [纯净机房|1160ms]
+  port: 443
+  server: 154.26.138.166
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-78 [纯净机房|1161ms]
+  port: 443
+  server: 154.26.138.233
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-79 [纯净机房|1167ms]
+  port: 443
+  server: 154.26.138.244
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-80 [纯净机房|1167ms]
+  port: 443
+  server: 154.26.139.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-81 [纯净机房|1169ms]
+  port: 443
+  server: 154.26.138.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-82 [纯净机房|1053ms]
+  type: vless
+  server: 140.245.113.33
+  port: 443
+  udp: true
+  uuid: f4ca59b2-767d-3425-8dfc-95a96a0e6802
+  tls: true
+  servername: learn.microsoft.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY
+    short-id: c940a3b6d60b8611
+- name: 🇸🇬 新加坡-83 [纯净机房|1180ms]
+  port: 443
+  server: 154.26.138.241
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-84 [纯净机房|1182ms]
+  port: 443
+  server: 154.26.138.253
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-85 [纯净机房|1189ms]
+  port: 443
+  server: 154.26.138.248
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-86 [纯净机房|1209ms]
+  port: 443
+  server: 154.26.138.236
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇸🇬 新加坡-87 [纯净机房|1222ms]
+  port: 443
+  server: 154.26.138.240
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-88 [纯净机房|1136ms]
+  type: vless
+  server: 149.88.106.67
+  port: 8443
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: adfstat.yandex.ru
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇸🇬 新加坡-89 [纯净机房|1147ms]
+  type: vless
+  server: 149.88.106.69
+  port: 8443
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: adfstat.yandex.ru
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇸🇬 新加坡-90 [纯净机房|1148ms]
+  type: vless
+  server: 149.88.107.37
+  port: 8443
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: adfstat.yandex.ru
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇸🇬 新加坡-91 [廉价机房|669ms]
+  type: ss
+  server: sg.sth-outline.giize.com
+  port: 1081
+  cipher: chacha20-ietf-poly1305
+  password: Iar-9PcIO-SFJ4YmmZ1qaA
+  udp: true
+- name: 🇸🇬 新加坡-92 [纯净机房|1275ms]
+  port: 443
+  server: 154.26.138.249
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-93 [纯净机房|1158ms]
+  port: 443
+  server: 154.26.139.29
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-94 [纯净机房|1165ms]
+  port: 443
+  server: 154.26.138.78
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-95 [纯净机房|1181ms]
+  port: 443
+  server: 154.26.139.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-96 [纯净机房|1182ms]
+  port: 443
+  server: 154.26.139.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇸🇬 新加坡-97 [纯净机房|1304ms]
+  port: 443
+  server: 154.26.138.246
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-98 [纯净机房|1322ms]
+  port: 443
+  server: 194.233.73.140
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-99 [纯净机房|1350ms]
+  port: 443
+  server: 185.250.38.135
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇸🇬 新加坡-100 [纯净机房|1240ms]
+  type: vless
+  server: 146.235.18.14
+  port: 47776
+  udp: true
+  uuid: 7d4a8e01-a063-4745-a791-e24233a14a5d
+  tls: true
+  servername: yahoo.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: -8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM
+    short-id: d819a4be9016
+- name: 🇸🇬 新加坡-101 [廉价机房|839ms]
+  type: vless
+  server: 134.209.100.253
+  port: 443
+  udp: true
+  uuid: defe027c-1f00-417a-9417-0b74151b7db9
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: gy-cyFwu_qIvPE6KI4FM466KD2TOZgr9pTSmxT5JlXY
+    short-id: 1a3ecc610f3960ad
+- name: 🇸🇬 新加坡-102 [廉价机房|870ms]
+  type: vless
+  server: freenettunneling.sahanwickraramasinghe.tech
+  port: 443
+  udp: true
+  uuid: b57c4221-a838-408c-8ca6-2e7ca1329ae1
+  tls: true
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-103 [原生ISP|1622ms]
+  type: vless
+  server: 178.83.114.25
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇸🇬 新加坡-104 [纯净机房|1524ms]
+  port: 443
+  server: 154.26.139.7
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - alpn:
   - ''
   alterId: 0
   cipher: auto
-  name: 🇸🇬 新加坡-104 [纯净机房|2832ms]
+  name: 🇸🇬 新加坡-105 [纯净机房|3669ms]
   network: ws
   port: 8443
   server: sg2.spread-dev.com
@@ -2415,45 +2949,20 @@ proxies:
     headers:
       Host: sg2.spread-dev.com
     path: /a596c1dbbd730/
-- name: 🇸🇬 新加坡-105 [纯净机房|2738ms]
-  port: 443
-  server: 154.26.139.24
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇸🇬 新加坡-106 [原生ISP|3190ms]
-  type: vless
-  server: 178.83.114.43
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇸🇬 新加坡-107 [纯净机房|3635ms]
-  type: http
-  server: 213.35.107.110
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: 🇹🇼 台湾-台北-01 [原生ISP|576ms]
-  server: 136.176.200.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇼 台湾-台北-02 [原生ISP|580ms]
+- name: 🇹🇼 台湾-台北-01 [原生ISP|472ms]
   type: ss
   server: 136.176.200.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇹🇼 台湾-台北-03 [原生ISP|821ms]
+- name: 🇹🇼 台湾-台北-02 [原生ISP|489ms]
+  server: 136.176.200.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇼 台湾-台北-03 [原生ISP|690ms]
   type: vless
   server: 130.94.36.68
   port: 443
@@ -2466,40 +2975,7 @@ proxies:
   reality-opts:
     public-key: G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs
     short-id: 5d8f27f6f68c50ed
-- name: 🇹🇼 台湾-台北-04 [原生ISP|743ms]
-  type: vmess
-  server: 136.176.200.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇹🇼 台湾-台北-05 [原生ISP|746ms]
-  type: vmess
-  server: 136.176.200.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇹🇼 台湾-台北-06 [原生ISP|746ms]
-  type: vmess
-  server: 136.176.200.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇹🇼 台湾-台北-07 [原生ISP|747ms]
+- name: 🇹🇼 台湾-台北-04 [原生ISP|602ms]
   type: vmess
   server: 136.176.200.6
   port: 11371
@@ -2510,20 +2986,40 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇹🇼 台湾-台北-08 [纯净机房|778ms]
-  type: vless
-  server: 35.236.181.93
-  port: 443
+- name: 🇹🇼 台湾-台北-05 [原生ISP|613ms]
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  uuid: e3c64d9b-ae65-4c95-b262-0821b77d0b69
   tls: true
-  servername: www.apple.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U
-    short-id: af7c64
-- name: 🇹🇼 台湾-台北-09 [原生ISP|829ms]
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇹🇼 台湾-台北-06 [原生ISP|619ms]
+  type: vmess
+  server: 136.176.200.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇹🇼 台湾-台北-07 [原生ISP|624ms]
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇹🇼 台湾-台北-08 [原生ISP|681ms]
   type: vless
   server: 136.176.200.7
   port: 52014
@@ -2536,132 +3032,36 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-其他-01 [原生ISP|31ms]
-  type: ss
-  server: 38.107.226.107
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-02 [原生ISP|31ms]
-  type: ss
-  server: 38.86.135.112
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-03 [原生ISP|55ms]
-  type: ss
-  server: 38.86.135.96
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-04 [原生ISP|28ms]
-  type: ss
-  server: 38.107.226.5
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-05 [原生ISP|33ms]
-  type: ss
-  server: 38.107.226.242
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-06 [原生ISP|36ms]
-  type: ss
-  server: 38.107.226.173
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-07 [原生ISP|36ms]
-  type: ss
-  server: 38.86.135.125
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-08 [原生ISP|36ms]
-  type: ss
-  server: 38.107.226.17
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-09 [原生ISP|37ms]
-  type: ss
-  server: 38.86.135.113
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-10 [原生ISP|41ms]
+- name: 🇹🇼 台湾-台北-09 [纯净机房|668ms]
   type: vless
-  server: 38.86.135.90
-  port: 52014
+  server: 35.236.181.93
+  port: 443
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: e3c64d9b-ae65-4c95-b262-0821b77d0b69
   tls: true
-  servername: cloudflare.com
+  servername: www.apple.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-其他-11 [原生ISP|42ms]
+    public-key: uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U
+    short-id: af7c64
+- name: 🇺🇸 美国-其他-01 [纯净机房|94ms]
   type: ss
-  server: 38.107.226.140
+  server: 50.3.39.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 美国-其他-12 [原生ISP|43ms]
+- name: 🇺🇸 美国-其他-02 [纯净机房|103ms]
   type: ss
-  server: 38.86.135.90
+  server: 45.86.48.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 美国-其他-13 [原生ISP|44ms]
-  type: vless
-  server: 38.107.226.111
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-其他-14 [原生ISP|46ms]
-  type: vless
-  server: 38.86.135.200
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-其他-15 [原生ISP|48ms]
-  type: ss
-  server: 38.86.135.38
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-16 [原生ISP|51ms]
+- name: 🇺🇸 美国-其他-03 [纯净机房|103ms]
   type: vmess
-  server: 38.107.226.17
+  server: 50.3.39.62
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -2670,146 +3070,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇺🇸 美国-其他-17 [纯净机房|27ms]
-  type: ss
-  server: 185.230.230.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-18 [纯净机房|32ms]
-  type: ss
-  server: 23.154.136.236
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-19 [原生ISP|63ms]
+- name: 🇺🇸 美国-其他-04 [纯净机房|105ms]
   type: vmess
-  server: 38.86.135.159
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇺🇸 美国-其他-20 [纯净机房|34ms]
-  type: ss
-  server: 23.154.136.42
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-21 [纯净机房|37ms]
-  type: ss
-  server: 172.111.38.114
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-22 [纯净机房|38ms]
-  type: ss
-  server: 172.111.38.206
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-23 [纯净机房|42ms]
-  type: ss
-  server: 172.111.38.133
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-24 [纯净机房|44ms]
-  type: ss
-  server: 172.111.38.143
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-25 [纯净机房|51ms]
-  type: vless
-  server: 172.111.38.60
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-其他-26 [纯净机房|28ms]
-  type: ss
-  server: 172.111.38.246
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-27 [纯净机房|28ms]
-  type: ss
-  server: 23.154.136.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-28 [纯净机房|30ms]
-  type: ss
-  server: 23.154.136.86
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-29 [纯净机房|32ms]
-  type: ss
-  server: 23.154.136.124
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-30 [纯净机房|34ms]
-  type: ss
-  server: 172.111.38.237
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-31 [纯净机房|35ms]
-  type: ss
-  server: 172.111.38.68
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-其他-32 [纯净机房|37ms]
-  type: vmess
-  server: 172.111.38.246
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇺🇸 美国-其他-33 [纯净机房|38ms]
-  type: vmess
-  server: 185.230.230.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇺🇸 美国-其他-34 [纯净机房|51ms]
-  type: vmess
-  server: 185.230.230.15
+  server: 50.3.39.60
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -2818,95 +3081,226 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇺🇸 美国-其他-35 [原生ISP|303ms]
-  type: vless
-  server: 38.86.135.158
-  port: 8443
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: adfstat.yandex.ru
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-其他-36 [原生ISP|1064ms]
-  type: vless
-  server: 38.107.226.42
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-其他-37 [纯净机房|999ms]
-  type: vless
-  server: 172.111.38.173
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-其他-38 [纯净机房|1391ms]
-  type: vless
-  server: 172.111.38.94
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-其他-39 [原生ISP|2027ms]
-  type: vless
-  server: 38.86.135.143
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-其他-40 [纯净机房|2007ms]
+- name: 🇺🇸 美国-其他-05 [纯净机房|105ms]
   type: vmess
-  network: ws
-  server: 172.64.147.239
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  skip-cert-verify: true
-  tls: true
+  server: 45.86.48.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-06 [纯净机房|106ms]
+  type: vmess
+  server: 45.86.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-07 [纯净机房|107ms]
+  type: vless
+  network: ws
+  server: 129.146.20.52
+  port: 52709
+  uuid: 53f28446-c866-4e3a-ba8e-be9e888d90a8
+  tls: false
   ws-opts:
     headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- name: 🇺🇸 美国-其他-41 [纯净机房|3418ms]
-  type: ss
-  server: 15.204.247.244
-  port: 4444
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
+      Host: 129.146.20.52
+    path: /
+- name: 🇺🇸 美国-其他-08 [纯净机房|108ms]
+  type: vmess
+  server: 50.3.39.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇺🇸 美国-其他-42 [原生ISP|3614ms]
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-09 [纯净机房|108ms]
+  type: vmess
+  server: 50.3.39.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-10 [纯净机房|108ms]
+  type: ss
+  server: 95.215.201.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国-其他-11 [纯净机房|109ms]
+  type: vmess
+  server: 50.3.39.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-12 [纯净机房|109ms]
+  type: vmess
+  server: 50.3.39.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-13 [纯净机房|110ms]
+  type: vmess
+  server: 50.3.39.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-14 [纯净机房|111ms]
+  type: vmess
+  server: 50.3.39.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-15 [纯净机房|111ms]
+  type: vmess
+  server: 50.3.39.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-16 [纯净机房|112ms]
+  type: vmess
+  server: 50.3.39.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-17 [纯净机房|114ms]
+  type: vmess
+  server: 95.215.201.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-18 [纯净机房|114ms]
+  type: vmess
+  server: 50.3.39.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-19 [纯净机房|115ms]
+  type: vmess
+  server: 95.215.201.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-20 [纯净机房|122ms]
   type: vless
-  server: 38.86.135.127
+  server: 129.153.122.50
+  port: 443
+  udp: true
+  uuid: 71358559-2d34-4ba3-b58e-39d2509e5638
+  tls: true
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: vIB_-3lWrSG46k_L85Wwd2lsq8Mlgu7pticguMqKjjY
+    short-id: d38c896e2b8f946d
+- name: 🇺🇸 美国-其他-21 [纯净机房|123ms]
+  type: vmess
+  server: 50.3.39.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-22 [纯净机房|123ms]
+  type: hysteria2
+  server: 129.153.202.120
+  port: 443
+  udp: true
+  password: 7afc60e328294e377a62701d4678e4d0
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-23 [纯净机房|124ms]
+  type: vmess
+  server: 67.220.70.102
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-24 [纯净机房|127ms]
+  type: vless
+  server: 50.3.39.34
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国-其他-25 [纯净机房|130ms]
+  type: vless
+  server: 50.3.39.7
   port: 52014
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -2917,14 +3311,717 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-其他-43 [纯净机房|4246ms]
-  type: ss
-  server: 15.204.247.206
-  port: 4444
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
+- name: 🇺🇸 美国-其他-26 [纯净机房|131ms]
+  type: vless
+  server: 50.3.39.43
+  port: 52014
   udp: true
-- name: 🇺🇸 美国-洛杉矶-01 [纯净机房|947ms]
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国-其他-27 [纯净机房|131ms]
+  type: ss
+  server: 50.3.39.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国-其他-28 [纯净机房|134ms]
+  type: vless
+  server: 45.86.48.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国-其他-29 [纯净机房|134ms]
+  type: vless
+  server: 50.3.39.25
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国-其他-30 [纯净机房|135ms]
+  type: vmess
+  server: 67.220.70.102
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-31 [纯净机房|139ms]
+  type: vless
+  server: 95.215.201.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国-其他-32 [纯净机房|144ms]
+  type: vless
+  server: 50.3.39.61
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国-其他-33 [纯净机房|171ms]
+  type: vless
+  server: 67.220.70.102
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国-其他-34 [纯净机房|105ms]
+  type: ss
+  server: 95.215.201.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国-其他-35 [纯净机房|106ms]
+  type: vmess
+  server: 45.86.48.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-36 [纯净机房|106ms]
+  type: vmess
+  server: 50.3.39.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-37 [纯净机房|106ms]
+  type: vmess
+  server: 107.158.254.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-38 [纯净机房|107ms]
+  type: ss
+  server: 45.86.48.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国-其他-39 [纯净机房|109ms]
+  type: vmess
+  server: 129.146.143.80
+  port: 48111
+  uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 🇺🇸 美国-其他-40 [纯净机房|116ms]
+  type: vmess
+  server: 50.3.39.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-其他-41 [纯净机房|119ms]
+  type: vmess
+  server: 129.146.77.248
+  port: 39495
+  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: ''
+- name: 🇺🇸 美国-其他-42 [纯净机房|119ms]
+  type: vless
+  server: 45.86.48.16
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国-其他-43 [纯净机房|132ms]
+  type: vless
+  server: 107.158.254.10
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国-其他-44 [纯净机房|138ms]
+  type: vless
+  server: 50.3.39.16
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国-洛杉矶-01 [纯净机房|87ms]
+  type: ss
+  server: 45.43.192.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国-洛杉矶-02 [纯净机房|91ms]
+  type: ss
+  server: 45.43.192.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国-洛杉矶-03 [纯净机房|93ms]
+  type: ss
+  server: 45.43.192.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国-洛杉矶-04 [纯净机房|96ms]
+  type: ss
+  server: 45.43.192.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国-洛杉矶-05 [纯净机房|98ms]
+  type: vmess
+  server: 45.43.192.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-洛杉矶-06 [纯净机房|99ms]
+  type: vmess
+  server: 45.43.192.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-洛杉矶-07 [纯净机房|101ms]
+  type: vmess
+  server: 45.43.192.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-洛杉矶-08 [纯净机房|101ms]
+  type: vmess
+  server: 45.43.192.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-洛杉矶-09 [纯净机房|103ms]
+  type: vmess
+  server: 45.43.192.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-洛杉矶-10 [纯净机房|104ms]
+  type: vless
+  server: 45.43.192.61
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国-洛杉矶-11 [纯净机房|105ms]
+  type: vless
+  server: 45.43.192.52
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国-洛杉矶-12 [纯净机房|107ms]
+  type: vmess
+  server: 45.43.192.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-洛杉矶-13 [纯净机房|108ms]
+  type: vmess
+  server: 45.43.192.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-洛杉矶-14 [纯净机房|108ms]
+  type: vmess
+  server: 45.43.192.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-洛杉矶-15 [纯净机房|109ms]
+  type: vmess
+  server: 45.43.192.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-洛杉矶-16 [纯净机房|109ms]
+  type: vless
+  server: 45.43.206.115
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国-洛杉矶-17 [纯净机房|110ms]
+  type: vmess
+  server: 45.43.192.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-洛杉矶-18 [纯净机房|110ms]
+  type: vless
+  server: 45.43.192.34
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国-洛杉矶-19 [纯净机房|114ms]
+  type: vless
+  server: 45.43.192.70
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国-洛杉矶-20 [纯净机房|115ms]
+  type: vless
+  server: 45.43.192.88
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国-洛杉矶-21 [纯净机房|91ms]
+  type: ss
+  server: 45.43.192.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国-洛杉矶-22 [纯净机房|98ms]
+  server: 158.173.4.209
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 美国-洛杉矶-23 [纯净机房|101ms]
+  type: vmess
+  server: 45.43.192.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-洛杉矶-24 [纯净机房|104ms]
+  type: vmess
+  server: 45.43.192.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-洛杉矶-25 [纯净机房|104ms]
+  type: vmess
+  server: 45.43.192.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-洛杉矶-26 [纯净机房|105ms]
+  type: vless
+  server: 45.43.192.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国-洛杉矶-27 [纯净机房|105ms]
+  type: vless
+  server: 45.43.192.43
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国-洛杉矶-28 [纯净机房|105ms]
+  type: vmess
+  server: 158.173.4.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-洛杉矶-29 [纯净机房|107ms]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.210
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: 🇺🇸 美国-洛杉矶-30 [纯净机房|107ms]
+  type: vmess
+  server: 45.43.192.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国-洛杉矶-31 [纯净机房|107ms]
+  port: 11371
+  server: 45.43.192.24
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸 美国-洛杉矶-32 [纯净机房|111ms]
+  type: vmess
+  server: 45.43.192.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-洛杉矶-33 [纯净机房|111ms]
+  password: None
+  port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸 美国-洛杉矶-34 [纯净机房|111ms]
+  password: None
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸 美国-洛杉矶-35 [纯净机房|113ms]
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸 美国-洛杉矶-36 [纯净机房|113ms]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: 🇺🇸 美国-洛杉矶-37 [纯净机房|114ms]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: 🇺🇸 美国-洛杉矶-38 [纯净机房|115ms]
+  type: vmess
+  server: 158.173.4.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-洛杉矶-39 [纯净机房|115ms]
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸 美国-洛杉矶-40 [纯净机房|116ms]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: 🇺🇸 美国-洛杉矶-41 [纯净机房|116ms]
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸 美国-洛杉矶-42 [纯净机房|116ms]
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸 美国-洛杉矶-43 [纯净机房|117ms]
+  port: 9002
+  server: 138.199.35.203
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸 美国-洛杉矶-44 [纯净机房|118ms]
+  type: vmess
+  server: 45.43.192.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国-洛杉矶-45 [纯净机房|118ms]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.199
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: 🇺🇸 美国-洛杉矶-46 [纯净机房|121ms]
+  type: http
+  server: 138.199.35.213
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.213
+  skip-cert-verify: true
+- name: 🇺🇸 美国-洛杉矶-47 [纯净机房|122ms]
+  password: None
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸 美国-洛杉矶-48 [纯净机房|339ms]
+  password: None
+  port: 9002
+  server: 138.199.35.207
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸 美国-洛杉矶-49 [纯净机房|870ms]
   type: vless
   server: 217.156.49.65
   port: 2053
@@ -2937,39 +4034,7 @@ proxies:
   reality-opts:
     public-key: sRl2ihqJifTgR03Y8sFuP3ZFSeYUKKJ_m5wOv38p9xw
     short-id: bdb78459
-- name: 🇺🇸 美国-芝加哥-01 [纯净机房|1325ms]
-  type: vmess
-  server: 104.21.7.133
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-  skip-cert-verify: true
-- name: 🇺🇸 美国-芝加哥-02 [纯净机房|4073ms]
-  type: vmess
-  server: 104.17.136.198
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-  skip-cert-verify: true
-- name: 🇺🇸 美国-芝加哥-03 [纯净机房|6027ms]
+- name: 🇺🇸 美国-芝加哥-01 [纯净机房|315ms]
   type: vmess
   server: 172.64.229.21
   port: 443
@@ -2985,369 +4050,57 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
   skip-cert-verify: true
-- name: 🇺🇸 美国-阿什本-01 [原生ISP|28ms]
-  type: ss
-  server: 216.106.176.123
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-阿什本-02 [原生ISP|33ms]
-  type: ss
-  server: 216.106.176.197
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸 美国-阿什本-03 [原生ISP|32ms]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 216.106.176.112
-  type: ss
-- name: 🇺🇸 美国-阿什本-04 [原生ISP|37ms]
-  type: ss
-  server: 216.106.176.248
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-阿什本-05 [纯净机房|30ms]
-  type: ss
-  server: 142.202.49.106
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-阿什本-06 [纯净机房|33ms]
-  type: ss
-  server: 67.220.95.68
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-阿什本-07 [纯净机房|35ms]
-  type: ss
-  server: 67.220.95.152
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-阿什本-08 [纯净机房|35ms]
-  type: ss
-  server: 67.220.95.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-阿什本-09 [纯净机房|37ms]
-  type: ss
-  server: 142.202.49.108
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-阿什本-10 [纯净机房|54ms]
+- name: 🇺🇸 美国-芝加哥-02 [纯净机房|359ms]
   type: vmess
-  server: 67.220.95.127
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 104.17.136.198
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   udp: true
   tls: true
-  servername: xmfhlpy.com
+  servername: vmess.lbw666.dpdns.org
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
   skip-cert-verify: true
-- name: 🇺🇸 美国-阿什本-11 [纯净机房|54ms]
+- name: 🇺🇸 美国-达拉斯-01 [纯净机房|103ms]
   type: vless
-  server: 67.220.95.54
-  port: 52014
+  server: 23.238.110.6
+  port: 443
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 052ff513-0ecd-42cd-b724-190fb42c67b4
   tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-阿什本-12 [纯净机房|29ms]
-  type: ss
-  server: 142.202.49.98
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-阿什本-13 [纯净机房|29ms]
-  type: ss
-  server: 67.220.95.43
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-阿什本-14 [纯净机房|29ms]
-  type: ss
-  server: 142.202.49.105
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-阿什本-15 [纯净机房|31ms]
-  type: ss
-  server: 67.220.95.238
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-阿什本-16 [纯净机房|32ms]
-  type: ss
-  server: 142.202.49.104
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-阿什本-17 [纯净机房|32ms]
-  type: ss
-  server: 67.220.95.70
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-阿什本-18 [纯净机房|33ms]
-  type: ss
-  server: 142.202.49.103
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-阿什本-19 [纯净机房|36ms]
-  type: ss
-  server: 67.220.95.249
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-阿什本-20 [纯净机房|36ms]
-  type: ss
-  server: 67.220.95.227
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-阿什本-21 [纯净机房|38ms]
-  type: ss
-  server: 142.202.49.117
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-阿什本-22 [纯净机房|40ms]
-  type: vmess
-  server: 45.86.51.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇺🇸 美国-阿什本-23 [纯净机房|40ms]
-  type: vless
-  server: 45.86.51.16
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-阿什本-24 [纯净机房|40ms]
-  type: vless
-  server: 67.220.95.130
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-阿什本-25 [纯净机房|40ms]
-  type: vmess
-  server: 142.202.49.107
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇺🇸 美国-阿什本-26 [纯净机房|41ms]
-  type: vless
-  server: 67.220.95.227
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-阿什本-27 [纯净机房|42ms]
-  type: vless
-  server: 66.163.122.94
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
+  servername: apple.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-阿什本-28 [纯净机房|42ms]
+    public-key: 1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs
+    short-id: b53f8b8c
+- name: 🇺🇸 美国-达拉斯-02 [纯净机房|116ms]
   type: vless
-  server: 45.86.51.7
-  port: 52014
+  server: 198.44.49.11
+  port: 443
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 831a174d-ff2d-493a-80ac-2ae2f7816691
   tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-阿什本-29 [纯净机房|42ms]
-  type: vmess
-  server: 45.86.51.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇺🇸 美国-阿什本-30 [纯净机房|43ms]
-  type: vmess
-  network: tcp
-  server: 67.220.95.3
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  skip-cert-verify: true
-  alterId: 0
-  cipher: none
-- name: 🇺🇸 美国-阿什本-31 [纯净机房|44ms]
-  type: vless
-  server: 67.220.95.70
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-阿什本-32 [纯净机房|44ms]
-  type: ss
-  server: 67.220.95.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国-阿什本-33 [纯净机房|45ms]
-  type: vless
-  server: 67.220.95.187
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
+  servername: www.apple.com
   client-fingerprint: chrome
-  flow: xtls-rprx-vision
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-阿什本-34 [纯净机房|46ms]
-  type: vmess
-  server: 67.220.95.49
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇺🇸 美国-阿什本-35 [纯净机房|47ms]
-  type: vless
-  server: 67.220.95.74
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-阿什本-36 [纯净机房|49ms]
-  type: vless
-  server: 142.202.49.104
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 美国-阿什本-37 [纯净机房|52ms]
-  type: vmess
-  server: 45.86.51.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇺🇸 美国-阿什本-38 [纯净机房|63ms]
-  type: vless
-  server: 142.202.49.117
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+    public-key: Bkc6n0pNA0fM68BQYTuPBNMmSmy1IG16NtN27oAHRlg
+    short-id: ab32f78f
 proxy-groups:
 - name: 🚀 节点选择 (锁定纯净地区)
   type: select
   proxies:
+  - 🔒 🇩🇪 德国-其他 (固定纯净IP)
+  - ⚡ 🇩🇪 德国-其他 (防抖优选)
   - 🔒 🇩🇪 德国-法兰克福 (固定纯净IP)
   - ⚡ 🇩🇪 德国-法兰克福 (防抖优选)
+  - 🔒 🇬🇧 英国-伦敦 (固定纯净IP)
+  - ⚡ 🇬🇧 英国-伦敦 (防抖优选)
   - 🔒 🇭🇰 香港 (固定纯净IP)
   - ⚡ 🇭🇰 香港 (防抖优选)
   - 🔒 🇭🇰 香港-其他 (固定纯净IP)
@@ -3368,500 +4121,587 @@ proxy-groups:
   - ⚡ 🇺🇸 美国-洛杉矶 (防抖优选)
   - 🔒 🇺🇸 美国-芝加哥 (固定纯净IP)
   - ⚡ 🇺🇸 美国-芝加哥 (防抖优选)
-  - 🔒 🇺🇸 美国-阿什本 (固定纯净IP)
-  - ⚡ 🇺🇸 美国-阿什本 (防抖优选)
+  - 🔒 🇺🇸 美国-达拉斯 (固定纯净IP)
+  - ⚡ 🇺🇸 美国-达拉斯 (防抖优选)
   - DIRECT
-- name: 🔒 🇩🇪 德国-法兰克福 (固定纯净IP)
+- name: 🔒 🇩🇪 德国-其他 (固定纯净IP)
   type: fallback
   proxies: &id001
-  - 🇩🇪 德国-法兰克福-01 [纯净机房|410ms]
+  - 🇩🇪 德国-其他-01 [纯净机房|404ms]
   url: http://www.google.com/generate_204
   interval: 180
   lazy: false
-- name: ⚡ 🇩🇪 德国-法兰克福 (防抖优选)
+- name: ⚡ 🇩🇪 德国-其他 (防抖优选)
   type: url-test
   proxies: *id001
   url: http://www.google.com/generate_204
   interval: 600
   tolerance: 500
   lazy: false
-- name: 🔒 🇭🇰 香港 (固定纯净IP)
+- name: 🔒 🇩🇪 德国-法兰克福 (固定纯净IP)
   type: fallback
   proxies: &id002
-  - 🇭🇰 香港-01 [原生ISP|49ms]
-  - 🇭🇰 香港-02 [原生ISP|49ms]
-  - 🇭🇰 香港-03 [原生ISP|51ms]
-  - 🇭🇰 香港-04 [原生ISP|63ms]
-  - 🇭🇰 香港-05 [原生ISP|63ms]
-  - 🇭🇰 香港-06 [原生ISP|65ms]
-  - 🇭🇰 香港-07 [原生ISP|661ms]
-  - 🇭🇰 香港-08 [原生ISP|672ms]
-  - 🇭🇰 香港-09 [原生ISP|687ms]
-  - 🇭🇰 香港-10 [原生ISP|851ms]
-  - 🇭🇰 香港-11 [原生ISP|857ms]
-  - 🇭🇰 香港-12 [原生ISP|871ms]
-  - 🇭🇰 香港-13 [原生ISP|874ms]
-  - 🇭🇰 香港-14 [原生ISP|877ms]
-  - 🇭🇰 香港-15 [原生ISP|887ms]
-  - 🇭🇰 香港-16 [原生ISP|892ms]
-  - 🇭🇰 香港-17 [原生ISP|906ms]
-  - 🇭🇰 香港-18 [纯净机房|662ms]
-  - 🇭🇰 香港-19 [纯净机房|844ms]
-  - 🇭🇰 香港-20 [纯净机房|898ms]
-  - 🇭🇰 香港-21 [原生ISP|998ms]
-  - 🇭🇰 香港-22 [纯净机房|866ms]
-  - 🇭🇰 香港-23 [原生ISP|1257ms]
-  - 🇭🇰 香港-24 [纯净机房|1264ms]
-  - 🇭🇰 香港-25 [纯净机房|1246ms]
-  - 🇭🇰 香港-26 [纯净机房|1250ms]
-  - 🇭🇰 香港-27 [纯净机房|4263ms]
-  - 🇭🇰 香港-28 [原生ISP|5044ms]
+  - 🇩🇪 德国-法兰克福-01 [原生ISP|511ms]
+  - 🇩🇪 德国-法兰克福-02 [纯净机房|530ms]
+  - 🇩🇪 德国-法兰克福-03 [纯净机房|699ms]
   url: http://www.google.com/generate_204
   interval: 180
   lazy: false
-- name: ⚡ 🇭🇰 香港 (防抖优选)
+- name: ⚡ 🇩🇪 德国-法兰克福 (防抖优选)
   type: url-test
   proxies: *id002
   url: http://www.google.com/generate_204
   interval: 600
   tolerance: 500
   lazy: false
-- name: 🔒 🇭🇰 香港-其他 (固定纯净IP)
+- name: 🔒 🇬🇧 英国-伦敦 (固定纯净IP)
   type: fallback
   proxies: &id003
-  - 🇭🇰 香港-其他-01 [原生ISP|856ms]
-  - 🇭🇰 香港-其他-02 [原生ISP|864ms]
-  - 🇭🇰 香港-其他-03 [原生ISP|865ms]
-  - 🇭🇰 香港-其他-04 [原生ISP|915ms]
-  - 🇭🇰 香港-其他-05 [原生ISP|1197ms]
+  - 🇬🇧 英国-伦敦-01 [原生ISP|86ms]
+  - 🇬🇧 英国-伦敦-02 [原生ISP|90ms]
+  - 🇬🇧 英国-伦敦-03 [原生ISP|91ms]
+  - 🇬🇧 英国-伦敦-04 [原生ISP|91ms]
+  - 🇬🇧 英国-伦敦-05 [原生ISP|92ms]
+  - 🇬🇧 英国-伦敦-06 [原生ISP|98ms]
+  - 🇬🇧 英国-伦敦-07 [原生ISP|99ms]
+  - 🇬🇧 英国-伦敦-08 [原生ISP|100ms]
+  - 🇬🇧 英国-伦敦-09 [原生ISP|101ms]
+  - 🇬🇧 英国-伦敦-10 [原生ISP|102ms]
+  - 🇬🇧 英国-伦敦-11 [原生ISP|103ms]
+  - 🇬🇧 英国-伦敦-12 [原生ISP|104ms]
+  - 🇬🇧 英国-伦敦-13 [原生ISP|105ms]
+  - 🇬🇧 英国-伦敦-14 [原生ISP|105ms]
+  - 🇬🇧 英国-伦敦-15 [原生ISP|106ms]
+  - 🇬🇧 英国-伦敦-16 [原生ISP|106ms]
+  - 🇬🇧 英国-伦敦-17 [原生ISP|106ms]
+  - 🇬🇧 英国-伦敦-18 [原生ISP|108ms]
+  - 🇬🇧 英国-伦敦-19 [原生ISP|108ms]
+  - 🇬🇧 英国-伦敦-20 [原生ISP|109ms]
+  - 🇬🇧 英国-伦敦-21 [原生ISP|114ms]
+  - 🇬🇧 英国-伦敦-22 [原生ISP|114ms]
+  - 🇬🇧 英国-伦敦-23 [原生ISP|162ms]
   url: http://www.google.com/generate_204
   interval: 180
   lazy: false
-- name: ⚡ 🇭🇰 香港-其他 (防抖优选)
+- name: ⚡ 🇬🇧 英国-伦敦 (防抖优选)
   type: url-test
   proxies: *id003
   url: http://www.google.com/generate_204
   interval: 600
   tolerance: 500
   lazy: false
-- name: 🔒 🇯🇵 日本-东京 (固定纯净IP)
+- name: 🔒 🇭🇰 香港 (固定纯净IP)
   type: fallback
   proxies: &id004
-  - 🇯🇵 日本-东京-01 [原生ISP|499ms]
-  - 🇯🇵 日本-东京-02 [原生ISP|508ms]
-  - 🇯🇵 日本-东京-03 [原生ISP|502ms]
-  - 🇯🇵 日本-东京-04 [纯净机房|479ms]
-  - 🇯🇵 日本-东京-05 [纯净机房|486ms]
-  - 🇯🇵 日本-东京-06 [原生ISP|516ms]
-  - 🇯🇵 日本-东京-07 [纯净机房|493ms]
-  - 🇯🇵 日本-东京-08 [纯净机房|498ms]
-  - 🇯🇵 日本-东京-09 [原生ISP|650ms]
-  - 🇯🇵 日本-东京-10 [纯净机房|500ms]
-  - 🇯🇵 日本-东京-11 [纯净机房|504ms]
-  - 🇯🇵 日本-东京-12 [原生ISP|670ms]
-  - 🇯🇵 日本-东京-13 [原生ISP|680ms]
-  - 🇯🇵 日本-东京-14 [原生ISP|681ms]
-  - 🇯🇵 日本-东京-15 [纯净机房|482ms]
-  - 🇯🇵 日本-东京-16 [纯净机房|483ms]
-  - 🇯🇵 日本-东京-17 [纯净机房|484ms]
-  - 🇯🇵 日本-东京-18 [纯净机房|486ms]
-  - 🇯🇵 日本-东京-19 [纯净机房|486ms]
-  - 🇯🇵 日本-东京-20 [纯净机房|487ms]
-  - 🇯🇵 日本-东京-21 [纯净机房|491ms]
-  - 🇯🇵 日本-东京-22 [纯净机房|493ms]
-  - 🇯🇵 日本-东京-23 [纯净机房|493ms]
-  - 🇯🇵 日本-东京-24 [纯净机房|494ms]
-  - 🇯🇵 日本-东京-25 [纯净机房|496ms]
-  - 🇯🇵 日本-东京-26 [纯净机房|497ms]
-  - 🇯🇵 日本-东京-27 [纯净机房|498ms]
-  - 🇯🇵 日本-东京-28 [纯净机房|498ms]
-  - 🇯🇵 日本-东京-29 [纯净机房|498ms]
-  - 🇯🇵 日本-东京-30 [纯净机房|499ms]
-  - 🇯🇵 日本-东京-31 [纯净机房|500ms]
-  - 🇯🇵 日本-东京-32 [纯净机房|501ms]
-  - 🇯🇵 日本-东京-33 [纯净机房|504ms]
-  - 🇯🇵 日本-东京-34 [原生ISP|654ms]
-  - 🇯🇵 日本-东京-35 [纯净机房|505ms]
-  - 🇯🇵 日本-东京-36 [原生ISP|662ms]
-  - 🇯🇵 日本-东京-37 [纯净机房|633ms]
-  - 🇯🇵 日本-东京-38 [原生ISP|664ms]
-  - 🇯🇵 日本-东京-39 [原生ISP|665ms]
-  - 🇯🇵 日本-东京-40 [原生ISP|666ms]
-  - 🇯🇵 日本-东京-41 [原生ISP|667ms]
-  - 🇯🇵 日本-东京-42 [纯净机房|639ms]
-  - 🇯🇵 日本-东京-43 [纯净机房|646ms]
-  - 🇯🇵 日本-东京-44 [原生ISP|681ms]
-  - 🇯🇵 日本-东京-45 [纯净机房|652ms]
-  - 🇯🇵 日本-东京-46 [原生ISP|682ms]
-  - 🇯🇵 日本-东京-47 [原生ISP|682ms]
-  - 🇯🇵 日本-东京-48 [原生ISP|684ms]
-  - 🇯🇵 日本-东京-49 [原生ISP|690ms]
-  - 🇯🇵 日本-东京-50 [纯净机房|665ms]
-  - 🇯🇵 日本-东京-51 [纯净机房|665ms]
-  - 🇯🇵 日本-东京-52 [纯净机房|696ms]
-  - 🇯🇵 日本-东京-53 [纯净机房|703ms]
-  - 🇯🇵 日本-东京-54 [原生ISP|762ms]
-  - 🇯🇵 日本-东京-55 [纯净机房|656ms]
-  - 🇯🇵 日本-东京-56 [纯净机房|679ms]
-  - 🇯🇵 日本-东京-57 [原生ISP|830ms]
-  - 🇯🇵 日本-东京-58 [纯净机房|692ms]
-  - 🇯🇵 日本-东京-59 [纯净机房|693ms]
-  - 🇯🇵 日本-东京-60 [纯净机房|694ms]
-  - 🇯🇵 日本-东京-61 [原生ISP|850ms]
-  - 🇯🇵 日本-东京-62 [纯净机房|701ms]
-  - 🇯🇵 日本-东京-63 [原生ISP|884ms]
-  - 🇯🇵 日本-东京-64 [纯净机房|773ms]
-  - 🇯🇵 日本-东京-65 [纯净机房|922ms]
-  - 🇯🇵 日本-东京-66 [纯净机房|829ms]
-  - 🇯🇵 日本-东京-67 [纯净机房|918ms]
-  - 🇯🇵 日本-东京-68 [原生ISP|1068ms]
-  - 🇯🇵 日本-东京-69 [纯净机房|1106ms]
-  - 🇯🇵 日本-东京-70 [纯净机房|1133ms]
-  - 🇯🇵 日本-东京-71 [廉价机房|599ms]
-  - 🇯🇵 日本-东京-72 [纯净机房|1098ms]
-  - 🇯🇵 日本-东京-73 [纯净机房|3435ms]
+  - 🇭🇰 香港-01 [原生ISP|141ms]
+  - 🇭🇰 香港-02 [原生ISP|154ms]
+  - 🇭🇰 香港-03 [原生ISP|163ms]
+  - 🇭🇰 香港-04 [原生ISP|210ms]
+  - 🇭🇰 香港-05 [原生ISP|237ms]
+  - 🇭🇰 香港-06 [原生ISP|243ms]
+  - 🇭🇰 香港-07 [原生ISP|538ms]
+  - 🇭🇰 香港-08 [原生ISP|555ms]
+  - 🇭🇰 香港-09 [原生ISP|566ms]
+  - 🇭🇰 香港-10 [原生ISP|705ms]
+  - 🇭🇰 香港-11 [原生ISP|707ms]
+  - 🇭🇰 香港-12 [原生ISP|713ms]
+  - 🇭🇰 香港-13 [原生ISP|715ms]
+  - 🇭🇰 香港-14 [原生ISP|717ms]
+  - 🇭🇰 香港-15 [原生ISP|720ms]
+  - 🇭🇰 香港-16 [原生ISP|723ms]
+  - 🇭🇰 香港-17 [原生ISP|729ms]
+  - 🇭🇰 香港-18 [原生ISP|729ms]
+  - 🇭🇰 香港-19 [原生ISP|748ms]
+  - 🇭🇰 香港-20 [纯净机房|723ms]
+  - 🇭🇰 香港-21 [纯净机房|724ms]
+  - 🇭🇰 香港-22 [纯净机房|735ms]
+  - 🇭🇰 香港-23 [纯净机房|723ms]
+  - 🇭🇰 香港-24 [纯净机房|900ms]
+  - 🇭🇰 香港-25 [纯净机房|949ms]
+  - 🇭🇰 香港-26 [纯净机房|1483ms]
+  - 🇭🇰 香港-27 [纯净机房|1651ms]
+  - 🇭🇰 香港-28 [纯净机房|6228ms]
   url: http://www.google.com/generate_204
   interval: 180
   lazy: false
-- name: ⚡ 🇯🇵 日本-东京 (防抖优选)
+- name: ⚡ 🇭🇰 香港 (防抖优选)
   type: url-test
   proxies: *id004
   url: http://www.google.com/generate_204
   interval: 600
   tolerance: 500
   lazy: false
-- name: 🔒 🇯🇵 日本-大阪 (固定纯净IP)
+- name: 🔒 🇭🇰 香港-其他 (固定纯净IP)
   type: fallback
   proxies: &id005
-  - 🇯🇵 日本-大阪-01 [纯净机房|709ms]
-  - 🇯🇵 日本-大阪-02 [纯净机房|720ms]
-  - 🇯🇵 日本-大阪-03 [纯净机房|736ms]
-  - 🇯🇵 日本-大阪-04 [纯净机房|657ms]
+  - 🇭🇰 香港-其他-01 [原生ISP|746ms]
+  - 🇭🇰 香港-其他-02 [原生ISP|765ms]
+  - 🇭🇰 香港-其他-03 [原生ISP|770ms]
+  - 🇭🇰 香港-其他-04 [原生ISP|771ms]
+  - 🇭🇰 香港-其他-05 [纯净机房|714ms]
+  - 🇭🇰 香港-其他-06 [原生ISP|926ms]
+  - 🇭🇰 香港-其他-07 [纯净机房|1193ms]
+  - 🇭🇰 香港-其他-08 [原生ISP|1347ms]
   url: http://www.google.com/generate_204
   interval: 180
   lazy: false
-- name: ⚡ 🇯🇵 日本-大阪 (防抖优选)
+- name: ⚡ 🇭🇰 香港-其他 (防抖优选)
   type: url-test
   proxies: *id005
   url: http://www.google.com/generate_204
   interval: 600
   tolerance: 500
   lazy: false
-- name: 🔒 🇰🇷 韩国-首尔 (固定纯净IP)
+- name: 🔒 🇯🇵 日本-东京 (固定纯净IP)
   type: fallback
   proxies: &id006
-  - 🇰🇷 韩国-首尔-01 [纯净机房|545ms]
-  - 🇰🇷 韩国-首尔-02 [纯净机房|556ms]
-  - 🇰🇷 韩国-首尔-03 [原生ISP|780ms]
-  - 🇰🇷 韩国-首尔-04 [纯净机房|557ms]
-  - 🇰🇷 韩国-首尔-05 [纯净机房|722ms]
-  - 🇰🇷 韩国-首尔-06 [纯净机房|722ms]
-  - 🇰🇷 韩国-首尔-07 [纯净机房|727ms]
-  - 🇰🇷 韩国-首尔-08 [纯净机房|728ms]
-  - 🇰🇷 韩国-首尔-09 [纯净机房|730ms]
-  - 🇰🇷 韩国-首尔-10 [纯净机房|719ms]
-  - 🇰🇷 韩国-首尔-11 [纯净机房|724ms]
-  - 🇰🇷 韩国-首尔-12 [纯净机房|726ms]
-  - 🇰🇷 韩国-首尔-13 [纯净机房|726ms]
-  - 🇰🇷 韩国-首尔-14 [纯净机房|729ms]
-  - 🇰🇷 韩国-首尔-15 [纯净机房|731ms]
-  - 🇰🇷 韩国-首尔-16 [纯净机房|735ms]
-  - 🇰🇷 韩国-首尔-17 [廉价机房|546ms]
-  - 🇰🇷 韩国-首尔-18 [廉价机房|547ms]
-  - 🇰🇷 韩国-首尔-19 [廉价机房|725ms]
-  - 🇰🇷 韩国-首尔-20 [廉价机房|727ms]
-  - 🇰🇷 韩国-首尔-21 [廉价机房|730ms]
-  - 🇰🇷 韩国-首尔-22 [廉价机房|730ms]
-  - 🇰🇷 韩国-首尔-23 [廉价机房|731ms]
-  - 🇰🇷 韩国-首尔-24 [廉价机房|722ms]
-  - 🇰🇷 韩国-首尔-25 [廉价机房|729ms]
-  - 🇰🇷 韩国-首尔-26 [廉价机房|1268ms]
-  - 🇰🇷 韩国-首尔-27 [纯净机房|2478ms]
+  - 🇯🇵 日本-东京-01 [原生ISP|400ms]
+  - 🇯🇵 日本-东京-02 [原生ISP|404ms]
+  - 🇯🇵 日本-东京-03 [原生ISP|519ms]
+  - 🇯🇵 日本-东京-04 [原生ISP|399ms]
+  - 🇯🇵 日本-东京-05 [原生ISP|522ms]
+  - 🇯🇵 日本-东京-06 [原生ISP|523ms]
+  - 🇯🇵 日本-东京-07 [原生ISP|524ms]
+  - 🇯🇵 日本-东京-08 [原生ISP|407ms]
+  - 🇯🇵 日本-东京-09 [原生ISP|529ms]
+  - 🇯🇵 日本-东京-10 [原生ISP|416ms]
+  - 🇯🇵 日本-东京-11 [纯净机房|391ms]
+  - 🇯🇵 日本-东京-12 [纯净机房|399ms]
+  - 🇯🇵 日本-东京-13 [纯净机房|400ms]
+  - 🇯🇵 日本-东京-14 [纯净机房|404ms]
+  - 🇯🇵 日本-东京-15 [纯净机房|408ms]
+  - 🇯🇵 日本-东京-16 [纯净机房|408ms]
+  - 🇯🇵 日本-东京-17 [纯净机房|409ms]
+  - 🇯🇵 日本-东京-18 [纯净机房|410ms]
+  - 🇯🇵 日本-东京-19 [纯净机房|410ms]
+  - 🇯🇵 日本-东京-20 [纯净机房|411ms]
+  - 🇯🇵 日本-东京-21 [纯净机房|412ms]
+  - 🇯🇵 日本-东京-22 [纯净机房|413ms]
+  - 🇯🇵 日本-东京-23 [原生ISP|497ms]
+  - 🇯🇵 日本-东京-24 [原生ISP|512ms]
+  - 🇯🇵 日本-东京-25 [原生ISP|515ms]
+  - 🇯🇵 日本-东京-26 [原生ISP|516ms]
+  - 🇯🇵 日本-东京-27 [原生ISP|517ms]
+  - 🇯🇵 日本-东京-28 [原生ISP|519ms]
+  - 🇯🇵 日本-东京-29 [原生ISP|523ms]
+  - 🇯🇵 日本-东京-30 [原生ISP|525ms]
+  - 🇯🇵 日本-东京-31 [原生ISP|526ms]
+  - 🇯🇵 日本-东京-32 [原生ISP|529ms]
+  - 🇯🇵 日本-东京-33 [原生ISP|533ms]
+  - 🇯🇵 日本-东京-34 [原生ISP|535ms]
+  - 🇯🇵 日本-东京-35 [纯净机房|508ms]
+  - 🇯🇵 日本-东京-36 [纯净机房|514ms]
+  - 🇯🇵 日本-东京-37 [纯净机房|396ms]
+  - 🇯🇵 日本-东京-38 [纯净机房|398ms]
+  - 🇯🇵 日本-东京-39 [纯净机房|398ms]
+  - 🇯🇵 日本-东京-40 [纯净机房|398ms]
+  - 🇯🇵 日本-东京-41 [纯净机房|398ms]
+  - 🇯🇵 日本-东京-42 [纯净机房|399ms]
+  - 🇯🇵 日本-东京-43 [纯净机房|400ms]
+  - 🇯🇵 日本-东京-44 [纯净机房|401ms]
+  - 🇯🇵 日本-东京-45 [纯净机房|402ms]
+  - 🇯🇵 日本-东京-46 [纯净机房|402ms]
+  - 🇯🇵 日本-东京-47 [纯净机房|402ms]
+  - 🇯🇵 日本-东京-48 [纯净机房|405ms]
+  - 🇯🇵 日本-东京-49 [纯净机房|406ms]
+  - 🇯🇵 日本-东京-50 [纯净机房|406ms]
+  - 🇯🇵 日本-东京-51 [纯净机房|527ms]
+  - 🇯🇵 日本-东京-52 [纯净机房|407ms]
+  - 🇯🇵 日本-东京-53 [纯净机房|407ms]
+  - 🇯🇵 日本-东京-54 [纯净机房|408ms]
+  - 🇯🇵 日本-东京-55 [纯净机房|529ms]
+  - 🇯🇵 日本-东京-56 [纯净机房|409ms]
+  - 🇯🇵 日本-东京-57 [纯净机房|409ms]
+  - 🇯🇵 日本-东京-58 [纯净机房|409ms]
+  - 🇯🇵 日本-东京-59 [纯净机房|410ms]
+  - 🇯🇵 日本-东京-60 [纯净机房|410ms]
+  - 🇯🇵 日本-东京-61 [纯净机房|410ms]
+  - 🇯🇵 日本-东京-62 [纯净机房|411ms]
+  - 🇯🇵 日本-东京-63 [纯净机房|411ms]
+  - 🇯🇵 日本-东京-64 [纯净机房|411ms]
+  - 🇯🇵 日本-东京-65 [纯净机房|413ms]
+  - 🇯🇵 日本-东京-66 [纯净机房|413ms]
+  - 🇯🇵 日本-东京-67 [纯净机房|413ms]
+  - 🇯🇵 日本-东京-68 [纯净机房|416ms]
+  - 🇯🇵 日本-东京-69 [纯净机房|419ms]
+  - 🇯🇵 日本-东京-70 [纯净机房|428ms]
+  - 🇯🇵 日本-东京-71 [纯净机房|615ms]
+  - 🇯🇵 日本-东京-72 [纯净机房|518ms]
+  - 🇯🇵 日本-东京-73 [纯净机房|524ms]
+  - 🇯🇵 日本-东京-74 [纯净机房|562ms]
+  - 🇯🇵 日本-东京-75 [纯净机房|695ms]
+  - 🇯🇵 日本-东京-76 [纯净机房|576ms]
+  - 🇯🇵 日本-东京-77 [原生ISP|728ms]
+  - 🇯🇵 日本-东京-78 [纯净机房|705ms]
+  - 🇯🇵 日本-东京-79 [纯净机房|587ms]
+  - 🇯🇵 日本-东京-80 [纯净机房|612ms]
+  - 🇯🇵 日本-东京-81 [纯净机房|615ms]
+  - 🇯🇵 日本-东京-82 [纯净机房|632ms]
+  - 🇯🇵 日本-东京-83 [原生ISP|787ms]
+  - 🇯🇵 日本-东京-84 [原生ISP|799ms]
+  - 🇯🇵 日本-东京-85 [纯净机房|651ms]
+  - 🇯🇵 日本-东京-86 [纯净机房|831ms]
+  - 🇯🇵 日本-东京-87 [纯净机房|853ms]
+  - 🇯🇵 日本-东京-88 [纯净机房|857ms]
+  - 🇯🇵 日本-东京-89 [廉价机房|414ms]
+  - 🇯🇵 日本-东京-90 [廉价机房|470ms]
+  - 🇯🇵 日本-东京-91 [纯净机房|1444ms]
+  - 🇯🇵 日本-东京-92 [纯净机房|1412ms]
+  - 🇯🇵 日本-东京-93 [纯净机房|1892ms]
+  - 🇯🇵 日本-东京-94 [纯净机房|3573ms]
   url: http://www.google.com/generate_204
   interval: 180
   lazy: false
-- name: ⚡ 🇰🇷 韩国-首尔 (防抖优选)
+- name: ⚡ 🇯🇵 日本-东京 (防抖优选)
   type: url-test
   proxies: *id006
   url: http://www.google.com/generate_204
   interval: 600
   tolerance: 500
   lazy: false
-- name: 🔒 🇸🇬 新加坡 (固定纯净IP)
+- name: 🔒 🇯🇵 日本-大阪 (固定纯净IP)
   type: fallback
   proxies: &id007
-  - 🇸🇬 新加坡-01 [原生ISP|677ms]
-  - 🇸🇬 新加坡-02 [原生ISP|677ms]
-  - 🇸🇬 新加坡-03 [原生ISP|678ms]
-  - 🇸🇬 新加坡-04 [原生ISP|684ms]
-  - 🇸🇬 新加坡-05 [原生ISP|677ms]
-  - 🇸🇬 新加坡-06 [原生ISP|679ms]
-  - 🇸🇬 新加坡-07 [原生ISP|680ms]
-  - 🇸🇬 新加坡-08 [纯净机房|684ms]
-  - 🇸🇬 新加坡-09 [原生ISP|894ms]
-  - 🇸🇬 新加坡-10 [原生ISP|895ms]
-  - 🇸🇬 新加坡-11 [原生ISP|900ms]
-  - 🇸🇬 新加坡-12 [原生ISP|902ms]
-  - 🇸🇬 新加坡-13 [原生ISP|902ms]
-  - 🇸🇬 新加坡-14 [原生ISP|902ms]
-  - 🇸🇬 新加坡-15 [原生ISP|902ms]
-  - 🇸🇬 新加坡-16 [原生ISP|902ms]
-  - 🇸🇬 新加坡-17 [原生ISP|903ms]
-  - 🇸🇬 新加坡-18 [原生ISP|903ms]
-  - 🇸🇬 新加坡-19 [原生ISP|903ms]
-  - 🇸🇬 新加坡-20 [原生ISP|904ms]
-  - 🇸🇬 新加坡-21 [原生ISP|904ms]
-  - 🇸🇬 新加坡-22 [原生ISP|904ms]
-  - 🇸🇬 新加坡-23 [原生ISP|905ms]
-  - 🇸🇬 新加坡-24 [原生ISP|905ms]
-  - 🇸🇬 新加坡-25 [原生ISP|908ms]
-  - 🇸🇬 新加坡-26 [原生ISP|909ms]
-  - 🇸🇬 新加坡-27 [原生ISP|914ms]
-  - 🇸🇬 新加坡-28 [原生ISP|915ms]
-  - 🇸🇬 新加坡-29 [原生ISP|917ms]
-  - 🇸🇬 新加坡-30 [原生ISP|920ms]
-  - 🇸🇬 新加坡-31 [原生ISP|921ms]
-  - 🇸🇬 新加坡-32 [纯净机房|679ms]
-  - 🇸🇬 新加坡-33 [纯净机房|682ms]
-  - 🇸🇬 新加坡-34 [纯净机房|683ms]
-  - 🇸🇬 新加坡-35 [纯净机房|690ms]
-  - 🇸🇬 新加坡-36 [纯净机房|714ms]
-  - 🇸🇬 新加坡-37 [原生ISP|1002ms]
-  - 🇸🇬 新加坡-38 [原生ISP|894ms]
-  - 🇸🇬 新加坡-39 [原生ISP|896ms]
-  - 🇸🇬 新加坡-40 [原生ISP|897ms]
-  - 🇸🇬 新加坡-41 [原生ISP|898ms]
-  - 🇸🇬 新加坡-42 [原生ISP|900ms]
-  - 🇸🇬 新加坡-43 [原生ISP|901ms]
-  - 🇸🇬 新加坡-44 [原生ISP|901ms]
-  - 🇸🇬 新加坡-45 [原生ISP|902ms]
-  - 🇸🇬 新加坡-46 [原生ISP|902ms]
-  - 🇸🇬 新加坡-47 [原生ISP|903ms]
-  - 🇸🇬 新加坡-48 [原生ISP|905ms]
-  - 🇸🇬 新加坡-49 [原生ISP|906ms]
-  - 🇸🇬 新加坡-50 [原生ISP|907ms]
-  - 🇸🇬 新加坡-51 [原生ISP|907ms]
-  - 🇸🇬 新加坡-52 [原生ISP|907ms]
-  - 🇸🇬 新加坡-53 [原生ISP|909ms]
-  - 🇸🇬 新加坡-54 [原生ISP|912ms]
-  - 🇸🇬 新加坡-55 [原生ISP|1033ms]
-  - 🇸🇬 新加坡-56 [原生ISP|915ms]
-  - 🇸🇬 新加坡-57 [原生ISP|915ms]
-  - 🇸🇬 新加坡-58 [原生ISP|915ms]
-  - 🇸🇬 新加坡-59 [原生ISP|916ms]
-  - 🇸🇬 新加坡-60 [原生ISP|924ms]
-  - 🇸🇬 新加坡-61 [纯净机房|903ms]
-  - 🇸🇬 新加坡-62 [纯净机房|943ms]
-  - 🇸🇬 新加坡-63 [纯净机房|960ms]
-  - 🇸🇬 新加坡-64 [纯净机房|976ms]
-  - 🇸🇬 新加坡-65 [原生ISP|1132ms]
-  - 🇸🇬 新加坡-66 [纯净机房|901ms]
-  - 🇸🇬 新加坡-67 [纯净机房|906ms]
-  - 🇸🇬 新加坡-68 [纯净机房|911ms]
-  - 🇸🇬 新加坡-69 [纯净机房|916ms]
-  - 🇸🇬 新加坡-70 [纯净机房|1167ms]
-  - 🇸🇬 新加坡-71 [纯净机房|1229ms]
-  - 🇸🇬 新加坡-72 [纯净机房|1240ms]
-  - 🇸🇬 新加坡-73 [纯净机房|1148ms]
-  - 🇸🇬 新加坡-74 [原生ISP|1361ms]
-  - 🇸🇬 新加坡-75 [纯净机房|1359ms]
-  - 🇸🇬 新加坡-76 [纯净机房|1373ms]
-  - 🇸🇬 新加坡-77 [纯净机房|1373ms]
-  - 🇸🇬 新加坡-78 [纯净机房|1376ms]
-  - 🇸🇬 新加坡-79 [纯净机房|1261ms]
-  - 🇸🇬 新加坡-80 [纯净机房|1263ms]
-  - 🇸🇬 新加坡-81 [纯净机房|1392ms]
-  - 🇸🇬 新加坡-82 [纯净机房|1273ms]
-  - 🇸🇬 新加坡-83 [纯净机房|1394ms]
-  - 🇸🇬 新加坡-84 [纯净机房|1395ms]
-  - 🇸🇬 新加坡-85 [纯净机房|1397ms]
-  - 🇸🇬 新加坡-86 [纯净机房|1280ms]
-  - 🇸🇬 新加坡-87 [纯净机房|1409ms]
-  - 🇸🇬 新加坡-88 [纯净机房|1429ms]
-  - 🇸🇬 新加坡-89 [纯净机房|1431ms]
-  - 🇸🇬 新加坡-90 [纯净机房|1439ms]
-  - 🇸🇬 新加坡-91 [纯净机房|1497ms]
-  - 🇸🇬 新加坡-92 [纯净机房|1500ms]
-  - 🇸🇬 新加坡-93 [廉价机房|910ms]
-  - 🇸🇬 新加坡-94 [纯净机房|1401ms]
-  - 🇸🇬 新加坡-95 [纯净机房|1407ms]
-  - 🇸🇬 新加坡-96 [纯净机房|1409ms]
-  - 🇸🇬 新加坡-97 [纯净机房|1583ms]
-  - 🇸🇬 新加坡-98 [廉价机房|1038ms]
-  - 🇸🇬 新加坡-99 [纯净机房|1648ms]
-  - 🇸🇬 新加坡-100 [纯净机房|1716ms]
-  - 🇸🇬 新加坡-101 [廉价机房|1140ms]
-  - 🇸🇬 新加坡-102 [纯净机房|1951ms]
-  - 🇸🇬 新加坡-103 [原生ISP|2594ms]
-  - 🇸🇬 新加坡-104 [纯净机房|2832ms]
-  - 🇸🇬 新加坡-105 [纯净机房|2738ms]
-  - 🇸🇬 新加坡-106 [原生ISP|3190ms]
-  - 🇸🇬 新加坡-107 [纯净机房|3635ms]
+  - 🇯🇵 日本-大阪-01 [纯净机房|529ms]
+  - 🇯🇵 日本-大阪-02 [纯净机房|537ms]
+  - 🇯🇵 日本-大阪-03 [纯净机房|542ms]
+  - 🇯🇵 日本-大阪-04 [纯净机房|562ms]
+  - 🇯🇵 日本-大阪-05 [纯净机房|563ms]
+  - 🇯🇵 日本-大阪-06 [纯净机房|531ms]
   url: http://www.google.com/generate_204
   interval: 180
   lazy: false
-- name: ⚡ 🇸🇬 新加坡 (防抖优选)
+- name: ⚡ 🇯🇵 日本-大阪 (防抖优选)
   type: url-test
   proxies: *id007
   url: http://www.google.com/generate_204
   interval: 600
   tolerance: 500
   lazy: false
-- name: 🔒 🇹🇼 台湾-台北 (固定纯净IP)
+- name: 🔒 🇰🇷 韩国-首尔 (固定纯净IP)
   type: fallback
   proxies: &id008
-  - 🇹🇼 台湾-台北-01 [原生ISP|576ms]
-  - 🇹🇼 台湾-台北-02 [原生ISP|580ms]
-  - 🇹🇼 台湾-台北-03 [原生ISP|821ms]
-  - 🇹🇼 台湾-台北-04 [原生ISP|743ms]
-  - 🇹🇼 台湾-台北-05 [原生ISP|746ms]
-  - 🇹🇼 台湾-台北-06 [原生ISP|746ms]
-  - 🇹🇼 台湾-台北-07 [原生ISP|747ms]
-  - 🇹🇼 台湾-台北-08 [纯净机房|778ms]
-  - 🇹🇼 台湾-台北-09 [原生ISP|829ms]
+  - 🇰🇷 韩国-首尔-01 [原生ISP|641ms]
+  - 🇰🇷 韩国-首尔-02 [纯净机房|467ms]
+  - 🇰🇷 韩国-首尔-03 [纯净机房|593ms]
+  - 🇰🇷 韩国-首尔-04 [纯净机房|593ms]
+  - 🇰🇷 韩国-首尔-05 [纯净机房|597ms]
+  - 🇰🇷 韩国-首尔-06 [纯净机房|601ms]
+  - 🇰🇷 韩国-首尔-07 [纯净机房|602ms]
+  - 🇰🇷 韩国-首尔-08 [纯净机房|589ms]
+  - 🇰🇷 韩国-首尔-09 [纯净机房|607ms]
+  - 🇰🇷 韩国-首尔-10 [纯净机房|610ms]
+  - 🇰🇷 韩国-首尔-11 [纯净机房|615ms]
+  - 🇰🇷 韩国-首尔-12 [纯净机房|663ms]
+  - 🇰🇷 韩国-首尔-13 [纯净机房|667ms]
+  - 🇰🇷 韩国-首尔-14 [纯净机房|817ms]
+  - 🇰🇷 韩国-首尔-15 [纯净机房|777ms]
+  - 🇰🇷 韩国-首尔-16 [廉价机房|453ms]
+  - 🇰🇷 韩国-首尔-17 [廉价机房|479ms]
+  - 🇰🇷 韩国-首尔-18 [廉价机房|590ms]
+  - 🇰🇷 韩国-首尔-19 [廉价机房|592ms]
+  - 🇰🇷 韩国-首尔-20 [廉价机房|605ms]
+  - 🇰🇷 韩国-首尔-21 [廉价机房|612ms]
+  - 🇰🇷 韩国-首尔-22 [廉价机房|624ms]
+  - 🇰🇷 韩国-首尔-23 [廉价机房|584ms]
+  - 🇰🇷 韩国-首尔-24 [廉价机房|620ms]
+  - 🇰🇷 韩国-首尔-25 [纯净机房|1633ms]
+  - 🇰🇷 韩国-首尔-26 [廉价机房|1159ms]
   url: http://www.google.com/generate_204
   interval: 180
   lazy: false
-- name: ⚡ 🇹🇼 台湾-台北 (防抖优选)
+- name: ⚡ 🇰🇷 韩国-首尔 (防抖优选)
   type: url-test
   proxies: *id008
   url: http://www.google.com/generate_204
   interval: 600
   tolerance: 500
   lazy: false
-- name: 🔒 🇺🇸 美国-其他 (固定纯净IP)
+- name: 🔒 🇸🇬 新加坡 (固定纯净IP)
   type: fallback
   proxies: &id009
-  - 🇺🇸 美国-其他-01 [原生ISP|31ms]
-  - 🇺🇸 美国-其他-02 [原生ISP|31ms]
-  - 🇺🇸 美国-其他-03 [原生ISP|55ms]
-  - 🇺🇸 美国-其他-04 [原生ISP|28ms]
-  - 🇺🇸 美国-其他-05 [原生ISP|33ms]
-  - 🇺🇸 美国-其他-06 [原生ISP|36ms]
-  - 🇺🇸 美国-其他-07 [原生ISP|36ms]
-  - 🇺🇸 美国-其他-08 [原生ISP|36ms]
-  - 🇺🇸 美国-其他-09 [原生ISP|37ms]
-  - 🇺🇸 美国-其他-10 [原生ISP|41ms]
-  - 🇺🇸 美国-其他-11 [原生ISP|42ms]
-  - 🇺🇸 美国-其他-12 [原生ISP|43ms]
-  - 🇺🇸 美国-其他-13 [原生ISP|44ms]
-  - 🇺🇸 美国-其他-14 [原生ISP|46ms]
-  - 🇺🇸 美国-其他-15 [原生ISP|48ms]
-  - 🇺🇸 美国-其他-16 [原生ISP|51ms]
-  - 🇺🇸 美国-其他-17 [纯净机房|27ms]
-  - 🇺🇸 美国-其他-18 [纯净机房|32ms]
-  - 🇺🇸 美国-其他-19 [原生ISP|63ms]
-  - 🇺🇸 美国-其他-20 [纯净机房|34ms]
-  - 🇺🇸 美国-其他-21 [纯净机房|37ms]
-  - 🇺🇸 美国-其他-22 [纯净机房|38ms]
-  - 🇺🇸 美国-其他-23 [纯净机房|42ms]
-  - 🇺🇸 美国-其他-24 [纯净机房|44ms]
-  - 🇺🇸 美国-其他-25 [纯净机房|51ms]
-  - 🇺🇸 美国-其他-26 [纯净机房|28ms]
-  - 🇺🇸 美国-其他-27 [纯净机房|28ms]
-  - 🇺🇸 美国-其他-28 [纯净机房|30ms]
-  - 🇺🇸 美国-其他-29 [纯净机房|32ms]
-  - 🇺🇸 美国-其他-30 [纯净机房|34ms]
-  - 🇺🇸 美国-其他-31 [纯净机房|35ms]
-  - 🇺🇸 美国-其他-32 [纯净机房|37ms]
-  - 🇺🇸 美国-其他-33 [纯净机房|38ms]
-  - 🇺🇸 美国-其他-34 [纯净机房|51ms]
-  - 🇺🇸 美国-其他-35 [原生ISP|303ms]
-  - 🇺🇸 美国-其他-36 [原生ISP|1064ms]
-  - 🇺🇸 美国-其他-37 [纯净机房|999ms]
-  - 🇺🇸 美国-其他-38 [纯净机房|1391ms]
-  - 🇺🇸 美国-其他-39 [原生ISP|2027ms]
-  - 🇺🇸 美国-其他-40 [纯净机房|2007ms]
-  - 🇺🇸 美国-其他-41 [纯净机房|3418ms]
-  - 🇺🇸 美国-其他-42 [原生ISP|3614ms]
-  - 🇺🇸 美国-其他-43 [纯净机房|4246ms]
+  - 🇸🇬 新加坡-01 [原生ISP|584ms]
+  - 🇸🇬 新加坡-02 [原生ISP|588ms]
+  - 🇸🇬 新加坡-03 [原生ISP|589ms]
+  - 🇸🇬 新加坡-04 [原生ISP|589ms]
+  - 🇸🇬 新加坡-05 [原生ISP|601ms]
+  - 🇸🇬 新加坡-06 [原生ISP|595ms]
+  - 🇸🇬 新加坡-07 [原生ISP|596ms]
+  - 🇸🇬 新加坡-08 [原生ISP|604ms]
+  - 🇸🇬 新加坡-09 [纯净机房|596ms]
+  - 🇸🇬 新加坡-10 [原生ISP|630ms]
+  - 🇸🇬 新加坡-11 [原生ISP|760ms]
+  - 🇸🇬 新加坡-12 [原生ISP|765ms]
+  - 🇸🇬 新加坡-13 [原生ISP|772ms]
+  - 🇸🇬 新加坡-14 [原生ISP|773ms]
+  - 🇸🇬 新加坡-15 [原生ISP|774ms]
+  - 🇸🇬 新加坡-16 [原生ISP|775ms]
+  - 🇸🇬 新加坡-17 [原生ISP|777ms]
+  - 🇸🇬 新加坡-18 [原生ISP|777ms]
+  - 🇸🇬 新加坡-19 [原生ISP|781ms]
+  - 🇸🇬 新加坡-20 [原生ISP|781ms]
+  - 🇸🇬 新加坡-21 [原生ISP|783ms]
+  - 🇸🇬 新加坡-22 [原生ISP|783ms]
+  - 🇸🇬 新加坡-23 [原生ISP|783ms]
+  - 🇸🇬 新加坡-24 [原生ISP|784ms]
+  - 🇸🇬 新加坡-25 [原生ISP|785ms]
+  - 🇸🇬 新加坡-26 [原生ISP|785ms]
+  - 🇸🇬 新加坡-27 [原生ISP|787ms]
+  - 🇸🇬 新加坡-28 [原生ISP|788ms]
+  - 🇸🇬 新加坡-29 [原生ISP|788ms]
+  - 🇸🇬 新加坡-30 [原生ISP|789ms]
+  - 🇸🇬 新加坡-31 [原生ISP|790ms]
+  - 🇸🇬 新加坡-32 [原生ISP|804ms]
+  - 🇸🇬 新加坡-33 [原生ISP|830ms]
+  - 🇸🇬 新加坡-34 [纯净机房|601ms]
+  - 🇸🇬 新加坡-35 [纯净机房|602ms]
+  - 🇸🇬 新加坡-36 [纯净机房|606ms]
+  - 🇸🇬 新加坡-37 [原生ISP|766ms]
+  - 🇸🇬 新加坡-38 [原生ISP|768ms]
+  - 🇸🇬 新加坡-39 [原生ISP|768ms]
+  - 🇸🇬 新加坡-40 [原生ISP|776ms]
+  - 🇸🇬 新加坡-41 [原生ISP|776ms]
+  - 🇸🇬 新加坡-42 [原生ISP|778ms]
+  - 🇸🇬 新加坡-43 [原生ISP|780ms]
+  - 🇸🇬 新加坡-44 [原生ISP|780ms]
+  - 🇸🇬 新加坡-45 [原生ISP|781ms]
+  - 🇸🇬 新加坡-46 [原生ISP|781ms]
+  - 🇸🇬 新加坡-47 [原生ISP|783ms]
+  - 🇸🇬 新加坡-48 [纯净机房|636ms]
+  - 🇸🇬 新加坡-49 [原生ISP|788ms]
+  - 🇸🇬 新加坡-50 [原生ISP|788ms]
+  - 🇸🇬 新加坡-51 [原生ISP|789ms]
+  - 🇸🇬 新加坡-52 [原生ISP|790ms]
+  - 🇸🇬 新加坡-53 [原生ISP|791ms]
+  - 🇸🇬 新加坡-54 [原生ISP|791ms]
+  - 🇸🇬 新加坡-55 [原生ISP|793ms]
+  - 🇸🇬 新加坡-56 [原生ISP|793ms]
+  - 🇸🇬 新加坡-57 [原生ISP|793ms]
+  - 🇸🇬 新加坡-58 [原生ISP|794ms]
+  - 🇸🇬 新加坡-59 [原生ISP|794ms]
+  - 🇸🇬 新加坡-60 [原生ISP|800ms]
+  - 🇸🇬 新加坡-61 [纯净机房|775ms]
+  - 🇸🇬 新加坡-62 [纯净机房|663ms]
+  - 🇸🇬 新加坡-63 [纯净机房|785ms]
+  - 🇸🇬 新加坡-64 [原生ISP|954ms]
+  - 🇸🇬 新加坡-65 [纯净机房|806ms]
+  - 🇸🇬 新加坡-66 [纯净机房|810ms]
+  - 🇸🇬 新加坡-67 [纯净机房|811ms]
+  - 🇸🇬 新加坡-68 [纯净机房|841ms]
+  - 🇸🇬 新加坡-69 [纯净机房|776ms]
+  - 🇸🇬 新加坡-70 [纯净机房|782ms]
+  - 🇸🇬 新加坡-71 [纯净机房|790ms]
+  - 🇸🇬 新加坡-72 [纯净机房|793ms]
+  - 🇸🇬 新加坡-73 [纯净机房|984ms]
+  - 🇸🇬 新加坡-74 [纯净机房|1144ms]
+  - 🇸🇬 新加坡-75 [纯净机房|1156ms]
+  - 🇸🇬 新加坡-76 [纯净机房|1158ms]
+  - 🇸🇬 新加坡-77 [纯净机房|1160ms]
+  - 🇸🇬 新加坡-78 [纯净机房|1161ms]
+  - 🇸🇬 新加坡-79 [纯净机房|1167ms]
+  - 🇸🇬 新加坡-80 [纯净机房|1167ms]
+  - 🇸🇬 新加坡-81 [纯净机房|1169ms]
+  - 🇸🇬 新加坡-82 [纯净机房|1053ms]
+  - 🇸🇬 新加坡-83 [纯净机房|1180ms]
+  - 🇸🇬 新加坡-84 [纯净机房|1182ms]
+  - 🇸🇬 新加坡-85 [纯净机房|1189ms]
+  - 🇸🇬 新加坡-86 [纯净机房|1209ms]
+  - 🇸🇬 新加坡-87 [纯净机房|1222ms]
+  - 🇸🇬 新加坡-88 [纯净机房|1136ms]
+  - 🇸🇬 新加坡-89 [纯净机房|1147ms]
+  - 🇸🇬 新加坡-90 [纯净机房|1148ms]
+  - 🇸🇬 新加坡-91 [廉价机房|669ms]
+  - 🇸🇬 新加坡-92 [纯净机房|1275ms]
+  - 🇸🇬 新加坡-93 [纯净机房|1158ms]
+  - 🇸🇬 新加坡-94 [纯净机房|1165ms]
+  - 🇸🇬 新加坡-95 [纯净机房|1181ms]
+  - 🇸🇬 新加坡-96 [纯净机房|1182ms]
+  - 🇸🇬 新加坡-97 [纯净机房|1304ms]
+  - 🇸🇬 新加坡-98 [纯净机房|1322ms]
+  - 🇸🇬 新加坡-99 [纯净机房|1350ms]
+  - 🇸🇬 新加坡-100 [纯净机房|1240ms]
+  - 🇸🇬 新加坡-101 [廉价机房|839ms]
+  - 🇸🇬 新加坡-102 [廉价机房|870ms]
+  - 🇸🇬 新加坡-103 [原生ISP|1622ms]
+  - 🇸🇬 新加坡-104 [纯净机房|1524ms]
+  - 🇸🇬 新加坡-105 [纯净机房|3669ms]
   url: http://www.google.com/generate_204
   interval: 180
   lazy: false
-- name: ⚡ 🇺🇸 美国-其他 (防抖优选)
+- name: ⚡ 🇸🇬 新加坡 (防抖优选)
   type: url-test
   proxies: *id009
   url: http://www.google.com/generate_204
   interval: 600
   tolerance: 500
   lazy: false
-- name: 🔒 🇺🇸 美国-洛杉矶 (固定纯净IP)
+- name: 🔒 🇹🇼 台湾-台北 (固定纯净IP)
   type: fallback
   proxies: &id010
-  - 🇺🇸 美国-洛杉矶-01 [纯净机房|947ms]
+  - 🇹🇼 台湾-台北-01 [原生ISP|472ms]
+  - 🇹🇼 台湾-台北-02 [原生ISP|489ms]
+  - 🇹🇼 台湾-台北-03 [原生ISP|690ms]
+  - 🇹🇼 台湾-台北-04 [原生ISP|602ms]
+  - 🇹🇼 台湾-台北-05 [原生ISP|613ms]
+  - 🇹🇼 台湾-台北-06 [原生ISP|619ms]
+  - 🇹🇼 台湾-台北-07 [原生ISP|624ms]
+  - 🇹🇼 台湾-台北-08 [原生ISP|681ms]
+  - 🇹🇼 台湾-台北-09 [纯净机房|668ms]
   url: http://www.google.com/generate_204
   interval: 180
   lazy: false
-- name: ⚡ 🇺🇸 美国-洛杉矶 (防抖优选)
+- name: ⚡ 🇹🇼 台湾-台北 (防抖优选)
   type: url-test
   proxies: *id010
   url: http://www.google.com/generate_204
   interval: 600
   tolerance: 500
   lazy: false
-- name: 🔒 🇺🇸 美国-芝加哥 (固定纯净IP)
+- name: 🔒 🇺🇸 美国-其他 (固定纯净IP)
   type: fallback
   proxies: &id011
-  - 🇺🇸 美国-芝加哥-01 [纯净机房|1325ms]
-  - 🇺🇸 美国-芝加哥-02 [纯净机房|4073ms]
-  - 🇺🇸 美国-芝加哥-03 [纯净机房|6027ms]
+  - 🇺🇸 美国-其他-01 [纯净机房|94ms]
+  - 🇺🇸 美国-其他-02 [纯净机房|103ms]
+  - 🇺🇸 美国-其他-03 [纯净机房|103ms]
+  - 🇺🇸 美国-其他-04 [纯净机房|105ms]
+  - 🇺🇸 美国-其他-05 [纯净机房|105ms]
+  - 🇺🇸 美国-其他-06 [纯净机房|106ms]
+  - 🇺🇸 美国-其他-07 [纯净机房|107ms]
+  - 🇺🇸 美国-其他-08 [纯净机房|108ms]
+  - 🇺🇸 美国-其他-09 [纯净机房|108ms]
+  - 🇺🇸 美国-其他-10 [纯净机房|108ms]
+  - 🇺🇸 美国-其他-11 [纯净机房|109ms]
+  - 🇺🇸 美国-其他-12 [纯净机房|109ms]
+  - 🇺🇸 美国-其他-13 [纯净机房|110ms]
+  - 🇺🇸 美国-其他-14 [纯净机房|111ms]
+  - 🇺🇸 美国-其他-15 [纯净机房|111ms]
+  - 🇺🇸 美国-其他-16 [纯净机房|112ms]
+  - 🇺🇸 美国-其他-17 [纯净机房|114ms]
+  - 🇺🇸 美国-其他-18 [纯净机房|114ms]
+  - 🇺🇸 美国-其他-19 [纯净机房|115ms]
+  - 🇺🇸 美国-其他-20 [纯净机房|122ms]
+  - 🇺🇸 美国-其他-21 [纯净机房|123ms]
+  - 🇺🇸 美国-其他-22 [纯净机房|123ms]
+  - 🇺🇸 美国-其他-23 [纯净机房|124ms]
+  - 🇺🇸 美国-其他-24 [纯净机房|127ms]
+  - 🇺🇸 美国-其他-25 [纯净机房|130ms]
+  - 🇺🇸 美国-其他-26 [纯净机房|131ms]
+  - 🇺🇸 美国-其他-27 [纯净机房|131ms]
+  - 🇺🇸 美国-其他-28 [纯净机房|134ms]
+  - 🇺🇸 美国-其他-29 [纯净机房|134ms]
+  - 🇺🇸 美国-其他-30 [纯净机房|135ms]
+  - 🇺🇸 美国-其他-31 [纯净机房|139ms]
+  - 🇺🇸 美国-其他-32 [纯净机房|144ms]
+  - 🇺🇸 美国-其他-33 [纯净机房|171ms]
+  - 🇺🇸 美国-其他-34 [纯净机房|105ms]
+  - 🇺🇸 美国-其他-35 [纯净机房|106ms]
+  - 🇺🇸 美国-其他-36 [纯净机房|106ms]
+  - 🇺🇸 美国-其他-37 [纯净机房|106ms]
+  - 🇺🇸 美国-其他-38 [纯净机房|107ms]
+  - 🇺🇸 美国-其他-39 [纯净机房|109ms]
+  - 🇺🇸 美国-其他-40 [纯净机房|116ms]
+  - 🇺🇸 美国-其他-41 [纯净机房|119ms]
+  - 🇺🇸 美国-其他-42 [纯净机房|119ms]
+  - 🇺🇸 美国-其他-43 [纯净机房|132ms]
+  - 🇺🇸 美国-其他-44 [纯净机房|138ms]
   url: http://www.google.com/generate_204
   interval: 180
   lazy: false
-- name: ⚡ 🇺🇸 美国-芝加哥 (防抖优选)
+- name: ⚡ 🇺🇸 美国-其他 (防抖优选)
   type: url-test
   proxies: *id011
   url: http://www.google.com/generate_204
   interval: 600
   tolerance: 500
   lazy: false
-- name: 🔒 🇺🇸 美国-阿什本 (固定纯净IP)
+- name: 🔒 🇺🇸 美国-洛杉矶 (固定纯净IP)
   type: fallback
   proxies: &id012
-  - 🇺🇸 美国-阿什本-01 [原生ISP|28ms]
-  - 🇺🇸 美国-阿什本-02 [原生ISP|33ms]
-  - 🇺🇸 美国-阿什本-03 [原生ISP|32ms]
-  - 🇺🇸 美国-阿什本-04 [原生ISP|37ms]
-  - 🇺🇸 美国-阿什本-05 [纯净机房|30ms]
-  - 🇺🇸 美国-阿什本-06 [纯净机房|33ms]
-  - 🇺🇸 美国-阿什本-07 [纯净机房|35ms]
-  - 🇺🇸 美国-阿什本-08 [纯净机房|35ms]
-  - 🇺🇸 美国-阿什本-09 [纯净机房|37ms]
-  - 🇺🇸 美国-阿什本-10 [纯净机房|54ms]
-  - 🇺🇸 美国-阿什本-11 [纯净机房|54ms]
-  - 🇺🇸 美国-阿什本-12 [纯净机房|29ms]
-  - 🇺🇸 美国-阿什本-13 [纯净机房|29ms]
-  - 🇺🇸 美国-阿什本-14 [纯净机房|29ms]
-  - 🇺🇸 美国-阿什本-15 [纯净机房|31ms]
-  - 🇺🇸 美国-阿什本-16 [纯净机房|32ms]
-  - 🇺🇸 美国-阿什本-17 [纯净机房|32ms]
-  - 🇺🇸 美国-阿什本-18 [纯净机房|33ms]
-  - 🇺🇸 美国-阿什本-19 [纯净机房|36ms]
-  - 🇺🇸 美国-阿什本-20 [纯净机房|36ms]
-  - 🇺🇸 美国-阿什本-21 [纯净机房|38ms]
-  - 🇺🇸 美国-阿什本-22 [纯净机房|40ms]
-  - 🇺🇸 美国-阿什本-23 [纯净机房|40ms]
-  - 🇺🇸 美国-阿什本-24 [纯净机房|40ms]
-  - 🇺🇸 美国-阿什本-25 [纯净机房|40ms]
-  - 🇺🇸 美国-阿什本-26 [纯净机房|41ms]
-  - 🇺🇸 美国-阿什本-27 [纯净机房|42ms]
-  - 🇺🇸 美国-阿什本-28 [纯净机房|42ms]
-  - 🇺🇸 美国-阿什本-29 [纯净机房|42ms]
-  - 🇺🇸 美国-阿什本-30 [纯净机房|43ms]
-  - 🇺🇸 美国-阿什本-31 [纯净机房|44ms]
-  - 🇺🇸 美国-阿什本-32 [纯净机房|44ms]
-  - 🇺🇸 美国-阿什本-33 [纯净机房|45ms]
-  - 🇺🇸 美国-阿什本-34 [纯净机房|46ms]
-  - 🇺🇸 美国-阿什本-35 [纯净机房|47ms]
-  - 🇺🇸 美国-阿什本-36 [纯净机房|49ms]
-  - 🇺🇸 美国-阿什本-37 [纯净机房|52ms]
-  - 🇺🇸 美国-阿什本-38 [纯净机房|63ms]
+  - 🇺🇸 美国-洛杉矶-01 [纯净机房|87ms]
+  - 🇺🇸 美国-洛杉矶-02 [纯净机房|91ms]
+  - 🇺🇸 美国-洛杉矶-03 [纯净机房|93ms]
+  - 🇺🇸 美国-洛杉矶-04 [纯净机房|96ms]
+  - 🇺🇸 美国-洛杉矶-05 [纯净机房|98ms]
+  - 🇺🇸 美国-洛杉矶-06 [纯净机房|99ms]
+  - 🇺🇸 美国-洛杉矶-07 [纯净机房|101ms]
+  - 🇺🇸 美国-洛杉矶-08 [纯净机房|101ms]
+  - 🇺🇸 美国-洛杉矶-09 [纯净机房|103ms]
+  - 🇺🇸 美国-洛杉矶-10 [纯净机房|104ms]
+  - 🇺🇸 美国-洛杉矶-11 [纯净机房|105ms]
+  - 🇺🇸 美国-洛杉矶-12 [纯净机房|107ms]
+  - 🇺🇸 美国-洛杉矶-13 [纯净机房|108ms]
+  - 🇺🇸 美国-洛杉矶-14 [纯净机房|108ms]
+  - 🇺🇸 美国-洛杉矶-15 [纯净机房|109ms]
+  - 🇺🇸 美国-洛杉矶-16 [纯净机房|109ms]
+  - 🇺🇸 美国-洛杉矶-17 [纯净机房|110ms]
+  - 🇺🇸 美国-洛杉矶-18 [纯净机房|110ms]
+  - 🇺🇸 美国-洛杉矶-19 [纯净机房|114ms]
+  - 🇺🇸 美国-洛杉矶-20 [纯净机房|115ms]
+  - 🇺🇸 美国-洛杉矶-21 [纯净机房|91ms]
+  - 🇺🇸 美国-洛杉矶-22 [纯净机房|98ms]
+  - 🇺🇸 美国-洛杉矶-23 [纯净机房|101ms]
+  - 🇺🇸 美国-洛杉矶-24 [纯净机房|104ms]
+  - 🇺🇸 美国-洛杉矶-25 [纯净机房|104ms]
+  - 🇺🇸 美国-洛杉矶-26 [纯净机房|105ms]
+  - 🇺🇸 美国-洛杉矶-27 [纯净机房|105ms]
+  - 🇺🇸 美国-洛杉矶-28 [纯净机房|105ms]
+  - 🇺🇸 美国-洛杉矶-29 [纯净机房|107ms]
+  - 🇺🇸 美国-洛杉矶-30 [纯净机房|107ms]
+  - 🇺🇸 美国-洛杉矶-31 [纯净机房|107ms]
+  - 🇺🇸 美国-洛杉矶-32 [纯净机房|111ms]
+  - 🇺🇸 美国-洛杉矶-33 [纯净机房|111ms]
+  - 🇺🇸 美国-洛杉矶-34 [纯净机房|111ms]
+  - 🇺🇸 美国-洛杉矶-35 [纯净机房|113ms]
+  - 🇺🇸 美国-洛杉矶-36 [纯净机房|113ms]
+  - 🇺🇸 美国-洛杉矶-37 [纯净机房|114ms]
+  - 🇺🇸 美国-洛杉矶-38 [纯净机房|115ms]
+  - 🇺🇸 美国-洛杉矶-39 [纯净机房|115ms]
+  - 🇺🇸 美国-洛杉矶-40 [纯净机房|116ms]
+  - 🇺🇸 美国-洛杉矶-41 [纯净机房|116ms]
+  - 🇺🇸 美国-洛杉矶-42 [纯净机房|116ms]
+  - 🇺🇸 美国-洛杉矶-43 [纯净机房|117ms]
+  - 🇺🇸 美国-洛杉矶-44 [纯净机房|118ms]
+  - 🇺🇸 美国-洛杉矶-45 [纯净机房|118ms]
+  - 🇺🇸 美国-洛杉矶-46 [纯净机房|121ms]
+  - 🇺🇸 美国-洛杉矶-47 [纯净机房|122ms]
+  - 🇺🇸 美国-洛杉矶-48 [纯净机房|339ms]
+  - 🇺🇸 美国-洛杉矶-49 [纯净机房|870ms]
   url: http://www.google.com/generate_204
   interval: 180
   lazy: false
-- name: ⚡ 🇺🇸 美国-阿什本 (防抖优选)
+- name: ⚡ 🇺🇸 美国-洛杉矶 (防抖优选)
   type: url-test
   proxies: *id012
+  url: http://www.google.com/generate_204
+  interval: 600
+  tolerance: 500
+  lazy: false
+- name: 🔒 🇺🇸 美国-芝加哥 (固定纯净IP)
+  type: fallback
+  proxies: &id013
+  - 🇺🇸 美国-芝加哥-01 [纯净机房|315ms]
+  - 🇺🇸 美国-芝加哥-02 [纯净机房|359ms]
+  url: http://www.google.com/generate_204
+  interval: 180
+  lazy: false
+- name: ⚡ 🇺🇸 美国-芝加哥 (防抖优选)
+  type: url-test
+  proxies: *id013
+  url: http://www.google.com/generate_204
+  interval: 600
+  tolerance: 500
+  lazy: false
+- name: 🔒 🇺🇸 美国-达拉斯 (固定纯净IP)
+  type: fallback
+  proxies: &id014
+  - 🇺🇸 美国-达拉斯-01 [纯净机房|103ms]
+  - 🇺🇸 美国-达拉斯-02 [纯净机房|116ms]
+  url: http://www.google.com/generate_204
+  interval: 180
+  lazy: false
+- name: ⚡ 🇺🇸 美国-达拉斯 (防抖优选)
+  type: url-test
+  proxies: *id014
   url: http://www.google.com/generate_204
   interval: 600
   tolerance: 500
